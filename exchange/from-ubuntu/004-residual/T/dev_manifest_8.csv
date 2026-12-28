@@ -1,0 +1,9 @@
+pair_id,block,regime,seed,bal_off_x_mm,bal_off_y_mm,bal_yaw_deg
+dev01,d1,normal,970001,3.8,4.0,0.75
+dev02,d1,shift,970002,15.8,16.0,0.75
+dev03,d1,yaw,970003,3.8,4.0,4.5
+dev04,d1,shift_yaw,970004,15.8,16.0,4.5
+dev05,d2,normal,970005,-3.8,-4.0,-0.75
+dev06,d2,shift,970006,-15.8,-16.0,-0.75
+dev07,d2,yaw,970007,-3.8,-4.0,-4.5
+dev08,d2,shift_yaw,970008,-15.8,-16.0,-4.5

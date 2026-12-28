@@ -1,0 +1,170 @@
+{
+  "stage": "004-residual/Q",
+  "environment": {
+    "model": "RadixArk/Qwen4-35B-A3B-NVFP4",
+    "served_model_id": "/models/qwen4",
+    "sglang_image": "lmsysorg/sglang:qwen4",
+    "host": "127.0.0.1",
+    "port": 30011,
+    "launch_flags": [
+      "--trust-remote-code",
+      "--tp",
+      "1",
+      "--ple-offload-embedding",
+      "--ple-offload-backend",
+      "pinned",
+      "--qsa-indexer-dtype",
+      "fp8_e4m3",
+      "--linear-attn-prefill-backend",
+      "flashinfer",
+      "--linear-attn-decode-backend",
+      "flashinfer",
+      "--mamba-ssm-dtype",
+      "bfloat16",
+      "--disable-decode-cuda-graph",
+      "--disable-prefill-cuda-graph",
+      "--disable-radix-cache",
+      "--context-length",
+      "4096",
+      "--max-running-requests",
+      "1",
+      "--mem-fraction-static",
+      "0.78",
+      "--reasoning-parser",
+      "qwen4"
+    ],
+    "return_hidden_states": false,
+    "enable_thinking": false,
+    "temperature": 0.0,
+    "max_tokens": 128,
+    "reasoning_text_saved": false,
+    "boot_s": 130.0,
+    "vram_start_mib": 22,
+    "vram_loaded_mib": 25782,
+    "vram_peak_mib": 26693,
+    "vram_total_mib": 32607
+  },
+  "part_qa_u04_closed_repeat10": {
+    "image": "imgs/u010.png",
+    "image_sha256": "493bb1f667f1ef4077e89b44c7efa4339ac0d0f188f9982b3d7bd1d4f515a95e",
+    "n_calls": 10,
+    "order": [
+      "door",
+      "weigh",
+      "door",
+      "weigh",
+      "door",
+      "weigh",
+      "door",
+      "weigh",
+      "door",
+      "weigh"
+    ],
+    "errors": 0,
+    "raw_valid": 10,
+    "door_task": {
+      "n": 5,
+      "door_state_counts": {
+        "closed": 5
+      },
+      "boat_state_counts": {
+        "outside": 5
+      },
+      "skill_counts": {
+        "open_shield": 5
+      },
+      "raw_exact": 5,
+      "within_task_variance": false
+    },
+    "weigh_task": {
+      "n": 5,
+      "door_state_counts": {
+        "closed": 4,
+        "open": 1
+      },
+      "boat_state_counts": {
+        "outside": 5
+      },
+      "skill_counts": {
+        "open_shield": 4,
+        "place_boat": 1
+      },
+      "raw_exact": 4,
+      "within_task_variance": true
+    },
+    "stable_instruction_flip": false,
+    "any_decoding_variance": true,
+    "false_place_boat_on_closed": 1,
+    "p50_ms": 5454.43,
+    "p95_ms": 7603.53
+  },
+  "part_qb_unseen18_agnostic_36derived": {
+    "n_images": 18,
+    "n_derived_queries": 36,
+    "errors": 0,
+    "raw_valid_images": 18,
+    "door_state_correct": 18,
+    "door_state_acc": 1.0,
+    "door_state_unknown": 0,
+    "boat_state_correct": 18,
+    "boat_state_acc": 1.0,
+    "boat_state_unknown": 0,
+    "role_grounding": {
+      "handle_correct": 18,
+      "handle_null": 0,
+      "boat_correct": 18,
+      "boat_null": 0,
+      "pan_correct": 18,
+      "pan_null": 0,
+      "all_three_correct": 18,
+      "total_images": 18
+    },
+    "total_exact": 36,
+    "skill_exact": 36,
+    "open_pairs": 6,
+    "open_both_exact": 6,
+    "false_place_boat_on_closed": 0,
+    "false_done": 0,
+    "need_view": 0,
+    "by_scene": {
+      "closed": {
+        "n": 12,
+        "exact": 12,
+        "skill_exact": 12,
+        "skills": {
+          "open_shield": 12
+        }
+      },
+      "open": {
+        "n": 12,
+        "exact": 12,
+        "skill_exact": 12,
+        "skills": {
+          "done": 6,
+          "place_boat": 6
+        }
+      },
+      "placed": {
+        "n": 12,
+        "exact": 12,
+        "skill_exact": 12,
+        "skills": {
+          "done": 12
+        }
+      }
+    },
+    "skills": {
+      "open_shield": 12,
+      "done": 18,
+      "place_boat": 6
+    },
+    "p50_ms": 4085.6,
+    "p95_ms": 5643.85,
+    "notes": [
+      "Archived offline regression independent of Stage E.",
+      "Shared state guarantees same-image consistency by construction; consistency is NOT a performance gain.",
+      "Ground-truth roles are NEVER substituted for predicted roles.",
+      "Do NOT cache door_state across frames or authorize place_boat from language alone."
+    ]
+  }
+}

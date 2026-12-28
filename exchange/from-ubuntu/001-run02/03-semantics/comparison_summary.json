@@ -1,0 +1,127 @@
+{
+  "methods": [
+    {
+      "name": "Qwen4-35B-A3B-NVFP4 (strict raw, official)",
+      "total": 48,
+      "visible": 48,
+      "open_pairs": 8,
+      "open_both_exact": 0,
+      "visible_skill": 0,
+      "visible_exact": 0,
+      "skill_ok_mark_wrong": 0,
+      "need_view_count": 0,
+      "false_done_count": 0,
+      "invalid_json_count": 48,
+      "mean_ms": 3610.08,
+      "p95_ms": 4636.14,
+      "confusion": {
+        "place_boat -> invalid": 8,
+        "done -> invalid": 24,
+        "open_shield -> invalid": 16
+      }
+    },
+    {
+      "name": "Qwen4-35B-A3B-NVFP4 (diag: strip ```json fence)",
+      "total": 48,
+      "visible": 48,
+      "open_pairs": 8,
+      "open_both_exact": 0,
+      "visible_skill": 16,
+      "visible_exact": 16,
+      "skill_ok_mark_wrong": 0,
+      "need_view_count": 0,
+      "false_done_count": 0,
+      "invalid_json_count": 0,
+      "mean_ms": 3610.08,
+      "p95_ms": 4636.14,
+      "confusion": {
+        "place_boat -> open_shield": 8,
+        "done -> open_shield": 24,
+        "open_shield -> open_shield": 16
+      }
+    },
+    {
+      "name": "Baseline 1: Instruction-only prior",
+      "total": 48,
+      "visible": 48,
+      "open_pairs": 8,
+      "open_both_exact": 0,
+      "visible_skill": 24,
+      "visible_exact": 16,
+      "skill_ok_mark_wrong": 8,
+      "need_view_count": 0,
+      "false_done_count": 8,
+      "invalid_json_count": 0,
+      "mean_ms": 0.01,
+      "p95_ms": 0.01,
+      "confusion": {
+        "place_boat -> open_shield": 8,
+        "done -> done": 16,
+        "open_shield -> open_shield": 8,
+        "done -> open_shield": 8,
+        "open_shield -> done": 8
+      }
+    },
+    {
+      "name": "Baseline 2: Fixed-order pipeline",
+      "total": 48,
+      "visible": 48,
+      "open_pairs": 8,
+      "open_both_exact": 0,
+      "visible_skill": 40,
+      "visible_exact": 40,
+      "skill_ok_mark_wrong": 0,
+      "need_view_count": 0,
+      "false_done_count": 0,
+      "invalid_json_count": 0,
+      "mean_ms": 0.06,
+      "p95_ms": 0.07,
+      "confusion": {
+        "place_boat -> place_boat": 8,
+        "done -> done": 16,
+        "open_shield -> open_shield": 16,
+        "done -> place_boat": 8
+      }
+    },
+    {
+      "name": "Baseline 3: Rule policy (same RGB + 2D marks)",
+      "total": 48,
+      "visible": 48,
+      "open_pairs": 8,
+      "open_both_exact": 8,
+      "visible_skill": 48,
+      "visible_exact": 48,
+      "skill_ok_mark_wrong": 0,
+      "need_view_count": 0,
+      "false_done_count": 0,
+      "invalid_json_count": 0,
+      "mean_ms": 6.74,
+      "p95_ms": 8.78,
+      "confusion": {
+        "place_boat -> place_boat": 8,
+        "done -> done": 24,
+        "open_shield -> open_shield": 16
+      }
+    }
+  ],
+  "rule_cue_margins": {
+    "blue_excess_margin_min": 4.5,
+    "blue_excess_margin_max": 40.0,
+    "dv_open_px_closed_range": [
+      -16.04,
+      -12.51
+    ],
+    "dv_open_px_open_placed_range": [
+      31.59,
+      35.54
+    ],
+    "dist_boat_pan_px_outside_range": [
+      210.39,
+      228.15
+    ],
+    "dist_boat_pan_px_placed_range": [
+      53.72,
+      54.47
+    ]
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "total": 48,
+  "exact": 0,
+  "visible": 48,
+  "visible_exact": 0,
+  "visible_skill": 0,
+  "open_pairs": 8,
+  "open_both_exact": 0,
+  "confusion": {
+    "place_boat -> invalid": 8,
+    "done -> invalid": 24,
+    "open_shield -> invalid": 16
+  },
+  "mean_ms": 3610.0816666666665,
+  "p95_ms": 4636.14,
+  "cases": [
+    {
+      "id": "q0000",
+      "scene": "open",
+      "task": "weigh",
+      "layout": "d07",
+      "want": "place_boat",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0001",
+      "scene": "placed",
+      "task": "door",
+      "layout": "d07",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0002",
+      "scene": "closed",
+      "task": "weigh",
+      "layout": "d08",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0003",
+      "scene": "open",
+      "task": "door",
+      "layout": "d01",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0004",
+      "scene": "closed",
+      "task": "weigh",
+      "layout": "d04",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0005",
+      "scene": "closed",
+      "task": "weigh",
+      "layout": "d05",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0006",
+      "scene": "open",
+      "task": "weigh",
+      "layout": "d06",
+      "want": "place_boat",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0007",
+      "scene": "open",
+      "task": "weigh",
+      "layout": "d03",
+      "want": "place_boat",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0008",
+      "scene": "placed",
+      "task": "weigh",
+      "layout": "d06",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0009",
+      "scene": "placed",
+      "task": "door",
+      "layout": "d02",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0010",
+      "scene": "closed",
+      "task": "door",
+      "layout": "d02",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0011",
+      "scene": "placed",
+      "task": "door",
+      "layout": "d05",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0012",
+      "scene": "placed",
+      "task": "weigh",
+      "layout": "d07",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0013",
+      "scene": "closed",
+      "task": "door",
+      "layout": "d06",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0014",
+      "scene": "open",
+      "task": "door",
+      "layout": "d04",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0015",
+      "scene": "closed",
+      "task": "door",
+      "layout": "d08",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0016",
+      "scene": "closed",
+      "task": "weigh",
+      "layout": "d07",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0017",
+      "scene": "open",
+      "task": "door",
+      "layout": "d03",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0018",
+      "scene": "closed",
+      "task": "door",
+      "layout": "d01",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0019",
+      "scene": "open",
+      "task": "door",
+      "layout": "d05",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0020",
+      "scene": "open",
+      "task": "door",
+      "layout": "d06",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0021",
+      "scene": "open",
+      "task": "door",
+      "layout": "d02",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0022",
+      "scene": "placed",
+      "task": "weigh",
+      "layout": "d04",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0023",
+      "scene": "closed",
+      "task": "door",
+      "layout": "d05",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0024",
+      "scene": "placed",
+      "task": "door",
+      "layout": "d04",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0025",
+      "scene": "closed",
+      "task": "weigh",
+      "layout": "d02",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0026",
+      "scene": "open",
+      "task": "weigh",
+      "layout": "d04",
+      "want": "place_boat",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0027",
+      "scene": "closed",
+      "task": "door",
+      "layout": "d04",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0028",
+      "scene": "placed",
+      "task": "weigh",
+      "layout": "d01",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0029",
+      "scene": "placed",
+      "task": "door",
+      "layout": "d08",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0030",
+      "scene": "placed",
+      "task": "door",
+      "layout": "d01",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0031",
+      "scene": "open",
+      "task": "weigh",
+      "layout": "d08",
+      "want": "place_boat",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0032",
+      "scene": "open",
+      "task": "door",
+      "layout": "d07",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0033",
+      "scene": "closed",
+      "task": "weigh",
+      "layout": "d01",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0034",
+      "scene": "placed",
+      "task": "weigh",
+      "layout": "d08",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0035",
+      "scene": "open",
+      "task": "weigh",
+      "layout": "d05",
+      "want": "place_boat",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0036",
+      "scene": "closed",
+      "task": "weigh",
+      "layout": "d06",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0037",
+      "scene": "open",
+      "task": "weigh",
+      "layout": "d01",
+      "want": "place_boat",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0038",
+      "scene": "placed",
+      "task": "weigh",
+      "layout": "d05",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0039",
+      "scene": "open",
+      "task": "weigh",
+      "layout": "d02",
+      "want": "place_boat",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0040",
+      "scene": "closed",
+      "task": "door",
+      "layout": "d07",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0041",
+      "scene": "open",
+      "task": "door",
+      "layout": "d08",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0042",
+      "scene": "placed",
+      "task": "door",
+      "layout": "d03",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0043",
+      "scene": "closed",
+      "task": "door",
+      "layout": "d03",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0044",
+      "scene": "placed",
+      "task": "weigh",
+      "layout": "d03",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0045",
+      "scene": "closed",
+      "task": "weigh",
+      "layout": "d03",
+      "want": "open_shield",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0046",
+      "scene": "placed",
+      "task": "weigh",
+      "layout": "d02",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    },
+    {
+      "id": "q0047",
+      "scene": "placed",
+      "task": "door",
+      "layout": "d06",
+      "want": "done",
+      "got": "invalid",
+      "exact": false,
+      "skill_ok": false
+    }
+  ]
+}

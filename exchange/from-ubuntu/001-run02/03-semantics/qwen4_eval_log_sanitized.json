@@ -1,0 +1,473 @@
+{
+  "publisher": "RadixArk/Qwen4-35B-A3B-NVFP4",
+  "downloaded_revision": "b5e5f103d0413640b83981af5b9cb932fd0e6d53",
+  "architecture": [
+    "Qwen4MoeForConditionalGeneration"
+  ],
+  "sglang_image": "lmsysorg/sglang:qwen4",
+  "port": 30011,
+  "decoding": {
+    "temperature": 0.0,
+    "max_tokens": 128,
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "timeout_s": 120.0,
+    "disable_radix_cache": true,
+    "return_hidden_states": false
+  },
+  "vram_initial_mib": 22,
+  "vram_total_mib": 32607,
+  "boot_s": 140.02,
+  "model_id": "/models/qwen4",
+  "vram_loaded_mib": 26501,
+  "status": "OK",
+  "vram_peak_mib": 26651,
+  "latency_ms": {
+    "cold_start_q0000_ms": 11379.8,
+    "all48_mean_ms": 3610.08,
+    "all48_median_ms": 3416.13,
+    "all48_p95_ms": 4602.33,
+    "steady47_mean_ms": 3444.77,
+    "steady47_median_ms": 3362.45,
+    "steady47_p95_ms": 4423.43,
+    "steady47_min_ms": 2658.33,
+    "steady47_max_ms": 5062.46
+  },
+  "num_errors": 0,
+  "per_query": [
+    {
+      "id": "q0000",
+      "ms": 11379.8,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0001",
+      "ms": 4065.41,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0002",
+      "ms": 4539.55,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0003",
+      "ms": 3584.83,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0004",
+      "ms": 3304.36,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0005",
+      "ms": 4063.49,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0006",
+      "ms": 3298.29,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0007",
+      "ms": 3512.67,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0008",
+      "ms": 3638.18,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0009",
+      "ms": 2768.07,
+      "prompt_tokens": 456,
+      "completion_tokens": 30,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 74
+    },
+    {
+      "id": "q0010",
+      "ms": 3606.22,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0011",
+      "ms": 3271.35,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0012",
+      "ms": 2970.83,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0013",
+      "ms": 2922.33,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0014",
+      "ms": 3504.86,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0015",
+      "ms": 3898.84,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0016",
+      "ms": 2852.71,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0017",
+      "ms": 2777.71,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0018",
+      "ms": 3703.47,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0019",
+      "ms": 3078.82,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0020",
+      "ms": 2672.12,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0021",
+      "ms": 3469.81,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0022",
+      "ms": 3362.45,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0023",
+      "ms": 3133.03,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0024",
+      "ms": 3179.62,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0025",
+      "ms": 4149.62,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0026",
+      "ms": 3186.8,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0027",
+      "ms": 3028.29,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0028",
+      "ms": 4152.49,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0029",
+      "ms": 3021.11,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0030",
+      "ms": 3702.98,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0031",
+      "ms": 3581.95,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0032",
+      "ms": 3639.54,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0033",
+      "ms": 5062.46,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0034",
+      "ms": 4636.14,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0035",
+      "ms": 3777.26,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0036",
+      "ms": 2923.08,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0037",
+      "ms": 3650.46,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0038",
+      "ms": 3473.67,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0039",
+      "ms": 3130.21,
+      "prompt_tokens": 460,
+      "completion_tokens": 30,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 74
+    },
+    {
+      "id": "q0040",
+      "ms": 2658.33,
+      "prompt_tokens": 456,
+      "completion_tokens": 30,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 74
+    },
+    {
+      "id": "q0041",
+      "ms": 3170.93,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0042",
+      "ms": 3726.47,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0043",
+      "ms": 2911.41,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0044",
+      "ms": 3351.72,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0045",
+      "ms": 2961.15,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0046",
+      "ms": 3592.17,
+      "prompt_tokens": 460,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    },
+    {
+      "id": "q0047",
+      "ms": 3236.86,
+      "prompt_tokens": 456,
+      "completion_tokens": 33,
+      "finish_reason": "stop",
+      "error": null,
+      "raw_len": 80
+    }
+  ],
+  "vram_post_shutdown_mib": 22
+}

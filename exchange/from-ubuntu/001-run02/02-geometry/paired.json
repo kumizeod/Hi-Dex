@@ -1,0 +1,251 @@
+{
+  "ALL": {
+    "n": 12,
+    "fallback": 0,
+    "Ref": {
+      "clean": 4,
+      "collisions": 4,
+      "mean_max_mm": 76.37260082267024,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 2,
+        "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom": 1,
+        "right_middle_distal_link <-> chassis/Collisions/front_glass/Geom": 1
+      }
+    },
+    "L": {
+      "clean": 6,
+      "collisions": 2,
+      "mean_max_mm": 78.22196051804771,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom": 1,
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 1
+      }
+    },
+    "G": {
+      "clean": 5,
+      "collisions": 3,
+      "mean_max_mm": 79.15583276486633,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 2,
+        "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom": 1
+      }
+    },
+    "F": {
+      "clean": 4,
+      "collisions": 4,
+      "mean_max_mm": 86.47727802231724,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 3,
+        "right_middle_touch_link <-> right_door/Collisions/pane/Geom": 1
+      }
+    },
+    "F_vs_G": {
+      "wins": [
+        "p08"
+      ],
+      "losses": [
+        "p02",
+        "p07"
+      ],
+      "delta_pp": -8.333333333333334
+    },
+    "G_vs_L": {
+      "wins": [],
+      "losses": [
+        "p05"
+      ],
+      "delta_pp": -8.333333333333334
+    },
+    "F_vs_L": {
+      "wins": [
+        "p08"
+      ],
+      "losses": [
+        "p02",
+        "p05",
+        "p07"
+      ],
+      "delta_pp": -16.666666666666668
+    }
+  },
+  "normal": {
+    "n": 4,
+    "fallback": 0,
+    "Ref": {
+      "clean": 4,
+      "collisions": 0,
+      "mean_max_mm": 134.77740809321404,
+      "mean_calls": 11,
+      "first_link": {}
+    },
+    "L": {
+      "clean": 4,
+      "collisions": 0,
+      "mean_max_mm": 129.01109643280506,
+      "mean_calls": 11,
+      "first_link": {}
+    },
+    "G": {
+      "clean": 4,
+      "collisions": 0,
+      "mean_max_mm": 129.41101752221584,
+      "mean_calls": 11,
+      "first_link": {}
+    },
+    "F": {
+      "clean": 3,
+      "collisions": 1,
+      "mean_max_mm": 131.18644803762436,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 1
+      }
+    },
+    "F_vs_G": {
+      "wins": [],
+      "losses": [
+        "p02"
+      ],
+      "delta_pp": -25.0
+    },
+    "G_vs_L": {
+      "wins": [],
+      "losses": [],
+      "delta_pp": 0.0
+    },
+    "F_vs_L": {
+      "wins": [],
+      "losses": [
+        "p02"
+      ],
+      "delta_pp": -25.0
+    }
+  },
+  "shift": {
+    "n": 4,
+    "fallback": 0,
+    "Ref": {
+      "clean": 0,
+      "collisions": 2,
+      "mean_max_mm": 69.00011227230962,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 2
+      }
+    },
+    "L": {
+      "clean": 2,
+      "collisions": 0,
+      "mean_max_mm": 63.46387081544336,
+      "mean_calls": 11,
+      "first_link": {}
+    },
+    "G": {
+      "clean": 1,
+      "collisions": 1,
+      "mean_max_mm": 65.41878954272207,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 1
+      }
+    },
+    "F": {
+      "clean": 1,
+      "collisions": 1,
+      "mean_max_mm": 95.24343062269125,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 1
+      }
+    },
+    "F_vs_G": {
+      "wins": [
+        "p08"
+      ],
+      "losses": [
+        "p07"
+      ],
+      "delta_pp": 0.0
+    },
+    "G_vs_L": {
+      "wins": [],
+      "losses": [
+        "p05"
+      ],
+      "delta_pp": -25.0
+    },
+    "F_vs_L": {
+      "wins": [
+        "p08"
+      ],
+      "losses": [
+        "p05",
+        "p07"
+      ],
+      "delta_pp": -25.0
+    }
+  },
+  "shift_yaw": {
+    "n": 4,
+    "fallback": 0,
+    "Ref": {
+      "clean": 0,
+      "collisions": 2,
+      "mean_max_mm": 25.340282102487066,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom": 1,
+        "right_middle_distal_link <-> chassis/Collisions/front_glass/Geom": 1
+      }
+    },
+    "L": {
+      "clean": 0,
+      "collisions": 2,
+      "mean_max_mm": 42.19091430589472,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom": 1,
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 1
+      }
+    },
+    "G": {
+      "clean": 0,
+      "collisions": 2,
+      "mean_max_mm": 42.6376912296611,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom": 1,
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 1
+      }
+    },
+    "F": {
+      "clean": 0,
+      "collisions": 2,
+      "mean_max_mm": 33.001955406636085,
+      "mean_calls": 11,
+      "first_link": {
+        "right_middle_touch_link <-> right_door/Collisions/pane/Geom": 1,
+        "right_middle_distal_link <-> right_door/Collisions/pane/Geom": 1
+      }
+    },
+    "F_vs_G": {
+      "wins": [],
+      "losses": [],
+      "delta_pp": 0.0
+    },
+    "G_vs_L": {
+      "wins": [],
+      "losses": [],
+      "delta_pp": 0.0
+    },
+    "F_vs_L": {
+      "wins": [],
+      "losses": [],
+      "delta_pp": 0.0
+    }
+  }
+}

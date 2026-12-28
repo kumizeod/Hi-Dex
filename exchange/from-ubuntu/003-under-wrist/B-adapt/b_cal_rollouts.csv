@@ -1,0 +1,21 @@
+seed,arm,upstream,base_version,camera_id,replan_cadence,max_door_open_mm,final_door_open_mm,collision,clean,first_grip,first_motion,first_bad,first_bad_pair,min_pane_clr_mm,collision_steps,mean_replan_ms
+92000,Ref__Base_under,Ref,Base_under,under-proto01,corner11,135.297,135.297,0,1,31,32,none,,2.99,0,105.71
+92000,U0_clean__Base_under,U0_clean,Base_under,under-proto01,fixed10,131.859,131.859,0,1,32,33,none,,2.71,0,56.81
+92000,L_under__Base_under,L_under,Base_under,under-proto01,corner11,131.985,131.985,0,1,33,33,none,,1.55,0,61.17
+92000,L_under__Base_old,L_under,Base_old,under-proto01,corner11,138.0,137.568,1,0,22,22,24,right_middle_distal_link <-> right_door/Collisions/pane/Geom,0.18,58,56.87
+92001,Ref__Base_under,Ref,Base_under,under-proto01,corner11,135.439,135.439,0,1,33,33,none,,7.53,0,58.27
+92001,U0_clean__Base_under,U0_clean,Base_under,under-proto01,fixed10,135.47,135.469,0,1,33,34,none,,7.63,0,50.81
+92001,L_under__Base_under,L_under,Base_under,under-proto01,corner11,127.114,127.114,0,1,34,34,none,,5.48,0,68.71
+92001,L_under__Base_old,L_under,Base_old,under-proto01,corner11,138.0,138.0,1,0,66,25,24,right_middle_distal_link <-> right_door/Collisions/pane/Geom,-0.32,59,60.66
+92002,Ref__Base_under,Ref,Base_under,under-proto01,corner11,138.0,138.0,0,1,33,33,none,,6.05,0,63.15
+92002,U0_clean__Base_under,U0_clean,Base_under,under-proto01,fixed10,136.994,136.994,0,1,33,34,none,,5.36,0,65.45
+92002,L_under__Base_under,L_under,Base_under,under-proto01,corner11,127.238,127.238,0,1,35,35,none,,3.77,0,54.42
+92002,L_under__Base_old,L_under,Base_old,under-proto01,corner11,138.0,138.0,1,0,35,28,25,right_middle_distal_link <-> chassis/Collisions/front_glass/Geom,0.22,56,62.77
+92003,Ref__Base_under,Ref,Base_under,under-proto01,corner11,133.211,133.211,0,1,32,32,none,,5.36,0,49.41
+92003,U0_clean__Base_under,U0_clean,Base_under,under-proto01,fixed10,131.778,131.778,0,1,32,33,none,,4.77,0,70.75
+92003,L_under__Base_under,L_under,Base_under,under-proto01,corner11,131.039,131.038,0,1,32,32,none,,7.5,0,59.7
+92003,L_under__Base_old,L_under,Base_old,under-proto01,corner11,138.0,138.0,1,0,24,24,24,right_middle_distal_link <-> right_door/Collisions/pane/Geom,-0.15,55,60.94
+92004,Ref__Base_under,Ref,Base_under,under-proto01,corner11,137.119,137.119,0,1,31,31,none,,2.71,0,54.96
+92004,U0_clean__Base_under,U0_clean,Base_under,under-proto01,fixed10,135.427,135.427,0,1,32,32,none,,2.59,0,73.64
+92004,L_under__Base_under,L_under,Base_under,under-proto01,corner11,134.15,134.15,0,1,32,32,none,,0.38,0,54.75
+92004,L_under__Base_old,L_under,Base_old,under-proto01,corner11,138.0,137.93,1,0,21,22,31,right_middle_touch_link <-> right_door/Collisions/pane/Geom,0.2,52,54.11

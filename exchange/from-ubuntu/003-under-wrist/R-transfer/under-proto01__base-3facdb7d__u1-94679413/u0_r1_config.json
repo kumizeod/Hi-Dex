@@ -1,0 +1,210 @@
+{
+  "track": "under-proto01__base-3facdb7d__u1-94679413",
+  "camera_id": "under-proto01",
+  "camera_config_sha256": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc",
+  "q_preobs": null,
+  "base_id": "base_dexs0_v2_under_proto01_ep120_3facdb7d",
+  "base_under_sha256": "3facdb7df4535e26b2ee5812d6a623a2fcbf7206ec1d819dc0c1d4fb7266d360",
+  "u0_planner_id": "U0_clean_local_fixed10",
+  "u1_planner_id": "L_under_proto01_alpha1_94679413",
+  "l_under_sha256": "946794138ea4ef6dc4ae0a9ed9995cb85b0e0abddb9395227d13aae95966b379",
+  "r1_residual_id": "R1_ablation_warm_v1_80679453",
+  "r1_best_sha256": "80679453fea41fcb16a7f699682ca76d94d8d3dd5f74b723612c9f8783cd500f",
+  "env_id": "bce224_v2_under_proto01_nominal_clean",
+  "execution_protocol": {
+    "workers": 1,
+    "batch_size": 1,
+    "control_hz": 20,
+    "physics_hz": 240,
+    "substeps": 12,
+    "max_steps": 89,
+    "shared_physics": {
+      "door_static_friction": 0.85,
+      "door_dynamic_friction": 0.4,
+      "door_damping": 0.95,
+      "clean_depth": true,
+      "artificial_u0_skew_or_bias_in_main_64": false
+    },
+    "exogenous_rf_noise_indexing": "deterministic per-(layout_idx, step_i) torch.Generator seed=600000+layout_idx*1000+step_i",
+    "cadence_comparison_declared": {
+      "U0_replan_ticks": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+      ],
+      "U0_replan_count": 9,
+      "U0_approach_anchoring": "world-anchored open_approach (t=0,10,20) & open_retract (t=80); local-anchored open_shield (t=30,40,50,60,70)",
+      "U1_replan_ticks": [
+        0,
+        10,
+        12,
+        20,
+        24,
+        34,
+        44,
+        54,
+        64,
+        74,
+        78
+      ],
+      "U1_replan_count": 11,
+      "U1_anchoring": "palm-relative 3-point prediction from (61D clean base-frame state, 384D under-proto01 local visual) at all 11 ticks",
+      "note": "Reported as the whole U0 -> U1 upstream switch effect per CAMERA_RL.md \u00a7R."
+    }
+  },
+  "r1_frozen_specification": {
+    "version": "v1",
+    "trainable_params": 293048,
+    "strict_invariance_to_a_base_and_f_vision": true,
+    "observation_interface": {
+      "tensor_shape": [
+        16,
+        39
+      ],
+      "dtype": "float32",
+      "window_update": "At reset, all 16 frames filled with frame0. After each 20 Hz step, hist[:-1] = hist[1:]; hist[-1] = frame_t.",
+      "frame_layout_39d": {
+        "0_to_12": "q_meas(13) in rad: [7 FR3 arm joints, 6 active Revo 2 finger joints]",
+        "13_to_25": "dq_meas(13) in rad/s: [7 FR3 arm joint velocities, 6 active Revo 2 finger velocities]",
+        "26_to_38": "tau_unclamped(13) in Nm: kp_13 * (q_cmd_prev - q_meas) - kd_13 * dq_meas (Revo 2 drives kp=40.0, kd=1.2; FR3 drives from USD articulation controller)"
+      },
+      "has_obs_rms": false,
+      "normalization_formula": "hist_norm = 10.0 * torch.tanh((hist / hist_scale) / 10.0)",
+      "fixed_scaling_buffers_in_ckpt": {
+        "q_scales_13": [
+          2.0,
+          2.0,
+          2.0,
+          3.0,
+          3.0,
+          2.5,
+          2.0,
+          1.6,
+          1.1,
+          1.5,
+          1.5,
+          1.5,
+          1.5
+        ],
+        "dq_scales_13": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.5,
+          0.8,
+          1.0,
+          1.0,
+          1.0,
+          1.5,
+          0.8,
+          0.8,
+          0.8
+        ],
+        "tau_scales_13": [
+          350.0,
+          80.0,
+          350.0,
+          60.0,
+          300.0,
+          300.0,
+          1000.0,
+          1.0,
+          1.0,
+          1.5,
+          1.5,
+          0.5,
+          0.5
+        ]
+      }
+    },
+    "action_space_and_insertion": {
+      "dim": 12,
+      "normalized_action": "u_norm in (-1, 1)^12 (clipped to [-1, 1] in env)",
+      "physical_scaling_RESIDUAL_ACTION_SCALE": {
+        "wrist_pos_mm_0_to_2": [
+          18.0,
+          18.0,
+          18.0
+        ],
+        "wrist_rot_rad_3_to_5": [
+          0.1,
+          0.1,
+          0.1
+        ],
+        "active_hand_rad_6_to_11": [
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75,
+          0.75
+        ]
+      },
+      "exact_insertion_point": "resrl_open_env_v2.py::OpenShieldResRLEnvV2.step_residual (L678-695) \u2014 added to Base's world-frame pose and 6D finger target STRICTLY BEFORE hand URDF clipping and differential IK (solve_ik_step)",
+      "exact_math": {
+        "base_world_target": "p_base = p_rep + chunk[t, 0:3]/1000.0; R_base = RotVec(chunk[t, 3:6]) @ R_rep; f_base = chunk[t, 6:12]",
+        "wrist_pos_apply": "p_tgt = p_base + (u_norm[0:3] * 18.0) / 1000.0  (world-frame translation addition)",
+        "wrist_rot_apply": "R_tgt = RotVec(u_norm[3:6] * 0.10) @ R_base  (left-multiplied world-frame rotation composition, NOT raw rotvec addition)",
+        "hand_apply_and_clip": "q6_tgt = clip(f_base + u_norm[6:12] * 0.75, hand_lo, hand_hi)",
+        "hand_lo_rad": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "hand_hi_rad": [
+          1.57,
+          1.03,
+          1.41,
+          1.41,
+          1.41,
+          1.41
+        ],
+        "arm_ik": "q7_tgt, _, _ = kin.solve_ik_step(p_tgt, R_tgt, q_cmd_prev[:7])",
+        "final_cmd": "q_cmd_13 = concat([q7_tgt, q6_tgt])"
+      }
+    },
+    "eval_mode": {
+      "deterministic": true,
+      "formula": "actor.eval(); u_norm = torch.tanh(mean); a_res = u_norm * action_scale",
+      "no_sampling_noise": true
+    },
+    "zero_retraining": true
+  },
+  "u0_vs_ref_audit": [
+    {
+      "aspect": "Prior anchoring during open_shield (steps 24..77)",
+      "true_u0": "LOCAL-ANCHORED to current replan wrist pose p_replan: tgt_p = p_replan + (coarse_pos[idx] - coarse_pos[t_clamped])",
+      "geometry_02_ref": "WORLD-ANCHORED at all steps (build_prior_ref_40step): tgt_p = coarse_pos[idx], snapping back toward nominal world X/Y/Z on every replan",
+      "impact": "CRITICAL. Equating Ref with U0 breaks R1's compounding residual correction mechanism during open_shield."
+    },
+    {
+      "aspect": "Replan cadence",
+      "true_u0": "Fixed REPLAN_INTERVAL=10 -> ticks [0, 10, 20, 30, 40, 50, 60, 70, 80] (9 replans)",
+      "geometry_02_ref": "Corner-aligned ticks [0, 10, 12, 20, 24, 34, 44, 54, 64, 74, 78] (11 replans)",
+      "impact": "Must either use true U0 cadence for U0 (and report full upstream-switch effect against U1's corner cadence) or explicitly document shared corner cadence as a controlled protocol choice per CAMERA_RL.md \u00a7R."
+    },
+    {
+      "aspect": "Exogenous perturbations (skew, coarse bias, friction, depth corruption)",
+      "true_u0_training": "Injected skew 5-15 deg, bias +-12 mm, rail mu_s 0.15-3.5 N, depth severity 0.5-1.0 + 20% blind glass",
+      "clean_u0_for_main_R_transfer": "ZERO artificial skew/bias, shared nominal friction (mu_s=0.85, mu_d=0.40, damp=0.95), shared clean depth \u2014 matching CAMERA_RL.md \u00a7R main test rules (historical stress distribution tested separately if needed)"
+    }
+  ],
+  "runtime_telemetry": {
+    "vram_start_mib": 22,
+    "vram_peak_mib": 4808,
+    "vram_total_mib": 32607,
+    "elapsed_s": 1093.1,
+    "main_rollouts_count": 64,
+    "stress_rollouts_count": 16
+  }
+}

@@ -1,0 +1,17 @@
+pair_id,block,regime
+r01,b1,normal
+r02,b1,shift
+r03,b1,yaw
+r04,b1,shift_yaw
+r05,b2,normal
+r06,b2,shift
+r07,b2,yaw
+r08,b2,shift_yaw
+r09,b3,normal
+r10,b3,shift
+r11,b3,yaw
+r12,b3,shift_yaw
+r13,b4,normal
+r14,b4,shift
+r15,b4,yaw
+r16,b4,shift_yaw

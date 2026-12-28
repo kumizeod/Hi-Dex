@@ -1,0 +1,42 @@
+{
+  "description": "Separate historical U0 stress control (`hard_sticky_skew`, seeds 85000..85007) under locked `(under-proto01, Base_under)` comparing `U0_stress + off` vs `U0_stress + R1` (zero retraining).",
+  "camera_id": "under-proto01",
+  "base_id": "base_dexs0_v2_under_proto01_ep120_3facdb7d",
+  "track": "under-proto01__base-3facdb7d__u1-94679413",
+  "residual_id": "R1_ablation_warm_v1_80679453",
+  "n": 8,
+  "seeds": [
+    85000,
+    85001,
+    85002,
+    85003,
+    85004,
+    85005,
+    85006,
+    85007
+  ],
+  "stress_regime": "hard_sticky_skew",
+  "off_clean": 5,
+  "r1_clean": 6,
+  "off_clean_rate": 0.625,
+  "r1_clean_rate": 0.75,
+  "net_pp": 12.5,
+  "wins": [
+    85005
+  ],
+  "losses": [],
+  "off_collisions": 2,
+  "r1_collisions": 2,
+  "off_mean_max_mm": 117.16,
+  "r1_mean_max_mm": 132.51,
+  "off_grip_eps": 6,
+  "r1_grip_eps": 7,
+  "r1_mean_res_arm_mm": 0.653,
+  "r1_mean_res_u_norm": 0.0643,
+  "historical_old_run02_base_old_hard_sticky_skew_ref": {
+    "n": 10,
+    "base_clean_rate": 0.1,
+    "r1_clean_rate": 0.4,
+    "net_pp": 30.0
+  }
+}

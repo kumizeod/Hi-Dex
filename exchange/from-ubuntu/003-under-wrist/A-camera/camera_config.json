@@ -1,0 +1,349 @@
+{
+  "camera_id": "under-proto01",
+  "old_camera_id": "old-run02",
+  "status": "prototype_simulation_extrinsics_no_real_hardware_calibration",
+  "parent_link": "/World/Robot/right_hand_base_link",
+  "usd_camera_prim": "/World/Robot/right_hand_base_link/WristUnderProto01RGBD",
+  "old_usd_camera_prim": "/World/Robot/right_hand_base_link/WristRGBD",
+  "palm_axes_description": {
+    "frame": "right_hand_base_link (mounted identically to fr3v2_link8 via fixed joint revo2_mount xyz=0 rpy=0)",
+    "+X_palm": "palmar normal (out of palm surface toward thumb/curled fingertips). Under horizontal grasp pose (R_PALM_DN / R_GRASP), +X_palm points WORLD DOWN (-Z_world), placing the camera underneath the wrist. Under vertical-palm two-finger door-push pose (R_PUSH2), +X_palm points WORLD +Y (away from PrepStand, toward door-open direction).",
+    "+Y_palm": "radial / thumb-index side (index MCP at y=+29.6mm, thumb CMC at y=+19.9mm, pinky MCP at y=-29.4mm). Under R_PALM_DN this points WORLD -Y; under R_PUSH2 this points WORLD -Z (downward toward table).",
+    "+Z_palm": "distal / finger-extension axis (wrist flange at z=0, MCP knuckles at z=+79..+85mm, extended fingertips at z=+138..+148mm). Under both R_PALM_DN and R_PUSH2 this points forward toward the balance (-X_world)."
+  },
+  "lookat_palm_frame_m": {
+    "eye": [
+      0.054,
+      0.0,
+      0.02
+    ],
+    "target": [
+      0.03,
+      0.0,
+      0.165
+    ],
+    "up": [
+      -1.0,
+      0.0,
+      0.0
+    ],
+    "pitch_toward_fingertips_deg": 9.398
+  },
+  "old_lookat_palm_frame_m": {
+    "eye": [
+      -0.082,
+      0.056,
+      0.068
+    ],
+    "target": [
+      0.058,
+      0.016,
+      0.145
+    ],
+    "up": [
+      -1.0,
+      0.0,
+      0.0
+    ]
+  },
+  "extrinsics": {
+    "convention_usd_opengl": "+X right, +Y up, -Z optical forward",
+    "convention_opencv": "+X right, +Y down, +Z optical forward (T_palm_cam_cv = T_palm_cam_usd @ diag(1, -1, -1, 1))",
+    "T_palm_cam_usd": [
+      [
+        0.0,
+        -0.986577198117,
+        0.16329553624,
+        0.054
+      ],
+      [
+        -1.0,
+        0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.16329553624,
+        -0.986577198117,
+        0.02
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "T_palm_cam_cv": [
+      [
+        0.0,
+        0.986577198117,
+        -0.16329553624,
+        0.054
+      ],
+      [
+        -1.0,
+        -0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.16329553624,
+        0.986577198117,
+        0.02
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "old_T_palm_cam_usd": [
+      [
+        0.0,
+        -0.526807265325,
+        -0.849984767629,
+        -0.082
+      ],
+      [
+        -0.887405419338,
+        -0.391834332025,
+        0.242852790751,
+        0.056
+      ],
+      [
+        -0.460989828228,
+        0.754281089149,
+        -0.467491622196,
+        0.068
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "old_T_palm_cam_cv": [
+      [
+        0.0,
+        0.526807265325,
+        0.849984767629,
+        -0.082
+      ],
+      [
+        -0.887405419338,
+        0.391834332025,
+        -0.242852790751,
+        0.056
+      ],
+      [
+        -0.460989828228,
+        -0.754281089149,
+        0.467491622196,
+        0.068
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "optical_center_palm_m": [
+      0.054,
+      0.0,
+      0.02
+    ],
+    "optical_axis_palm": [
+      -0.163296,
+      0.0,
+      0.986577
+    ],
+    "measured_vs_analytical_max_abs_diff": 1.1102230246251565e-16
+  },
+  "intrinsics": {
+    "identical_to_old_run02": true,
+    "render_resolution_wh": [
+      448,
+      448
+    ],
+    "output_resolution_wh": [
+      224,
+      224
+    ],
+    "downsample_method": "2x2 box-filter average (RGB >>2; depth clipped to [0, 0.30]m then 2x2 float32 mean -> float16)",
+    "horizontal_aperture_mm": 20.955,
+    "vertical_aperture_mm": 20.955,
+    "focal_length_mm": 11.5,
+    "fx_224": 122.930088,
+    "fy_224": 122.930088,
+    "cx_224": 112.0,
+    "cy_224": 112.0,
+    "K_224": [
+      [
+        122.930088284419,
+        0.0,
+        112.0
+      ],
+      [
+        0.0,
+        122.930088284419,
+        112.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "K_448": [
+      [
+        245.860176568838,
+        0.0,
+        224.0
+      ],
+      [
+        0.0,
+        245.860176568838,
+        224.0
+      ],
+      [
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "pixel_center_convention": "Pixel (u, v) center at (u + 0.5, v + 0.5) relative to (cx=112.0, cy=112.0)"
+  },
+  "frustum": {
+    "hfov_deg": 84.6725,
+    "vfov_deg": 84.6725,
+    "clipping_range_m": [
+      0.01,
+      10.0
+    ],
+    "depth_clip_m": 0.3,
+    "corner_unit_rays_palm_TL_TR_BR_BL": [
+      [
+        -0.651228,
+        0.558607,
+        0.513673
+      ],
+      [
+        -0.651228,
+        -0.558607,
+        0.513673
+      ],
+      [
+        0.450989,
+        -0.558607,
+        0.696109
+      ],
+      [
+        0.450989,
+        0.558607,
+        0.696109
+      ]
+    ]
+  },
+  "depth_definition": {
+    "annotator": "distance_to_image_plane",
+    "definition": "optical_axis_Z_cv_meters (clipped to [0.0, 0.30] m)",
+    "test_surface": "e000_t0_opaque_lower_chassis_plusX_wall_z25_72mm",
+    "n_unoccluded_pts": 56,
+    "off_axis_deg_mean": 45.16,
+    "median_err_vs_optical_Z_mm": 0.042,
+    "median_err_vs_euclidean_dist_mm": 73.093
+  },
+  "measured_vs_assumed_specs": {
+    "measured_usd_urdf_facts": {
+      "robot_arm_and_hand": "Franka FR3 V2 + BrainCo Revo 2 right hand URDF/USD model",
+      "parent_link_mount": "revo2_mount fixed joint from fr3v2_link8 to right_hand_base_link at xyz=[0,0,0], rpy=[0,0,0]",
+      "palm_collision_bbox_local_mm": {
+        "x": [
+          -19.98,
+          19.89
+        ],
+        "y": [
+          -37.14,
+          37.34
+        ],
+        "z": [
+          -0.0,
+          94.49
+        ]
+      },
+      "thumb_cmc_origin_palm_mm": [
+        5.62,
+        19.87,
+        27.83
+      ],
+      "index_mcp_origin_palm_mm": [
+        -2.12,
+        29.57,
+        80.88
+      ],
+      "middle_mcp_origin_palm_mm": [
+        -4.58,
+        10.05,
+        84.99
+      ],
+      "old_camera_intrinsics_and_clip": "448x448->224x224, aperture=20.955mm, f=11.5mm (84.67 deg FOV), clip=[0.01,10.0]m, depth_clip=0.30m"
+    },
+    "assumed_hardware_prototype_specs": {
+      "disclaimer": "Prototype simulation geometry only; NOT a measured physical CAD/real-hardware calibration (real-hardware calibrated mount will be named under-cal01).",
+      "camera_model_class": "Assumed RealSense D405-class compact close-range stereo module (not real calibrated D405 intrinsics; old 84.67 deg square intrinsics kept fixed per A1)",
+      "housing_box_size_mm": [
+        42.0,
+        42.0,
+        23.0
+      ],
+      "housing_box_center_palm_mm": [
+        54.0,
+        0.0,
+        7.0
+      ],
+      "flange_bracket_size_mm": [
+        75.0,
+        44.0,
+        5.0
+      ],
+      "flange_bracket_center_palm_mm": [
+        37.5,
+        0.0,
+        -6.0
+      ],
+      "physics_collision_mode_in_A2": "Visual-only mockup hidden during A2 (zero collision body) to isolate pure optical viewpoint shift; full physical 3D OBB/mesh clearance audit reported separately in a1_clearance_audit.json."
+    }
+  },
+  "train_only_candidate_selection": [
+    {
+      "eye_x_m": 0.054,
+      "housing_x_range_mm": [
+        33.0,
+        75.0
+      ],
+      "min_palm_mm": 13.11,
+      "min_thumb_mm": 3.98,
+      "min_fingers_mm": 29.44,
+      "pass_self_clearance_gt_1p5mm": true
+    }
+  ],
+  "mockup_optical_leakage_check": {
+    "old_run02_max_rgb_diff_with_mockup": 38.0,
+    "under_proto01_max_rgb_diff_with_mockup": 41.0
+  },
+  "preobs_policy": {
+    "q_preobs": null,
+    "preobs_needed": false,
+    "preobs_time_cost_s": 0.0,
+    "preobs_collision_count": 0,
+    "evidence": "Raw t=0 (NO pre-obs): handle visible on 60/60 demos (mean 59.15/75, median 65.0/75, min 12/75 on e010 due to partial thumb overlap, >=20/75 on 59/60, 12/12 dev >=26/75); rigid balance door-rail visible on 60/60 demos (min 9/50, median 15.0/50, mean 15.78/50; upper rigid rail z=0.332m mean 13.38/25); all 3/3 fingertips (index, middle, thumb) visible on 60/60 demos; zero dark/occluded frames (min RGB mean 162.21 vs old-run02 12/60 dark <=50 and 47/60 zero handle visibility).",
+    "note_for_future_explicit_frame": "If explicit-frame G/F is later re-enabled on under-proto01, its rigid rail RANSAC should target the upper rigid rail (z~0.332m) rather than old-run02 lower wall (z~0.025-0.075m), which sits near the thumb edge under R_PUSH2."
+  },
+  "config_sha256": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc"
+}

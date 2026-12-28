@@ -1,0 +1,31 @@
+seed,arm,upstream,l_cam,base_cam,max_door_open_mm,final_door_open_mm,collision,clean,first_grip,first_motion,first_bad,first_bad_pair,first_div_tick_vs_old,first_div_reason_vs_old,mean_wrist_track_err_mm,max_wrist_track_err_mm,mean_wrist_pos_diff_vs_old_mm,max_wrist_pos_diff_vs_old_mm,mean_hand_act_diff_vs_old_rad,max_hand_act_diff_vs_old_rad,min_pane_clr_mm,collision_steps,mean_replan_ms
+92000,Ref_old,Ref,none,old,130.051,130.05,0,1,28,28,none,,baseline,,6.29,14.84,0.0,0.0,0.0,0.0,5.58,0,43.71
+92000,Ref_under,Ref,none,under,138.0,138.0,1,0,22,22,31,right_middle_touch_link <-> right_door/Collisions/pane/Geom,1,tgt_pos=2.3mm,7.49,25.85,18.1,42.01,0.0208,0.2124,0.24,48,70.68
+92000,L_old,L,old,old,120.154,120.153,0,1,28,28,none,,baseline,,6.63,14.32,0.0,0.0,0.0,0.0,4.89,0,65.05
+92000,L_under,L,under,under,0.0,0.0,0,0,none,none,none,,0,tgt_pos=5.2mm,6.12,14.11,31.66,81.02,0.0251,0.2482,19.67,0,63.66
+92000,L_under__Base_old,L,under,old,0.0,0.0,0,0,none,none,none,,0,tgt_pos=3.7mm,5.12,8.47,28.79,67.24,0.0311,0.2833,12.78,0,51.47
+92000,L_old__Base_under,L,old,under,138.0,138.0,1,0,21,21,24,right_index_distal_link <-> chassis/Collisions/front_glass/Geom,0,tgt_pos=2.3mm,10.62,71.6,41.8,190.16,0.0168,0.0727,0.44,54,55.04
+92001,Ref_old,Ref,none,old,134.335,134.335,0,1,30,31,none,,baseline,,6.32,14.72,0.0,0.0,0.0,0.0,5.52,0,54.94
+92001,Ref_under,Ref,none,under,138.0,138.0,1,0,65,24,24,right_middle_distal_link <-> right_door/Collisions/pane/Geom,0,tgt_pos=2.2mm,7.69,25.08,17.72,31.16,0.0218,0.232,-0.38,55,60.57
+92001,L_old,L,old,old,126.57,126.57,0,1,30,30,none,,baseline,,5.93,14.58,0.0,0.0,0.0,0.0,5.73,0,63.51
+92001,L_under,L,under,under,0.001,0.001,0,0,none,none,none,,0,tgt_pos=5.5mm,5.39,8.36,30.89,70.22,0.0205,0.1707,22.14,0,61.11
+92001,L_under__Base_old,L,under,old,0.0,0.0,0,0,none,none,none,,0,tgt_pos=3.6mm,5.28,9.94,24.37,40.44,0.0195,0.1722,15.18,0,80.2
+92001,L_old__Base_under,L,old,under,24.042,24.042,1,0,none,49,23,right_middle_touch_link <-> chassis/Collisions/front_glass/Geom,0,tgt_pos=2.6mm,7.06,34.71,44.05,108.22,0.0316,0.1439,1.9,40,81.39
+92002,Ref_old,Ref,none,old,135.383,135.382,0,1,30,30,none,,baseline,,6.51,14.63,0.0,0.0,0.0,0.0,4.7,0,66.12
+92002,Ref_under,Ref,none,under,138.0,138.0,1,0,65,24,24,right_middle_distal_link <-> right_door/Collisions/pane/Geom,0,tgt_pos=2.1mm,7.83,22.93,17.5,30.46,0.022,0.258,-0.36,55,54.26
+92002,L_old,L,old,old,124.849,124.848,0,1,31,31,none,,baseline,,6.1,14.3,0.0,0.0,0.0,0.0,5.91,0,75.85
+92002,L_under,L,under,under,0.0,0.0,0,0,none,none,none,,0,tgt_pos=5.3mm,5.52,8.36,27.08,72.13,0.0208,0.1429,21.96,0,57.82
+92002,L_under__Base_old,L,under,old,0.0,0.0,0,0,none,none,none,,0,tgt_pos=3.4mm,5.46,10.03,21.4,37.64,0.0182,0.1361,15.92,0,67.32
+92002,L_old__Base_under,L,old,under,51.822,43.251,1,0,none,27,24,right_middle_distal_link <-> chassis/Collisions/front_glass/Geom,0,tgt_pos=2.5mm,67.52,497.26,54.29,335.56,0.0753,0.6231,1.43,65,56.97
+92003,Ref_old,Ref,none,old,132.744,132.707,0,1,29,29,none,,baseline,,6.4,14.82,0.0,0.0,0.0,0.0,3.28,0,50.5
+92003,Ref_under,Ref,none,under,138.0,138.0,1,0,65,23,23,right_middle_distal_link <-> right_door/Collisions/pane/Geom,0,tgt_pos=2.1mm,7.74,23.04,16.62,35.15,0.0191,0.206,-0.31,56,54.23
+92003,L_old,L,old,old,123.953,123.946,0,1,28,28,none,,baseline,,5.61,10.78,0.0,0.0,0.0,0.0,5.07,0,67.93
+92003,L_under,L,under,under,0.0,0.0,0,0,none,none,none,,0,tgt_pos=4.6mm,6.1,13.59,26.59,49.36,0.0194,0.1245,24.69,0,51.74
+92003,L_under__Base_old,L,under,old,0.0,0.0,0,0,none,none,none,,0,tgt_pos=2.5mm,5.62,10.22,18.47,49.09,0.0139,0.0731,13.39,0,55.88
+92003,L_old__Base_under,L,old,under,138.0,137.989,1,0,23,23,23,right_middle_distal_link <-> right_door/Collisions/pane/Geom,0,tgt_pos=2.4mm,8.29,19.07,30.63,106.15,0.0175,0.0798,-0.15,57,61.03
+92004,Ref_old,Ref,none,old,136.561,136.561,0,1,26,27,none,,baseline,,6.22,14.95,0.0,0.0,0.0,0.0,4.72,0,66.18
+92004,Ref_under,Ref,none,under,138.0,131.522,1,0,22,22,34,right_middle_touch_link <-> right_door/Collisions/pane/Geom,2,tgt_pos=2.9mm,7.45,25.8,18.66,40.49,0.0234,0.2847,0.23,46,52.79
+92004,L_old,L,old,old,138.0,138.0,0,1,25,25,none,,baseline,,6.64,14.08,0.0,0.0,0.0,0.0,8.95,0,54.32
+92004,L_under,L,under,under,0.0,0.0,0,0,none,none,none,,0,tgt_pos=4.0mm,7.04,21.36,20.63,41.16,0.016,0.106,8.02,0,62.28
+92004,L_under__Base_old,L,under,old,0.0,0.0,0,0,none,none,none,,0,tgt_pos=3.0mm,5.61,10.95,16.8,57.78,0.01,0.0317,12.55,0,59.65
+92004,L_old__Base_under,L,old,under,138.0,138.0,1,0,21,21,64,right_index_touch_link <-> right_door/Collisions/pane/Geom,1,tgt_pos=2.4mm,9.18,36.48,45.85,287.14,0.0257,0.1701,-0.24,21,59.77

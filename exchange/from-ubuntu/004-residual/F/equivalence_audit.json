@@ -1,0 +1,712 @@
+{
+  "stage": "F",
+  "reference_source": "off_world_replay",
+  "track": "under-proto01__base-3facdb7d__u1-94679413",
+  "planner_id": "L_under_proto01_alpha1_94679413",
+  "base_id": "base_dexs0_v2_under_proto01_ep120_3facdb7d",
+  "r1_residual_id": "R1_ablation_warm_v1_80679453",
+  "interface_frozen_vs_live": {
+    "frozen_inputs": [
+      "prior_40x6 world-frame coarse reference (from Stage D U1/off at all 11 U1 replan ticks), re-expressed relative to current live (p_now, R_now)",
+      "replan_ticks schedule [0, 10, 12, 20, 24, 34, 44, 54, 64, 74, 78] & deterministic skill_id(tick)",
+      "exogenous Rectified Flow noise seed = 600000 + layout_idx * 1000 + step_i"
+    ],
+    "live_inputs": [
+      "under-proto01 local wrist RGB & depth (224x224, 3-frame flush)",
+      "proprioception & unclamped torque history hist(16, 39)",
+      "Base_under (3facdb7d) flow-matching sampling",
+      "R1 (80679453, v1) deterministic tanh(mean) residual",
+      "pre-IK world residual insertion, URDF hand clipping, differential IK (solve_ik_step), PhysX 240 Hz",
+      "shadow live L_under prediction (computed for diagnostic comparison ONLY, never fed to Base_under)"
+    ]
+  },
+  "refs_npz_audit": {
+    "path": "local_scratch/stage_d/u1_off_world_refs.npz",
+    "sha256": "c8e0fc5e3387048e97e74ad6612878e5413f1839bea448c7bd7d56b94f8bc7c7",
+    "schema_detected": "stage_d_stacked",
+    "num_pairs": 16,
+    "num_replan_ticks": 11,
+    "max_rot_roundtrip_frob": 1.3378466479672777e-15,
+    "max_pos_roundtrip_m": 1.1527756336890508e-16,
+    "roundtrip_pass_lt_1e12": true
+  },
+  "main_16_roundtrip_audit": {
+    "max_rot_roundtrip_frob": 1.4658813687339944e-15,
+    "max_pos_roundtrip_m": 1.1527756336890508e-16,
+    "pass_lt_1e12": true
+  },
+  "dev_8_equivalence": {
+    "skipped": false,
+    "preloaded_dev_refs_audit": {
+      "path": "local_scratch/stage_d/dev_u1_off_world_refs.npz",
+      "sha256": "152e20870ed7354e1d3c0186b4adff30690f3d371fd4206a1112804f2033cec1",
+      "schema_detected": "stage_d_stacked",
+      "num_pairs": 8,
+      "num_replan_ticks": 11,
+      "max_rot_roundtrip_frob": 1.4625930867741419e-15,
+      "max_pos_roundtrip_m": 3.3422138886441676e-16,
+      "roundtrip_pass_lt_1e12": true
+    },
+    "num_dev_layouts": 8,
+    "repro_baseline_tolerance": {
+      "all_clean_match": true,
+      "all_collision_match": true,
+      "all_first_grip_match": false,
+      "all_first_bad_match": false,
+      "max_door_mm_diff": 1.1120811104774475,
+      "max_wrist_pos_diff_mm": 25.593673706054688,
+      "max_ref_pos_diff_mm": 214.57500429216432
+    },
+    "frozen_vs_live_summary": {
+      "all_clean_match": true,
+      "all_collision_match": true,
+      "all_first_grip_match": false,
+      "all_first_bad_match": false,
+      "max_door_mm_diff": 6.220169365406036,
+      "max_wrist_pos_diff_mm": 31.872358322143555,
+      "max_shadow_ref_diff_mm": 628.6025466419014,
+      "max_rot_rt_frob": 1.309522058799467e-15,
+      "max_pos_rt_m": 3.433175098891678e-16
+    },
+    "per_layout": [
+      {
+        "pair_id": "dev01",
+        "regime": "normal",
+        "live1": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 126.50129199028015,
+          "first_grip": "35",
+          "first_bad": "none"
+        },
+        "live2": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 126.62935256958008,
+          "first_grip": "35",
+          "first_bad": "none"
+        },
+        "frozen_off": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 126.88273191452026,
+          "first_grip": "35",
+          "first_bad": "none"
+        },
+        "repro_live1_vs_live2": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.12806057929992676,
+          "max_wrist_pos_diff_mm": 1.957220196723938,
+          "max_ref_pos_diff_mm": 6.602509387907149
+        },
+        "frozen_vs_live1": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.3814399242401123,
+          "max_wrist_pos_diff_mm": 3.8664705753326416,
+          "max_shadow_ref_diff_mm": 6.129067652487291,
+          "max_rot_rt_frob": 1.309522058799467e-15,
+          "max_pos_rt_m": 7.473417450352271e-17
+        }
+      },
+      {
+        "pair_id": "dev02",
+        "regime": "shift",
+        "live1": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 128.2491236925125,
+          "first_grip": "76",
+          "first_bad": "34"
+        },
+        "live2": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 128.7357062101364,
+          "first_grip": "69",
+          "first_bad": "34"
+        },
+        "frozen_off": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 122.02895432710648,
+          "first_grip": "69",
+          "first_bad": "34"
+        },
+        "repro_live1_vs_live2": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": false,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.48658251762390137,
+          "max_wrist_pos_diff_mm": 18.642831802368164,
+          "max_ref_pos_diff_mm": 214.57500429216432
+        },
+        "frozen_vs_live1": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": false,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 6.220169365406036,
+          "max_wrist_pos_diff_mm": 18.654409408569336,
+          "max_shadow_ref_diff_mm": 628.6025466419014,
+          "max_rot_rt_frob": 1.0904444725269964e-15,
+          "max_pos_rt_m": 3.433175098891678e-16
+        }
+      },
+      {
+        "pair_id": "dev03",
+        "regime": "yaw",
+        "live1": {
+          "clean": 0,
+          "collision": 0,
+          "max_mm": 118.1258037686348,
+          "first_grip": "36",
+          "first_bad": "none"
+        },
+        "live2": {
+          "clean": 0,
+          "collision": 0,
+          "max_mm": 118.79125982522964,
+          "first_grip": "36",
+          "first_bad": "none"
+        },
+        "frozen_off": {
+          "clean": 0,
+          "collision": 0,
+          "max_mm": 118.04510653018951,
+          "first_grip": "36",
+          "first_bad": "none"
+        },
+        "repro_live1_vs_live2": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.6654560565948486,
+          "max_wrist_pos_diff_mm": 1.8101099729537964,
+          "max_ref_pos_diff_mm": 7.884825084577067
+        },
+        "frozen_vs_live1": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.08069723844528198,
+          "max_wrist_pos_diff_mm": 1.5198167562484741,
+          "max_shadow_ref_diff_mm": 11.589612254281333,
+          "max_rot_rt_frob": 9.634073844686985e-16,
+          "max_pos_rt_m": 6.798699777552591e-17
+        }
+      },
+      {
+        "pair_id": "dev04",
+        "regime": "shift_yaw",
+        "live1": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 113.91767859458923,
+          "first_grip": "77",
+          "first_bad": "34"
+        },
+        "live2": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 112.80559748411179,
+          "first_grip": "77",
+          "first_bad": "34"
+        },
+        "frozen_off": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 112.59336024522781,
+          "first_grip": "77",
+          "first_bad": "34"
+        },
+        "repro_live1_vs_live2": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 1.1120811104774475,
+          "max_wrist_pos_diff_mm": 4.495739936828613,
+          "max_ref_pos_diff_mm": 9.72288542747441
+        },
+        "frozen_vs_live1": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 1.3243183493614197,
+          "max_wrist_pos_diff_mm": 4.846415996551514,
+          "max_shadow_ref_diff_mm": 4.390265500684444,
+          "max_rot_rt_frob": 1.0964124827378796e-15,
+          "max_pos_rt_m": 3.4021815010030383e-16
+        }
+      },
+      {
+        "pair_id": "dev05",
+        "regime": "normal",
+        "live1": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 132.92750716209412,
+          "first_grip": "29",
+          "first_bad": "none"
+        },
+        "live2": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 133.40923190116882,
+          "first_grip": "30",
+          "first_bad": "none"
+        },
+        "frozen_off": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 132.91029632091522,
+          "first_grip": "29",
+          "first_bad": "none"
+        },
+        "repro_live1_vs_live2": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": false,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.48172473907470703,
+          "max_wrist_pos_diff_mm": 1.620608925819397,
+          "max_ref_pos_diff_mm": 3.529881165551576
+        },
+        "frozen_vs_live1": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.017210841178894043,
+          "max_wrist_pos_diff_mm": 1.4799081087112427,
+          "max_shadow_ref_diff_mm": 4.689021332762962,
+          "max_rot_rt_frob": 1.0400010849839876e-15,
+          "max_pos_rt_m": 1.1443916996305594e-16
+        }
+      },
+      {
+        "pair_id": "dev06",
+        "regime": "shift",
+        "live1": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 137.9999965429306,
+          "first_grip": "31",
+          "first_bad": "none"
+        },
+        "live2": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 137.9999965429306,
+          "first_grip": "31",
+          "first_bad": "none"
+        },
+        "frozen_off": {
+          "clean": 1,
+          "collision": 0,
+          "max_mm": 137.99996674060822,
+          "first_grip": "31",
+          "first_bad": "none"
+        },
+        "repro_live1_vs_live2": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.0,
+          "max_wrist_pos_diff_mm": 1.3840357065200806,
+          "max_ref_pos_diff_mm": 3.730445079837342
+        },
+        "frozen_vs_live1": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 2.9802322387695312e-05,
+          "max_wrist_pos_diff_mm": 1.3508942127227783,
+          "max_shadow_ref_diff_mm": 2.706105370313374,
+          "max_rot_rt_frob": 1.0676204800100904e-15,
+          "max_pos_rt_m": 8.886119947416683e-17
+        }
+      },
+      {
+        "pair_id": "dev07",
+        "regime": "yaw",
+        "live1": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 137.9999965429306,
+          "first_grip": "29",
+          "first_bad": "65"
+        },
+        "live2": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 137.9999965429306,
+          "first_grip": "29",
+          "first_bad": "65"
+        },
+        "frozen_off": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 137.9999965429306,
+          "first_grip": "29",
+          "first_bad": "65"
+        },
+        "repro_live1_vs_live2": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.0,
+          "max_wrist_pos_diff_mm": 10.548727035522461,
+          "max_ref_pos_diff_mm": 27.96844883875497
+        },
+        "frozen_vs_live1": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": true,
+          "max_mm_abs_diff": 0.0,
+          "max_wrist_pos_diff_mm": 6.083923816680908,
+          "max_shadow_ref_diff_mm": 7.438888084374632,
+          "max_rot_rt_frob": 9.64481292270117e-16,
+          "max_pos_rt_m": 1.1443916996305594e-16
+        }
+      },
+      {
+        "pair_id": "dev08",
+        "regime": "shift_yaw",
+        "live1": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 137.9999965429306,
+          "first_grip": "30",
+          "first_bad": "46"
+        },
+        "live2": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 137.9999965429306,
+          "first_grip": "30",
+          "first_bad": "55"
+        },
+        "frozen_off": {
+          "clean": 0,
+          "collision": 1,
+          "max_mm": 137.9999965429306,
+          "first_grip": "30",
+          "first_bad": "55"
+        },
+        "repro_live1_vs_live2": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": false,
+          "max_mm_abs_diff": 0.0,
+          "max_wrist_pos_diff_mm": 25.593673706054688,
+          "max_ref_pos_diff_mm": 50.52138284301637
+        },
+        "frozen_vs_live1": {
+          "clean_match": true,
+          "collision_match": true,
+          "first_grip_match": true,
+          "first_bad_match": false,
+          "max_mm_abs_diff": 0.0,
+          "max_wrist_pos_diff_mm": 31.872358322143555,
+          "max_shadow_ref_diff_mm": 21.05771902843679,
+          "max_rot_rt_frob": 1.147605787812436e-15,
+          "max_pos_rt_m": 1.1857187100668868e-16
+        }
+      }
+    ],
+    "stage_d_saved_reference_check": {
+      "all_clean_match_vs_stage_d": true,
+      "all_collision_match_vs_stage_d": true,
+      "all_first_bad_match_vs_stage_d": true,
+      "max_door_mm_diff_vs_stage_d": 0.6711543271064784
+    }
+  },
+  "main_16_frozen_off_vs_live_off": {
+    "live_source_csv": "local_scratch/stage_d/rollouts.csv",
+    "live_trace_dir": "local_scratch/stage_d/raw_traces",
+    "all_clean_match": true,
+    "all_collision_match": true,
+    "max_door_mm_diff": 4.312202334403992,
+    "max_wrist_pos_diff_mm": 3.542445659637451,
+    "per_layout": [
+      {
+        "pair_id": "r01",
+        "live_clean": 1,
+        "frozen_clean": 1,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "31",
+        "frozen_first_grip": "31",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 4.312202334403992,
+        "max_wrist_pos_diff_mm": 3.542445659637451,
+        "max_shadow_ref_diff_mm": 59.46757124623905
+      },
+      {
+        "pair_id": "r02",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 1,
+        "frozen_collision": 1,
+        "collision_match": true,
+        "live_first_grip": "30",
+        "frozen_first_grip": "30",
+        "live_first_bad": "35",
+        "frozen_first_bad": "34",
+        "max_mm_abs_diff": 0.07706880569458008,
+        "max_wrist_pos_diff_mm": 0.29249343276023865,
+        "max_shadow_ref_diff_mm": 8.64094505155407
+      },
+      {
+        "pair_id": "r03",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 1,
+        "frozen_collision": 1,
+        "collision_match": true,
+        "live_first_grip": "45",
+        "frozen_first_grip": "45",
+        "live_first_bad": "32",
+        "frozen_first_bad": "32",
+        "max_mm_abs_diff": 0.037550926208496094,
+        "max_wrist_pos_diff_mm": 0.20776118338108063,
+        "max_shadow_ref_diff_mm": 7.319059982836755
+      },
+      {
+        "pair_id": "r04",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 1,
+        "frozen_collision": 1,
+        "collision_match": true,
+        "live_first_grip": "37",
+        "frozen_first_grip": "39",
+        "live_first_bad": "30",
+        "frozen_first_bad": "30",
+        "max_mm_abs_diff": 0.10754168033599854,
+        "max_wrist_pos_diff_mm": 0.20500566065311432,
+        "max_shadow_ref_diff_mm": 4.4041125639787095
+      },
+      {
+        "pair_id": "r05",
+        "live_clean": 1,
+        "frozen_clean": 1,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "35",
+        "frozen_first_grip": "35",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 0.04141032695770264,
+        "max_wrist_pos_diff_mm": 0.39845556020736694,
+        "max_shadow_ref_diff_mm": 3.002050466090321
+      },
+      {
+        "pair_id": "r06",
+        "live_clean": 1,
+        "frozen_clean": 1,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "33",
+        "frozen_first_grip": "33",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 0.00903010368347168,
+        "max_wrist_pos_diff_mm": 0.8957969546318054,
+        "max_shadow_ref_diff_mm": 73.56258428025232
+      },
+      {
+        "pair_id": "r07",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 1,
+        "frozen_collision": 1,
+        "collision_match": true,
+        "live_first_grip": "33",
+        "frozen_first_grip": "33",
+        "live_first_bad": "72",
+        "frozen_first_bad": "72",
+        "max_mm_abs_diff": 0.24273991584777832,
+        "max_wrist_pos_diff_mm": 0.3395073711872101,
+        "max_shadow_ref_diff_mm": 13.837731805387378
+      },
+      {
+        "pair_id": "r08",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 1,
+        "frozen_collision": 1,
+        "collision_match": true,
+        "live_first_grip": "32",
+        "frozen_first_grip": "32",
+        "live_first_bad": "58",
+        "frozen_first_bad": "58",
+        "max_mm_abs_diff": 0.23317337036132812,
+        "max_wrist_pos_diff_mm": 0.16980485618114471,
+        "max_shadow_ref_diff_mm": 6.335562092456888
+      },
+      {
+        "pair_id": "r09",
+        "live_clean": 1,
+        "frozen_clean": 1,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "36",
+        "frozen_first_grip": "35",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 0.11369585990905762,
+        "max_wrist_pos_diff_mm": 0.18166881799697876,
+        "max_shadow_ref_diff_mm": 6.804288496132432
+      },
+      {
+        "pair_id": "r10",
+        "live_clean": 1,
+        "frozen_clean": 1,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "35",
+        "frozen_first_grip": "35",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 0.21064281463623047,
+        "max_wrist_pos_diff_mm": 0.2744307219982147,
+        "max_shadow_ref_diff_mm": 5.7100111411766
+      },
+      {
+        "pair_id": "r11",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "36",
+        "frozen_first_grip": "36",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 0.5463436245918274,
+        "max_wrist_pos_diff_mm": 0.31435686349868774,
+        "max_shadow_ref_diff_mm": 7.427172601524454
+      },
+      {
+        "pair_id": "r12",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "36",
+        "frozen_first_grip": "36",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 0.12204796075820923,
+        "max_wrist_pos_diff_mm": 0.15151965618133545,
+        "max_shadow_ref_diff_mm": 7.441872103332185
+      },
+      {
+        "pair_id": "r13",
+        "live_clean": 1,
+        "frozen_clean": 1,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "33",
+        "frozen_first_grip": "33",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 0.03489851951599121,
+        "max_wrist_pos_diff_mm": 0.23071223497390747,
+        "max_shadow_ref_diff_mm": 4.3884542591477755
+      },
+      {
+        "pair_id": "r14",
+        "live_clean": 1,
+        "frozen_clean": 1,
+        "clean_match": true,
+        "live_collision": 0,
+        "frozen_collision": 0,
+        "collision_match": true,
+        "live_first_grip": "31",
+        "frozen_first_grip": "31",
+        "live_first_bad": "none",
+        "frozen_first_bad": "none",
+        "max_mm_abs_diff": 0.0,
+        "max_wrist_pos_diff_mm": 0.3933153450489044,
+        "max_shadow_ref_diff_mm": 32.07191982262319
+      },
+      {
+        "pair_id": "r15",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 1,
+        "frozen_collision": 1,
+        "collision_match": true,
+        "live_first_grip": "32",
+        "frozen_first_grip": "32",
+        "live_first_bad": "67",
+        "frozen_first_bad": "67",
+        "max_mm_abs_diff": 0.0,
+        "max_wrist_pos_diff_mm": 0.19949974119663239,
+        "max_shadow_ref_diff_mm": 5.608821780994996
+      },
+      {
+        "pair_id": "r16",
+        "live_clean": 0,
+        "frozen_clean": 0,
+        "clean_match": true,
+        "live_collision": 1,
+        "frozen_collision": 1,
+        "collision_match": true,
+        "live_first_grip": "30",
+        "frozen_first_grip": "30",
+        "live_first_bad": "67",
+        "frozen_first_bad": "67",
+        "max_mm_abs_diff": 0.0,
+        "max_wrist_pos_diff_mm": 0.1383306086063385,
+        "max_shadow_ref_diff_mm": 18.073890607168202
+      }
+    ]
+  },
+  "runtime_telemetry": {
+    "vram_start_mib": 22,
+    "vram_peak_mib": 4874,
+    "vram_total_mib": 32607,
+    "elapsed_s": 675.8
+  }
+}

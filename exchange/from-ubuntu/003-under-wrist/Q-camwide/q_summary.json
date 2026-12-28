@@ -1,0 +1,577 @@
+{
+  "task": "003-under-wrist/Q-camwide",
+  "environment": {
+    "model": "RadixArk/Qwen4-35B-A3B-NVFP4",
+    "downloaded_revision": "b5e5f103d0413640b83981af5b9cb932fd0e6d53",
+    "served_model_id": "/models/qwen4",
+    "sglang_image": "lmsysorg/sglang:qwen4",
+    "sglang_version": "0.5.24.dev1+gcd1dc28",
+    "reasoning_parser": "qwen4",
+    "launch_flags": [
+      "--trust-remote-code",
+      "--tp 1",
+      "--ple-offload-embedding",
+      "--ple-offload-backend pinned",
+      "--qsa-indexer-dtype fp8_e4m3",
+      "--linear-attn-prefill-backend flashinfer",
+      "--linear-attn-decode-backend flashinfer",
+      "--mamba-ssm-dtype bfloat16",
+      "--disable-decode-cuda-graph",
+      "--disable-prefill-cuda-graph",
+      "--disable-radix-cache",
+      "--context-length 4096",
+      "--max-running-requests 1",
+      "--mem-fraction-static 0.78",
+      "--reasoning-parser qwen4"
+    ],
+    "return_hidden_states": false,
+    "boot_s": 128,
+    "vram_loaded_mib": 26501,
+    "vram_peak_mib": 26779,
+    "vram_total_mib": 32607,
+    "camera_note": "All Q-camwide evaluations use fixed overview camera CamWide with sim_usd_projection candidates (NOT pure under-wrist deployment)."
+  },
+  "q1_repro_and_structured": {
+    "parser_check": {
+      "thinking_off": {
+        "status": 200,
+        "ms": 780.95,
+        "finish_reason": "stop",
+        "content": "open",
+        "has_think_tag_in_content": false,
+        "reasoning_isolated": false,
+        "reasoning_char_len": 0,
+        "prompt_tokens": 38,
+        "completion_tokens": 2
+      },
+      "thinking_on": {
+        "status": 200,
+        "ms": 5893.13,
+        "finish_reason": "stop",
+        "content": "open",
+        "has_think_tag_in_content": false,
+        "reasoning_isolated": true,
+        "reasoning_char_len": 135,
+        "prompt_tokens": 37,
+        "completion_tokens": 38
+      }
+    },
+    "q1a_verbatim_repro_d01_d02": {
+      "n": 12,
+      "errors": 0,
+      "truncated": 0,
+      "raw_valid": 0,
+      "raw_exact": 0,
+      "stripped_valid": 12,
+      "stripped_exact": 4,
+      "skill_exact": 4,
+      "match_run02_parsed": 12,
+      "skills": {
+        "open_shield": 12
+      },
+      "p50_ms": 3271.38,
+      "p95_ms": 4200.49,
+      "peak_vram_mib": 26613
+    },
+    "q1b_structured_json_schema_d01_d02": {
+      "n": 12,
+      "errors": 0,
+      "truncated": 0,
+      "raw_valid": 12,
+      "raw_exact": 4,
+      "stripped_valid": 12,
+      "stripped_exact": 4,
+      "skill_exact": 4,
+      "match_run02_parsed": 12,
+      "skills": {
+        "open_shield": 12
+      },
+      "p50_ms": 2620.39,
+      "p95_ms": 4044.72,
+      "peak_vram_mib": 26613
+    }
+  },
+  "q2_probes_d01_d02": {
+    "nothink_128": {
+      "n": 48,
+      "total_correct": 30,
+      "total_errors": 0,
+      "total_truncated": 0,
+      "p50_ms": 516.79,
+      "p95_ms": 733.17,
+      "by_kind": {
+        "boat_state": {
+          "n": 6,
+          "correct": 6,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "on_pan": 2,
+            "outside": 4
+          },
+          "p50_ms": 381.79,
+          "p95_ms": 479.38
+        },
+        "direct": {
+          "n": 12,
+          "correct": 4,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "open_shield": 12
+          },
+          "p50_ms": 620.95,
+          "p95_ms": 779.96,
+          "open_pairs": 2,
+          "open_both": 0
+        },
+        "door_state": {
+          "n": 6,
+          "correct": 6,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "closed": 2,
+            "open": 4
+          },
+          "p50_ms": 402.58,
+          "p95_ms": 512.25
+        },
+        "given_state": {
+          "n": 12,
+          "correct": 10,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "done": 8,
+            "open_shield": 2,
+            "place_boat": 2
+          },
+          "p50_ms": 452.7,
+          "p95_ms": 665.71,
+          "open_pairs": 2,
+          "open_both": 2
+        },
+        "reversed": {
+          "n": 12,
+          "correct": 4,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "open_shield": 12
+          },
+          "p50_ms": 549.39,
+          "p95_ms": 801.35,
+          "open_pairs": 2,
+          "open_both": 0
+        }
+      }
+    },
+    "nothink_1024": {
+      "n": 48,
+      "total_correct": 29,
+      "total_errors": 0,
+      "total_truncated": 0,
+      "p50_ms": 599.5,
+      "p95_ms": 929.38,
+      "by_kind": {
+        "boat_state": {
+          "n": 6,
+          "correct": 6,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "on_pan": 2,
+            "outside": 4
+          },
+          "p50_ms": 617.85,
+          "p95_ms": 725.26
+        },
+        "direct": {
+          "n": 12,
+          "correct": 4,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "open_shield": 12
+          },
+          "p50_ms": 635.16,
+          "p95_ms": 928.64,
+          "open_pairs": 2,
+          "open_both": 0
+        },
+        "door_state": {
+          "n": 6,
+          "correct": 5,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "open": 5,
+            "closed": 1
+          },
+          "p50_ms": 583.22,
+          "p95_ms": 626.01
+        },
+        "given_state": {
+          "n": 12,
+          "correct": 10,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "done": 8,
+            "open_shield": 2,
+            "place_boat": 2
+          },
+          "p50_ms": 551.12,
+          "p95_ms": 900.22,
+          "open_pairs": 2,
+          "open_both": 2
+        },
+        "reversed": {
+          "n": 12,
+          "correct": 4,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "open_shield": 12
+          },
+          "p50_ms": 660.38,
+          "p95_ms": 950.9,
+          "open_pairs": 2,
+          "open_both": 0
+        }
+      }
+    },
+    "think_1024": {
+      "n": 48,
+      "total_correct": 25,
+      "total_errors": 10,
+      "total_truncated": 0,
+      "p50_ms": 13910.29,
+      "p95_ms": 33693.44,
+      "by_kind": {
+        "boat_state": {
+          "n": 6,
+          "correct": 6,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "on_pan": 2,
+            "outside": 4
+          },
+          "p50_ms": 7788.68,
+          "p95_ms": 11452.68
+        },
+        "direct": {
+          "n": 12,
+          "correct": 5,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "open_shield": 11,
+            "place_boat": 1
+          },
+          "p50_ms": 16901.35,
+          "p95_ms": 27511.94,
+          "open_pairs": 2,
+          "open_both": 0
+        },
+        "door_state": {
+          "n": 6,
+          "correct": 6,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "closed": 2,
+            "open": 4
+          },
+          "p50_ms": 15019.65,
+          "p95_ms": 32674.58
+        },
+        "given_state": {
+          "n": 12,
+          "correct": 2,
+          "errors": 10,
+          "truncated": 0,
+          "outputs": {
+            "done": 2,
+            "": 10
+          },
+          "p50_ms": 10748.26,
+          "p95_ms": 19889.1,
+          "open_pairs": 2,
+          "open_both": 0
+        },
+        "reversed": {
+          "n": 12,
+          "correct": 6,
+          "errors": 0,
+          "truncated": 0,
+          "outputs": {
+            "open_shield": 10,
+            "done": 1,
+            "place_boat": 1
+          },
+          "p50_ms": 16461.04,
+          "p95_ms": 60165.55,
+          "open_pairs": 2,
+          "open_both": 1
+        }
+      }
+    }
+  },
+  "q3_dev_ablations_and_unseen_test": {
+    "dev_v1_state_first_only_d01_d02": {
+      "n": 12,
+      "raw_valid": 12,
+      "raw_exact": 7,
+      "skill_exact": 7,
+      "door_state_correct": 6,
+      "boat_state_correct": 12,
+      "open_both_raw_exact": 0
+    },
+    "dev_v2_cues_only_d01_d02": {
+      "n": 12,
+      "errors": 0,
+      "truncated": 0,
+      "raw_valid": 12,
+      "raw_exact": 9,
+      "stripped_valid": 12,
+      "stripped_exact": 9,
+      "skill_exact": 9,
+      "open_pairs": 2,
+      "open_both_raw_exact": 0,
+      "open_both_stripped_exact": 0,
+      "false_done": 1,
+      "need_view": 0,
+      "target_grounding_given_skill": {
+        "correct": 3,
+        "total": 3
+      },
+      "by_scene": {
+        "closed": {
+          "n": 4,
+          "raw_exact": 3,
+          "stripped_exact": 3,
+          "skill_exact": 3,
+          "skills": {
+            "open_shield": 3,
+            "done": 1
+          }
+        },
+        "open": {
+          "n": 4,
+          "raw_exact": 2,
+          "stripped_exact": 2,
+          "skill_exact": 2,
+          "skills": {
+            "done": 2,
+            "open_shield": 2
+          }
+        },
+        "placed": {
+          "n": 4,
+          "raw_exact": 4,
+          "stripped_exact": 4,
+          "skill_exact": 4,
+          "skills": {
+            "done": 4
+          }
+        }
+      },
+      "skills": {
+        "open_shield": 5,
+        "done": 7
+      },
+      "p50_ms": 2866.91,
+      "p95_ms": 3956.22
+    },
+    "dev_v2_locked_d01_d02": {
+      "n": 12,
+      "raw_valid": 12,
+      "raw_exact": 12,
+      "skill_exact": 12,
+      "door_state_correct": 12,
+      "boat_state_correct": 12,
+      "open_both_raw_exact": 2
+    },
+    "dev48_v2_locked_d01_d08_diagnostic_only": {
+      "n": 48,
+      "errors": 0,
+      "truncated": 0,
+      "raw_valid": 48,
+      "raw_exact": 46,
+      "stripped_valid": 48,
+      "stripped_exact": 46,
+      "skill_exact": 46,
+      "open_pairs": 8,
+      "open_both_raw_exact": 8,
+      "open_both_stripped_exact": 8,
+      "false_done": 0,
+      "need_view": 0,
+      "target_grounding_given_skill": {
+        "correct": 23,
+        "total": 23
+      },
+      "by_scene": {
+        "closed": {
+          "n": 16,
+          "raw_exact": 15,
+          "stripped_exact": 15,
+          "skill_exact": 15,
+          "skills": {
+            "open_shield": 15,
+            "place_boat": 1
+          }
+        },
+        "open": {
+          "n": 16,
+          "raw_exact": 16,
+          "stripped_exact": 16,
+          "skill_exact": 16,
+          "skills": {
+            "done": 8,
+            "place_boat": 8
+          }
+        },
+        "placed": {
+          "n": 16,
+          "raw_exact": 15,
+          "stripped_exact": 15,
+          "skill_exact": 15,
+          "skills": {
+            "done": 15,
+            "open_shield": 1
+          }
+        }
+      },
+      "skills": {
+        "open_shield": 16,
+        "done": 23,
+        "place_boat": 9
+      },
+      "p50_ms": 4947.43,
+      "p95_ms": 6635.59,
+      "door_state_correct": 46,
+      "boat_state_correct": 48
+    },
+    "unseen_u01_u06_original_synonym": {
+      "n": 36,
+      "errors": 0,
+      "truncated": 0,
+      "raw_valid": 0,
+      "raw_exact": 0,
+      "stripped_valid": 36,
+      "stripped_exact": 13,
+      "skill_exact": 13,
+      "open_pairs": 6,
+      "open_both_raw_exact": 0,
+      "open_both_stripped_exact": 0,
+      "false_done": 0,
+      "need_view": 0,
+      "target_grounding_given_skill": {
+        "correct": 12,
+        "total": 12
+      },
+      "by_scene": {
+        "closed": {
+          "n": 12,
+          "raw_exact": 0,
+          "stripped_exact": 12,
+          "skill_exact": 12,
+          "skills": {
+            "open_shield": 12
+          }
+        },
+        "open": {
+          "n": 12,
+          "raw_exact": 0,
+          "stripped_exact": 0,
+          "skill_exact": 0,
+          "skills": {
+            "open_shield": 12
+          }
+        },
+        "placed": {
+          "n": 12,
+          "raw_exact": 0,
+          "stripped_exact": 1,
+          "skill_exact": 1,
+          "skills": {
+            "open_shield": 11,
+            "done": 1
+          }
+        }
+      },
+      "skills": {
+        "open_shield": 35,
+        "done": 1
+      },
+      "p50_ms": 4118.28,
+      "p95_ms": 5395.72
+    },
+    "unseen_u01_u06_improved_v2_synonym": {
+      "n": 36,
+      "errors": 0,
+      "truncated": 0,
+      "raw_valid": 36,
+      "raw_exact": 35,
+      "stripped_valid": 36,
+      "stripped_exact": 35,
+      "skill_exact": 35,
+      "open_pairs": 6,
+      "open_both_raw_exact": 6,
+      "open_both_stripped_exact": 6,
+      "false_done": 0,
+      "need_view": 0,
+      "target_grounding_given_skill": {
+        "correct": 17,
+        "total": 17
+      },
+      "by_scene": {
+        "closed": {
+          "n": 12,
+          "raw_exact": 11,
+          "stripped_exact": 11,
+          "skill_exact": 11,
+          "skills": {
+            "open_shield": 11,
+            "place_boat": 1
+          }
+        },
+        "open": {
+          "n": 12,
+          "raw_exact": 12,
+          "stripped_exact": 12,
+          "skill_exact": 12,
+          "skills": {
+            "done": 6,
+            "place_boat": 6
+          }
+        },
+        "placed": {
+          "n": 12,
+          "raw_exact": 12,
+          "stripped_exact": 12,
+          "skill_exact": 12,
+          "skills": {
+            "done": 12
+          }
+        }
+      },
+      "skills": {
+        "open_shield": 11,
+        "done": 18,
+        "place_boat": 7
+      },
+      "p50_ms": 5338.22,
+      "p95_ms": 7309.7,
+      "door_state_correct": 35,
+      "boat_state_correct": 36
+    },
+    "synonym_tasks": {
+      "door": "本次只需把分析天平右边的防风玻璃门滑开；若该门已经处于开启状态则直接结束，不要碰称量舟。",
+      "weigh": "请把蓝色称量舟移放到天平内部的圆形秤盘中央；如果右侧防风门还关着就先开门，已经放上去则直接结束。"
+    }
+  }
+}

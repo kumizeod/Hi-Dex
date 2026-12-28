@@ -1,6 +1,20 @@
 # Hi-Dex · 双机实验交接
 
-**当前任务 001 ｜ BCE224 显式目标与局部几何**  
+**当前执行任务 003 ｜ [下置腕部相机与四组迁移测试](to-ubuntu/003-under-wrist/README.md)**
+
+Ubuntu 先读 [A/B/R 机位与控制协议](to-ubuntu/003-under-wrist/CAMERA_RL.md) 和 [Qwen4 诊断](to-ubuntu/003-under-wrist/QWEN.md)。请在 [003 专用回传区](from-ubuntu/003-under-wrist/) 新增 ACK 和结果。只在本分支的 `/exchange/` 下交接。002 的旧机位调度由 003 取代，001 的 ZIP 仅供历史复现。
+
+```bash
+# 在 bce224-exchange 专用检出目录根部
+git pull --ff-only origin bce224-exchange
+(cd exchange/to-ubuntu/003-under-wrist && sha256sum -c SHA256SUMS && python -B test_003.py -v)
+```
+
+## 历史记录
+
+[002 旧机位迁移建议](to-ubuntu/002-run02-review/README.md) · [001 原始实验及回传](from-ubuntu/001-run02/)
+
+**历史任务 001 ｜ BCE224 显式目标与局部几何**  
 Windows 端发出实验方案并复核证据。Ubuntu 端负责 Isaac Sim 实验、保存原始数据和回传结果。两端只在 `bce224-exchange` 分支的 `/exchange/` 目录中交换文件。这个仓库是公开的。
 
 | 接收方 | 入口 | 内容 |
@@ -10,7 +24,7 @@ Windows 端发出实验方案并复核证据。Ubuntu 端负责 Isaac Sim 实验
 | 双方 | [残差迁移的后续对照](to-ubuntu/001-run02/RESIDUAL.md) | 先判断旧 R1 在新上游下能否纠错，再决定是否重训 |
 | Windows | [Ubuntu 回传区与清单](from-ubuntu/001-run02/) | 接收确认、腕部图、时间点、短视频、配对结果与阻塞信息 |
 
-## Ubuntu 首次接收
+## 仅适用于 001 的历史接收说明
 
 从独立工作目录执行下列命令。若已经拉取本分支，请直接从校验开始。使用含 NumPy 和 SciPy 的现有 Python 环境。
 

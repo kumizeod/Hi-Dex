@@ -1,0 +1,956 @@
+{
+  "mode": "main",
+  "rows": 416,
+  "arms": {
+    "U0/off": {
+      "N": 32,
+      "clean": 18,
+      "collisions": 6,
+      "reached_120": 24,
+      "by_event": {
+        "clean": 18,
+        "short_no_collision": 8,
+        "bad_after_grip": 6
+      },
+      "clean_by_regime": {
+        "normal": 8,
+        "shift": 4,
+        "yaw": 5,
+        "shift_yaw": 1
+      }
+    },
+    "U0/R1": {
+      "N": 32,
+      "clean": 14,
+      "collisions": 8,
+      "reached_120": 20,
+      "by_event": {
+        "clean": 14,
+        "short_no_collision": 10,
+        "bad_after_grip": 6,
+        "bad_no_grip": 1,
+        "bad_before_grip": 1
+      },
+      "clean_by_regime": {
+        "normal": 7,
+        "shift": 2,
+        "yaw": 4,
+        "shift_yaw": 1
+      }
+    },
+    "U1/off": {
+      "N": 32,
+      "clean": 18,
+      "collisions": 9,
+      "reached_120": 26,
+      "by_event": {
+        "clean": 18,
+        "short_no_collision": 5,
+        "bad_after_grip": 7,
+        "bad_before_grip": 1,
+        "bad_no_grip": 1
+      },
+      "clean_by_regime": {
+        "normal": 8,
+        "shift": 7,
+        "yaw": 2,
+        "shift_yaw": 1
+      }
+    },
+    "U1/R1": {
+      "N": 32,
+      "clean": 6,
+      "collisions": 20,
+      "reached_120": 22,
+      "by_event": {
+        "bad_no_grip": 3,
+        "short_no_collision": 6,
+        "bad_after_grip": 12,
+        "bad_before_grip": 5,
+        "clean": 6
+      },
+      "clean_by_regime": {
+        "normal": 2,
+        "shift": 4,
+        "yaw": 0,
+        "shift_yaw": 0
+      }
+    },
+    "U1/slide": {
+      "N": 32,
+      "clean": 14,
+      "collisions": 11,
+      "reached_120": 22,
+      "by_event": {
+        "clean": 14,
+        "short_no_collision": 7,
+        "bad_after_grip": 8,
+        "bad_before_grip": 2,
+        "bad_no_grip": 1
+      },
+      "clean_by_regime": {
+        "normal": 8,
+        "shift": 4,
+        "yaw": 1,
+        "shift_yaw": 1
+      }
+    },
+    "U0/R0/401": {
+      "N": 32,
+      "clean": 17,
+      "collisions": 10,
+      "reached_120": 27,
+      "by_event": {
+        "clean": 17,
+        "bad_before_grip": 2,
+        "short_no_collision": 5,
+        "bad_no_grip": 1,
+        "bad_after_grip": 7
+      },
+      "clean_by_regime": {
+        "normal": 8,
+        "shift": 5,
+        "yaw": 2,
+        "shift_yaw": 2
+      }
+    },
+    "U0/Rnew/401": {
+      "N": 32,
+      "clean": 15,
+      "collisions": 13,
+      "reached_120": 27,
+      "by_event": {
+        "clean": 15,
+        "bad_before_grip": 2,
+        "bad_after_grip": 9,
+        "short_no_collision": 4,
+        "bad_same_tick": 1,
+        "bad_no_grip": 1
+      },
+      "clean_by_regime": {
+        "normal": 7,
+        "shift": 5,
+        "yaw": 1,
+        "shift_yaw": 2
+      }
+    },
+    "U1/R0/401": {
+      "N": 32,
+      "clean": 10,
+      "collisions": 3,
+      "reached_120": 13,
+      "by_event": {
+        "short_no_collision": 19,
+        "clean": 10,
+        "bad_after_grip": 3
+      },
+      "clean_by_regime": {
+        "normal": 6,
+        "shift": 4,
+        "yaw": 0,
+        "shift_yaw": 0
+      }
+    },
+    "U1/Rnew/401": {
+      "N": 32,
+      "clean": 17,
+      "collisions": 4,
+      "reached_120": 21,
+      "by_event": {
+        "clean": 17,
+        "short_no_collision": 11,
+        "bad_after_grip": 4
+      },
+      "clean_by_regime": {
+        "normal": 8,
+        "shift": 5,
+        "yaw": 3,
+        "shift_yaw": 1
+      }
+    },
+    "U0/R0/409": {
+      "N": 32,
+      "clean": 12,
+      "collisions": 8,
+      "reached_120": 20,
+      "by_event": {
+        "clean": 12,
+        "short_no_collision": 12,
+        "bad_before_grip": 3,
+        "bad_after_grip": 5
+      },
+      "clean_by_regime": {
+        "normal": 7,
+        "shift": 4,
+        "yaw": 1,
+        "shift_yaw": 0
+      }
+    },
+    "U0/Rnew/409": {
+      "N": 32,
+      "clean": 14,
+      "collisions": 8,
+      "reached_120": 22,
+      "by_event": {
+        "clean": 14,
+        "short_no_collision": 10,
+        "bad_no_grip": 1,
+        "bad_after_grip": 7
+      },
+      "clean_by_regime": {
+        "normal": 8,
+        "shift": 2,
+        "yaw": 3,
+        "shift_yaw": 1
+      }
+    },
+    "U1/R0/409": {
+      "N": 32,
+      "clean": 16,
+      "collisions": 9,
+      "reached_120": 24,
+      "by_event": {
+        "clean": 16,
+        "short_no_collision": 7,
+        "bad_after_grip": 6,
+        "bad_before_grip": 2,
+        "bad_no_grip": 1
+      },
+      "clean_by_regime": {
+        "normal": 8,
+        "shift": 6,
+        "yaw": 2,
+        "shift_yaw": 0
+      }
+    },
+    "U1/Rnew/409": {
+      "N": 32,
+      "clean": 14,
+      "collisions": 11,
+      "reached_120": 23,
+      "by_event": {
+        "clean": 14,
+        "short_no_collision": 7,
+        "bad_after_grip": 9,
+        "bad_before_grip": 1,
+        "bad_no_grip": 1
+      },
+      "clean_by_regime": {
+        "normal": 8,
+        "shift": 5,
+        "yaw": 0,
+        "shift_yaw": 1
+      }
+    }
+  },
+  "contrasts": {
+    "U0/R1 minus U0/off": {
+      "N": 32,
+      "before": 18,
+      "after": 14,
+      "W": 1,
+      "D": 5,
+      "wins": [
+        "h07"
+      ],
+      "losses": [
+        "h03",
+        "h17",
+        "h18",
+        "h23",
+        "h30"
+      ],
+      "net_pp": -12.5,
+      "rescue_rate": 0.07142857142857142,
+      "loss_rate": 0.2777777777777778,
+      "net_count_by_block": {
+        "k1": -1,
+        "k2": 1,
+        "k3": 0,
+        "k4": 0,
+        "k5": -2,
+        "k6": -1,
+        "k7": 0,
+        "k8": -1
+      },
+      "event_pairs": {
+        "clean -> clean": 13,
+        "clean -> short_no_collision": 3,
+        "short_no_collision -> short_no_collision": 7,
+        "bad_after_grip -> bad_after_grip": 5,
+        "bad_after_grip -> clean": 1,
+        "clean -> bad_no_grip": 1,
+        "short_no_collision -> bad_before_grip": 1,
+        "clean -> bad_after_grip": 1
+      },
+      "collision_change": 2
+    },
+    "U1/R1 minus U1/off": {
+      "N": 32,
+      "before": 18,
+      "after": 6,
+      "W": 0,
+      "D": 12,
+      "wins": [],
+      "losses": [
+        "h01",
+        "h02",
+        "h05",
+        "h06",
+        "h09",
+        "h10",
+        "h12",
+        "h13",
+        "h19",
+        "h21",
+        "h23",
+        "h29"
+      ],
+      "net_pp": -37.5,
+      "rescue_rate": 0.0,
+      "loss_rate": 0.6666666666666666,
+      "net_count_by_block": {
+        "k1": -2,
+        "k2": -2,
+        "k3": -3,
+        "k4": -1,
+        "k5": -1,
+        "k6": -2,
+        "k7": 0,
+        "k8": -1
+      },
+      "event_pairs": {
+        "clean -> bad_no_grip": 2,
+        "clean -> short_no_collision": 1,
+        "short_no_collision -> short_no_collision": 5,
+        "clean -> bad_after_grip": 5,
+        "clean -> bad_before_grip": 4,
+        "bad_after_grip -> bad_after_grip": 7,
+        "bad_before_grip -> bad_before_grip": 1,
+        "clean -> clean": 6,
+        "bad_no_grip -> bad_no_grip": 1
+      },
+      "collision_change": 11
+    },
+    "U1/slide minus U1/off": {
+      "N": 32,
+      "before": 18,
+      "after": 14,
+      "W": 0,
+      "D": 4,
+      "wins": [],
+      "losses": [
+        "h06",
+        "h18",
+        "h19",
+        "h22"
+      ],
+      "net_pp": -12.5,
+      "rescue_rate": 0.0,
+      "loss_rate": 0.2222222222222222,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": -1,
+        "k3": 0,
+        "k4": 0,
+        "k5": -2,
+        "k6": -1,
+        "k7": 0,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 14,
+        "short_no_collision -> short_no_collision": 5,
+        "clean -> bad_after_grip": 1,
+        "bad_after_grip -> bad_after_grip": 7,
+        "bad_before_grip -> bad_before_grip": 1,
+        "clean -> short_no_collision": 2,
+        "clean -> bad_before_grip": 1,
+        "bad_no_grip -> bad_no_grip": 1
+      },
+      "collision_change": 2
+    },
+    "U0/R0/401 minus U0/off": {
+      "N": 32,
+      "before": 18,
+      "after": 17,
+      "W": 3,
+      "D": 4,
+      "wins": [
+        "h22",
+        "h27",
+        "h32"
+      ],
+      "losses": [
+        "h03",
+        "h11",
+        "h23",
+        "h31"
+      ],
+      "net_pp": -3.125,
+      "rescue_rate": 0.21428571428571427,
+      "loss_rate": 0.2222222222222222,
+      "net_count_by_block": {
+        "k1": -1,
+        "k2": 0,
+        "k3": -1,
+        "k4": 0,
+        "k5": 0,
+        "k6": 0,
+        "k7": 1,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 14,
+        "clean -> bad_before_grip": 2,
+        "short_no_collision -> short_no_collision": 5,
+        "bad_after_grip -> bad_no_grip": 1,
+        "bad_after_grip -> bad_after_grip": 5,
+        "short_no_collision -> clean": 3,
+        "clean -> bad_after_grip": 2
+      },
+      "collision_change": 4
+    },
+    "U0/Rnew/401 minus U0/off": {
+      "N": 32,
+      "before": 18,
+      "after": 15,
+      "W": 3,
+      "D": 6,
+      "wins": [
+        "h04",
+        "h06",
+        "h22"
+      ],
+      "losses": [
+        "h03",
+        "h10",
+        "h11",
+        "h13",
+        "h23",
+        "h31"
+      ],
+      "net_pp": -9.375,
+      "rescue_rate": 0.21428571428571427,
+      "loss_rate": 0.3333333333333333,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": 1,
+        "k3": -2,
+        "k4": -1,
+        "k5": 0,
+        "k6": 0,
+        "k7": 0,
+        "k8": -1
+      },
+      "event_pairs": {
+        "clean -> clean": 12,
+        "clean -> bad_before_grip": 2,
+        "short_no_collision -> clean": 2,
+        "bad_after_grip -> clean": 1,
+        "bad_after_grip -> bad_after_grip": 5,
+        "clean -> bad_after_grip": 4,
+        "short_no_collision -> short_no_collision": 4,
+        "short_no_collision -> bad_same_tick": 1,
+        "short_no_collision -> bad_no_grip": 1
+      },
+      "collision_change": 7
+    },
+    "U1/R0/401 minus U1/off": {
+      "N": 32,
+      "before": 18,
+      "after": 10,
+      "W": 1,
+      "D": 9,
+      "wins": [
+        "h14"
+      ],
+      "losses": [
+        "h01",
+        "h12",
+        "h18",
+        "h19",
+        "h22",
+        "h23",
+        "h25",
+        "h26",
+        "h30"
+      ],
+      "net_pp": -25.0,
+      "rescue_rate": 0.07142857142857142,
+      "loss_rate": 0.5,
+      "net_count_by_block": {
+        "k1": -1,
+        "k2": 0,
+        "k3": -1,
+        "k4": 1,
+        "k5": -2,
+        "k6": -2,
+        "k7": -2,
+        "k8": -1
+      },
+      "event_pairs": {
+        "clean -> short_no_collision": 9,
+        "clean -> clean": 9,
+        "short_no_collision -> short_no_collision": 5,
+        "bad_after_grip -> short_no_collision": 3,
+        "bad_after_grip -> bad_after_grip": 3,
+        "bad_before_grip -> short_no_collision": 1,
+        "bad_after_grip -> clean": 1,
+        "bad_no_grip -> short_no_collision": 1
+      },
+      "collision_change": -6
+    },
+    "U1/Rnew/401 minus U1/off": {
+      "N": 32,
+      "before": 18,
+      "after": 17,
+      "W": 3,
+      "D": 4,
+      "wins": [
+        "h11",
+        "h14",
+        "h27"
+      ],
+      "losses": [
+        "h06",
+        "h22",
+        "h23",
+        "h26"
+      ],
+      "net_pp": -3.125,
+      "rescue_rate": 0.21428571428571427,
+      "loss_rate": 0.2222222222222222,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": -1,
+        "k3": 1,
+        "k4": 1,
+        "k5": 0,
+        "k6": -2,
+        "k7": 0,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 14,
+        "short_no_collision -> short_no_collision": 4,
+        "clean -> bad_after_grip": 1,
+        "bad_after_grip -> short_no_collision": 3,
+        "bad_after_grip -> bad_after_grip": 3,
+        "bad_before_grip -> clean": 1,
+        "bad_after_grip -> clean": 1,
+        "clean -> short_no_collision": 3,
+        "bad_no_grip -> short_no_collision": 1,
+        "short_no_collision -> clean": 1
+      },
+      "collision_change": -5
+    },
+    "U0/R0/409 minus U0/off": {
+      "N": 32,
+      "before": 18,
+      "after": 12,
+      "W": 1,
+      "D": 7,
+      "wins": [
+        "h14"
+      ],
+      "losses": [
+        "h03",
+        "h11",
+        "h12",
+        "h18",
+        "h19",
+        "h21",
+        "h31"
+      ],
+      "net_pp": -18.75,
+      "rescue_rate": 0.07142857142857142,
+      "loss_rate": 0.3888888888888889,
+      "net_count_by_block": {
+        "k1": -1,
+        "k2": 0,
+        "k3": -2,
+        "k4": 1,
+        "k5": -2,
+        "k6": -1,
+        "k7": 0,
+        "k8": -1
+      },
+      "event_pairs": {
+        "clean -> clean": 11,
+        "clean -> short_no_collision": 4,
+        "short_no_collision -> short_no_collision": 8,
+        "bad_after_grip -> bad_before_grip": 1,
+        "bad_after_grip -> bad_after_grip": 4,
+        "clean -> bad_before_grip": 2,
+        "bad_after_grip -> clean": 1,
+        "clean -> bad_after_grip": 1
+      },
+      "collision_change": 2
+    },
+    "U0/Rnew/409 minus U0/off": {
+      "N": 32,
+      "before": 18,
+      "after": 14,
+      "W": 0,
+      "D": 4,
+      "wins": [],
+      "losses": [
+        "h10",
+        "h18",
+        "h19",
+        "h23"
+      ],
+      "net_pp": -12.5,
+      "rescue_rate": 0.0,
+      "loss_rate": 0.2222222222222222,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": 0,
+        "k3": -1,
+        "k4": 0,
+        "k5": -2,
+        "k6": -1,
+        "k7": 0,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 14,
+        "short_no_collision -> short_no_collision": 8,
+        "bad_after_grip -> bad_no_grip": 1,
+        "bad_after_grip -> bad_after_grip": 5,
+        "clean -> bad_after_grip": 2,
+        "clean -> short_no_collision": 2
+      },
+      "collision_change": 2
+    },
+    "U1/R0/409 minus U1/off": {
+      "N": 32,
+      "before": 18,
+      "after": 16,
+      "W": 1,
+      "D": 3,
+      "wins": [
+        "h07"
+      ],
+      "losses": [
+        "h06",
+        "h12",
+        "h19"
+      ],
+      "net_pp": -6.25,
+      "rescue_rate": 0.07142857142857142,
+      "loss_rate": 0.16666666666666666,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": 0,
+        "k3": -1,
+        "k4": 0,
+        "k5": -1,
+        "k6": 0,
+        "k7": 0,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 15,
+        "short_no_collision -> short_no_collision": 5,
+        "clean -> bad_after_grip": 1,
+        "bad_after_grip -> clean": 1,
+        "bad_after_grip -> bad_after_grip": 5,
+        "bad_before_grip -> short_no_collision": 1,
+        "clean -> bad_before_grip": 1,
+        "bad_after_grip -> bad_before_grip": 1,
+        "clean -> short_no_collision": 1,
+        "bad_no_grip -> bad_no_grip": 1
+      },
+      "collision_change": 0
+    },
+    "U1/Rnew/409 minus U1/off": {
+      "N": 32,
+      "before": 18,
+      "after": 14,
+      "W": 0,
+      "D": 4,
+      "wins": [],
+      "losses": [
+        "h06",
+        "h18",
+        "h19",
+        "h23"
+      ],
+      "net_pp": -12.5,
+      "rescue_rate": 0.0,
+      "loss_rate": 0.2222222222222222,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": -1,
+        "k3": 0,
+        "k4": 0,
+        "k5": -2,
+        "k6": -1,
+        "k7": 0,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 14,
+        "short_no_collision -> short_no_collision": 5,
+        "clean -> bad_after_grip": 2,
+        "bad_after_grip -> bad_after_grip": 7,
+        "bad_before_grip -> bad_before_grip": 1,
+        "clean -> short_no_collision": 2,
+        "bad_no_grip -> bad_no_grip": 1
+      },
+      "collision_change": 2
+    },
+    "U0/Rnew/401 minus U0/R0/401": {
+      "N": 32,
+      "before": 17,
+      "after": 15,
+      "W": 2,
+      "D": 4,
+      "wins": [
+        "h04",
+        "h06"
+      ],
+      "losses": [
+        "h10",
+        "h13",
+        "h27",
+        "h32"
+      ],
+      "net_pp": -6.25,
+      "rescue_rate": 0.13333333333333333,
+      "loss_rate": 0.23529411764705882,
+      "net_count_by_block": {
+        "k1": 1,
+        "k2": 1,
+        "k3": -1,
+        "k4": -1,
+        "k5": 0,
+        "k6": 0,
+        "k7": -1,
+        "k8": -1
+      },
+      "event_pairs": {
+        "clean -> clean": 13,
+        "bad_before_grip -> bad_before_grip": 2,
+        "short_no_collision -> clean": 1,
+        "bad_no_grip -> clean": 1,
+        "bad_after_grip -> bad_after_grip": 7,
+        "clean -> bad_after_grip": 2,
+        "short_no_collision -> short_no_collision": 4,
+        "clean -> bad_same_tick": 1,
+        "clean -> bad_no_grip": 1
+      },
+      "collision_change": 3
+    },
+    "U1/Rnew/401 minus U1/R0/401": {
+      "N": 32,
+      "before": 10,
+      "after": 17,
+      "W": 8,
+      "D": 1,
+      "wins": [
+        "h01",
+        "h11",
+        "h12",
+        "h18",
+        "h19",
+        "h25",
+        "h27",
+        "h30"
+      ],
+      "losses": [
+        "h06"
+      ],
+      "net_pp": 21.875,
+      "rescue_rate": 0.36363636363636365,
+      "loss_rate": 0.1,
+      "net_count_by_block": {
+        "k1": 1,
+        "k2": -1,
+        "k3": 2,
+        "k4": 0,
+        "k5": 2,
+        "k6": 0,
+        "k7": 2,
+        "k8": 1
+      },
+      "event_pairs": {
+        "short_no_collision -> clean": 8,
+        "clean -> clean": 9,
+        "short_no_collision -> short_no_collision": 11,
+        "clean -> bad_after_grip": 1,
+        "bad_after_grip -> bad_after_grip": 3
+      },
+      "collision_change": 1
+    },
+    "U1/Rnew/401 minus U1/slide": {
+      "N": 32,
+      "before": 14,
+      "after": 17,
+      "W": 5,
+      "D": 2,
+      "wins": [
+        "h11",
+        "h14",
+        "h18",
+        "h19",
+        "h27"
+      ],
+      "losses": [
+        "h23",
+        "h26"
+      ],
+      "net_pp": 9.375,
+      "rescue_rate": 0.2777777777777778,
+      "loss_rate": 0.14285714285714285,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": 0,
+        "k3": 1,
+        "k4": 1,
+        "k5": 2,
+        "k6": -1,
+        "k7": 0,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 12,
+        "short_no_collision -> short_no_collision": 5,
+        "bad_after_grip -> bad_after_grip": 4,
+        "bad_after_grip -> short_no_collision": 3,
+        "bad_before_grip -> clean": 2,
+        "bad_after_grip -> clean": 1,
+        "short_no_collision -> clean": 2,
+        "clean -> short_no_collision": 2,
+        "bad_no_grip -> short_no_collision": 1
+      },
+      "collision_change": -7
+    },
+    "U0/Rnew/409 minus U0/R0/409": {
+      "N": 32,
+      "before": 12,
+      "after": 14,
+      "W": 5,
+      "D": 3,
+      "wins": [
+        "h03",
+        "h11",
+        "h12",
+        "h21",
+        "h31"
+      ],
+      "losses": [
+        "h10",
+        "h14",
+        "h23"
+      ],
+      "net_pp": 6.25,
+      "rescue_rate": 0.25,
+      "loss_rate": 0.25,
+      "net_count_by_block": {
+        "k1": 1,
+        "k2": 0,
+        "k3": 1,
+        "k4": -1,
+        "k5": 0,
+        "k6": 0,
+        "k7": 0,
+        "k8": 1
+      },
+      "event_pairs": {
+        "clean -> clean": 9,
+        "short_no_collision -> clean": 2,
+        "short_no_collision -> short_no_collision": 10,
+        "bad_before_grip -> bad_no_grip": 1,
+        "bad_after_grip -> bad_after_grip": 4,
+        "clean -> bad_after_grip": 3,
+        "bad_before_grip -> clean": 2,
+        "bad_after_grip -> clean": 1
+      },
+      "collision_change": 0
+    },
+    "U1/Rnew/409 minus U1/R0/409": {
+      "N": 32,
+      "before": 16,
+      "after": 14,
+      "W": 1,
+      "D": 3,
+      "wins": [
+        "h12"
+      ],
+      "losses": [
+        "h07",
+        "h18",
+        "h23"
+      ],
+      "net_pp": -6.25,
+      "rescue_rate": 0.0625,
+      "loss_rate": 0.1875,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": -1,
+        "k3": 1,
+        "k4": 0,
+        "k5": -1,
+        "k6": -1,
+        "k7": 0,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 13,
+        "short_no_collision -> short_no_collision": 6,
+        "bad_after_grip -> bad_after_grip": 6,
+        "clean -> bad_after_grip": 2,
+        "short_no_collision -> bad_before_grip": 1,
+        "bad_before_grip -> clean": 1,
+        "bad_before_grip -> bad_after_grip": 1,
+        "clean -> short_no_collision": 1,
+        "bad_no_grip -> bad_no_grip": 1
+      },
+      "collision_change": 2
+    },
+    "U1/Rnew/409 minus U1/slide": {
+      "N": 32,
+      "before": 14,
+      "after": 14,
+      "W": 1,
+      "D": 1,
+      "wins": [
+        "h22"
+      ],
+      "losses": [
+        "h23"
+      ],
+      "net_pp": 0.0,
+      "rescue_rate": 0.05555555555555555,
+      "loss_rate": 0.07142857142857142,
+      "net_count_by_block": {
+        "k1": 0,
+        "k2": 0,
+        "k3": 0,
+        "k4": 0,
+        "k5": 0,
+        "k6": 0,
+        "k7": 0,
+        "k8": 0
+      },
+      "event_pairs": {
+        "clean -> clean": 13,
+        "short_no_collision -> short_no_collision": 6,
+        "bad_after_grip -> bad_after_grip": 8,
+        "bad_before_grip -> bad_before_grip": 1,
+        "bad_before_grip -> short_no_collision": 1,
+        "short_no_collision -> clean": 1,
+        "clean -> bad_after_grip": 1,
+        "bad_no_grip -> bad_no_grip": 1
+      },
+      "collision_change": 0
+    }
+  },
+  "upstream_interaction_pp": {
+    "401": 28.125,
+    "409": -12.5
+  }
+}

@@ -1,16 +1,18 @@
 # Hi-Dex · 双机实验交接
 
-**当前执行任务 003 ｜ [下置腕部相机与四组迁移测试](to-ubuntu/003-under-wrist/README.md)**
+**当前执行任务 004 ｜ [上游切换后的残差诊断与等预算重训](to-ubuntu/004-residual/README.md)**
 
-Ubuntu 先读 [A/B/R 机位与控制协议](to-ubuntu/003-under-wrist/CAMERA_RL.md) 和 [Qwen4 诊断](to-ubuntu/003-under-wrist/QWEN.md)。请在 [003 专用回传区](from-ubuntu/003-under-wrist/) 新增 ACK 和结果。只在本分支的 `/exchange/` 下交接。002 的旧机位调度由 003 取代，001 的 ZIP 仅供历史复现。
+003 已回传。Ubuntu 先读 [复核](to-ubuntu/004-residual/REVIEW.md)、[实验细则](to-ubuntu/004-residual/PROTOCOL.md) 和 [数据接口](to-ubuntu/004-residual/IO.md)。请在 [004 专用回传区](from-ubuntu/004-residual/) 新增 ACK。先交 16 个原布局的分时对照，再做固定参考诊断与双向训练评测。32 个新布局专供末轮测试。旧任务均归档。
 
 ```bash
-# 在 bce224-exchange 专用检出目录根部
+# 在已有 bce224-exchange 专用检出目录根部确认可快进
 git pull --ff-only origin bce224-exchange
-(cd exchange/to-ubuntu/003-under-wrist && sha256sum -c SHA256SUMS && python -B test_003.py -v)
+(cd exchange/to-ubuntu/004-residual && sha256sum -c SHA256SUMS && python -B test_004.py -v)
 ```
 
 ## 历史记录
+
+[003 下置机位任务](to-ubuntu/003-under-wrist/README.md) · [003 回传总报告](from-ubuntu/003-under-wrist/report.md) · [004 对 003 的复核](to-ubuntu/004-residual/REVIEW.md)
 
 [002 旧机位迁移建议](to-ubuntu/002-run02-review/README.md) · [001 原始实验及回传](from-ubuntu/001-run02/)
 

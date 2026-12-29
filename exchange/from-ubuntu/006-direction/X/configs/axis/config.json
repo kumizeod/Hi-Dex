@@ -1,0 +1,26 @@
+{
+  "stage": "006-direction/X",
+  "arm": "axis",
+  "track": "under-proto01__base-3facdb7d__u1-94679413",
+  "camera_id": "under-proto01",
+  "camera_config_sha256": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc",
+  "base_id": "base_dexs0_v2_under_proto01_ep120_3facdb7d",
+  "planner_id": "L_under_proto01_alpha1_94679413",
+  "estimator_version": "under_proto01_opaque_rail_handle_v1",
+  "uses_simulator_truth_geometry": false,
+  "controller_reads_yaw_deg_or_cell": false,
+  "controller_reads_command_deg": false,
+  "testbench_set_command_reads_only_command_deg": true,
+  "post_constraint": "orthogonal projection of horizontal displacement onto visual rail tangent t",
+  "band_constants": null,
+  "push_refresh_ticks": [
+    34,
+    44,
+    54,
+    64,
+    74
+  ],
+  "retract_refresh_tick": 78,
+  "order_seed": 20260602,
+  "hardware_forbidden": true
+}

@@ -1,0 +1,1325 @@
+{
+  "rows": 96,
+  "anchors": 8,
+  "arms": {
+    "plain": {
+      "outcomes": {
+        "mismatch": {
+          "n": 16,
+          "success": 6,
+          "collision": 6,
+          "short_contact": 1,
+          "short_no_contact": 3,
+          "never_gripped": 4,
+          "reached": 11,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 16,
+          "abs_proxy_mm": {
+            "34": 2.6502354535887633,
+            "74": 4.324904948127454
+          },
+          "abs_lateral_mm": 3.56223753438074,
+          "forward_mm": 84.17465466443178,
+          "median_max_mm": 129.55135107040405,
+          "median_min_clearance_mm": 2.1067,
+          "median_peak_lateral_N": 0.15655
+        },
+        "matched": {
+          "n": 16,
+          "success": 6,
+          "collision": 6,
+          "short_contact": 1,
+          "short_no_contact": 3,
+          "never_gripped": 4,
+          "reached": 11,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 16,
+          "abs_proxy_mm": {
+            "34": 2.8308325031622275,
+            "74": 3.923174828174666
+          },
+          "abs_lateral_mm": 3.2887599167659047,
+          "forward_mm": 83.74862353456919,
+          "median_max_mm": 129.61457669734955,
+          "median_min_clearance_mm": 2.28675,
+          "median_peak_lateral_N": 0.13595000000000002
+        },
+        "00": {
+          "n": 8,
+          "success": 5,
+          "collision": 1,
+          "short_contact": 0,
+          "short_no_contact": 2,
+          "never_gripped": 3,
+          "reached": 6,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 2.2085075818407347,
+            "74": 2.8919647920323825
+          },
+          "abs_lateral_mm": 1.2865510000000029,
+          "forward_mm": 83.655166,
+          "median_max_mm": 130.70309907197952,
+          "median_min_clearance_mm": 4.0123999999999995,
+          "median_peak_lateral_N": 0.0779
+        },
+        "01": {
+          "n": 8,
+          "success": 5,
+          "collision": 1,
+          "short_contact": 0,
+          "short_no_contact": 2,
+          "never_gripped": 3,
+          "reached": 6,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 2.3274939723118138,
+            "74": 3.011911466358555
+          },
+          "abs_lateral_mm": 1.6379704999999944,
+          "forward_mm": 83.61615,
+          "median_max_mm": 130.73782622814178,
+          "median_min_clearance_mm": 4.02635,
+          "median_peak_lateral_N": 0.07495
+        },
+        "10": {
+          "n": 8,
+          "success": 1,
+          "collision": 5,
+          "short_contact": 1,
+          "short_no_contact": 1,
+          "never_gripped": 1,
+          "reached": 5,
+          "fallbacks": 0,
+          "early_hits": 0,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 3.3806972943793028,
+            "74": 6.112736759281688
+          },
+          "abs_lateral_mm": 6.765905987417243,
+          "forward_mm": 84.39160999673004,
+          "median_max_mm": 124.51240047812462,
+          "median_min_clearance_mm": -0.0034500000000000004,
+          "median_peak_lateral_N": 3.50335
+        },
+        "11": {
+          "n": 8,
+          "success": 1,
+          "collision": 5,
+          "short_contact": 1,
+          "short_no_contact": 1,
+          "never_gripped": 1,
+          "reached": 5,
+          "fallbacks": 0,
+          "early_hits": 0,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 3.303824105371845,
+            "74": 5.735282545930431
+          },
+          "abs_lateral_mm": 6.342947340047823,
+          "forward_mm": 83.74862353456919,
+          "median_max_mm": 124.75471943616867,
+          "median_min_clearance_mm": -0.026600000000000002,
+          "median_peak_lateral_N": 4.21915
+        }
+      },
+      "direction": {
+        "base": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": -0.008274471783408899,
+              "command": 0.06758381932386708,
+              "interaction": -0.03921441913106113
+            },
+            "X02": {
+              "env": -0.011671170198158935,
+              "command": 0.0719500804639842,
+              "interaction": -0.0010442642673196031
+            },
+            "X03": {
+              "env": -0.026152906675488592,
+              "command": 0.07736622289421133,
+              "interaction": 0.007989356760560895
+            },
+            "X04": {
+              "env": -0.0009411818793283702,
+              "command": 0.08290159975487338,
+              "interaction": -0.05861096293182931
+            },
+            "X05": {
+              "env": -0.030711025409702743,
+              "command": 0.06391704117751197,
+              "interaction": -0.005125669412936734
+            },
+            "X06": {
+              "env": -0.0692396864310183,
+              "command": 0.06477236353450483,
+              "interaction": 0.035457214755183486
+            },
+            "X07": {
+              "env": -0.005460927029389495,
+              "command": 0.03472509642014327,
+              "interaction": -0.007871848634042382
+            },
+            "X08": {
+              "env": 0.02363559726837315,
+              "command": 0.06473505862300676,
+              "interaction": 0.01105558846421041
+            }
+          },
+          "medians": {
+            "env": -0.009972820990783917,
+            "command": 0.06617809142918596,
+            "interaction": -0.003084966840128168
+          }
+        },
+        "cmd": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": -0.008274471783408899,
+              "command": 0.06758381932386708,
+              "interaction": -0.03921441913106113
+            },
+            "X02": {
+              "env": -0.011671170198158935,
+              "command": 0.0719500804639842,
+              "interaction": -0.0010442642673196031
+            },
+            "X03": {
+              "env": -0.026152906675488592,
+              "command": 0.07736622289421133,
+              "interaction": 0.007989356760560895
+            },
+            "X04": {
+              "env": -0.0009411818793283702,
+              "command": 0.08290159975487338,
+              "interaction": -0.05861096293182931
+            },
+            "X05": {
+              "env": -0.030711025409702743,
+              "command": 0.06391704117751197,
+              "interaction": -0.005125669412936734
+            },
+            "X06": {
+              "env": -0.0692396864310183,
+              "command": 0.06477236353450483,
+              "interaction": 0.035457214755183486
+            },
+            "X07": {
+              "env": -0.005460927029389495,
+              "command": 0.03472509642014327,
+              "interaction": -0.007871848634042382
+            },
+            "X08": {
+              "env": 0.02363559726837315,
+              "command": 0.06473505862300676,
+              "interaction": 0.01105558846421041
+            }
+          },
+          "medians": {
+            "env": -0.009972820990783917,
+            "command": 0.06617809142918596,
+            "interaction": -0.003084966840128168
+          }
+        },
+        "palm": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": -0.006935065122244548,
+              "command": 0.06980860527065463,
+              "interaction": -0.04053282549059784
+            },
+            "X02": {
+              "env": -0.015173573079872918,
+              "command": 0.07414186861831872,
+              "interaction": 0.0028364702113018816
+            },
+            "X03": {
+              "env": -0.024280939433582362,
+              "command": 0.07657798864585175,
+              "interaction": 0.010343260659712743
+            },
+            "X04": {
+              "env": 0.011628512218686006,
+              "command": 0.08778167311268387,
+              "interaction": -0.047344133703543574
+            },
+            "X05": {
+              "env": -0.03187041759180905,
+              "command": 0.06287169112958838,
+              "interaction": -0.005447963908813512
+            },
+            "X06": {
+              "env": -0.04730397256193126,
+              "command": 0.06243213723365039,
+              "interaction": 0.035502199966382854
+            },
+            "X07": {
+              "env": -0.0032502117622704597,
+              "command": 0.03998064598177899,
+              "interaction": -0.01474422199071215
+            },
+            "X08": {
+              "env": 0.040902784986033995,
+              "command": 0.07335681231577951,
+              "interaction": 0.019517970845457613
+            }
+          },
+          "medians": {
+            "env": -0.011054319101058733,
+            "command": 0.07158270879321707,
+            "interaction": -0.0013057468487558154
+          }
+        }
+      },
+      "sent_audit": {
+        "total": 160,
+        "usable": 137,
+        "within_1deg": 136,
+        "max_error_deg": 180.0
+      }
+    },
+    "axis": {
+      "outcomes": {
+        "mismatch": {
+          "n": 16,
+          "success": 9,
+          "collision": 2,
+          "short_contact": 2,
+          "short_no_contact": 3,
+          "never_gripped": 3,
+          "reached": 11,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 16,
+          "abs_proxy_mm": {
+            "34": 2.9145081312394154,
+            "74": 4.926622565988907
+          },
+          "abs_lateral_mm": 2.038046500000007,
+          "forward_mm": 83.90848620492247,
+          "median_max_mm": 124.55300986766815,
+          "median_min_clearance_mm": 6.1304,
+          "median_peak_lateral_N": 0.1279
+        },
+        "matched": {
+          "n": 16,
+          "success": 8,
+          "collision": 2,
+          "short_contact": 3,
+          "short_no_contact": 3,
+          "never_gripped": 3,
+          "reached": 10,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 16,
+          "abs_proxy_mm": {
+            "34": 3.15187964049872,
+            "74": 5.177074848313339
+          },
+          "abs_lateral_mm": 2.0372845496105887,
+          "forward_mm": 83.79367843975987,
+          "median_max_mm": 124.81386959552765,
+          "median_min_clearance_mm": 6.26375,
+          "median_peak_lateral_N": 0.13665
+        },
+        "00": {
+          "n": 8,
+          "success": 4,
+          "collision": 1,
+          "short_contact": 1,
+          "short_no_contact": 2,
+          "never_gripped": 2,
+          "reached": 5,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 2.5659466882797943,
+            "74": 5.021707105003898
+          },
+          "abs_lateral_mm": 2.0379979999999875,
+          "forward_mm": 84.188929,
+          "median_max_mm": 126.91648304462433,
+          "median_min_clearance_mm": 6.2349,
+          "median_peak_lateral_N": 0.10189999999999999
+        },
+        "01": {
+          "n": 8,
+          "success": 5,
+          "collision": 1,
+          "short_contact": 0,
+          "short_no_contact": 2,
+          "never_gripped": 2,
+          "reached": 6,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 2.24422206255619,
+            "74": 4.441563778197704
+          },
+          "abs_lateral_mm": 2.038046500000007,
+          "forward_mm": 83.667392,
+          "median_max_mm": 126.71235203742981,
+          "median_min_clearance_mm": 6.1304,
+          "median_peak_lateral_N": 0.10135
+        },
+        "10": {
+          "n": 8,
+          "success": 4,
+          "collision": 1,
+          "short_contact": 2,
+          "short_no_contact": 1,
+          "never_gripped": 1,
+          "reached": 5,
+          "fallbacks": 0,
+          "early_hits": 0,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 3.5882846708936853,
+            "74": 5.383151063033566
+          },
+          "abs_lateral_mm": 2.013834494656222,
+          "forward_mm": 83.9433711471931,
+          "median_max_mm": 122.31592833995819,
+          "median_min_clearance_mm": 6.0953,
+          "median_peak_lateral_N": 0.1527
+        },
+        "11": {
+          "n": 8,
+          "success": 4,
+          "collision": 1,
+          "short_contact": 2,
+          "short_no_contact": 1,
+          "never_gripped": 1,
+          "reached": 5,
+          "fallbacks": 0,
+          "early_hits": 0,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 3.8206986485590164,
+            "74": 5.4468310742336
+          },
+          "abs_lateral_mm": 2.014805094621245,
+          "forward_mm": 83.70582657599542,
+          "median_max_mm": 122.42280691862106,
+          "median_min_clearance_mm": 6.26375,
+          "median_peak_lateral_N": 0.19024999999999997
+        }
+      },
+      "direction": {
+        "base": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": 1.0379705813535116,
+              "command": -0.01194277897954521,
+              "interaction": 0.000695523039774394
+            },
+            "X02": {
+              "env": 1.0145059259119824,
+              "command": -0.031365446897900204,
+              "interaction": 0.030263937214436334
+            },
+            "X03": {
+              "env": 1.0338845770717076,
+              "command": -0.005363680333065051,
+              "interaction": -0.0027602254105924353
+            },
+            "X04": {
+              "env": 1.0017942896475316,
+              "command": 0.0001537816035421555,
+              "interaction": -0.0024900102058672425
+            },
+            "X05": {
+              "env": 1.0289580676165397,
+              "command": 0.0047922214623920606,
+              "interaction": 0.009648948600645073
+            },
+            "X06": {
+              "env": 1.0257361947202084,
+              "command": -0.00976549771055741,
+              "interaction": 0.0004168840497161202
+            },
+            "X07": {
+              "env": 1.0066267586705666,
+              "command": -0.009831453927697945,
+              "interaction": -0.00943133477434483
+            },
+            "X08": {
+              "env": 1.047873099352251,
+              "command": 0.004096771526393341,
+              "interaction": 0.006013195255427995
+            }
+          },
+          "medians": {
+            "env": 1.0273471311683742,
+            "command": -0.00756458902181123,
+            "interaction": 0.0005562035447452571
+          }
+        },
+        "cmd": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": 0.9779252236121118,
+              "command": 0.000711850556535233,
+              "interaction": 0.0018540295303195206
+            },
+            "X02": {
+              "env": 0.9776735975850323,
+              "command": -0.005354757518189344,
+              "interaction": 0.002413167996369086
+            },
+            "X03": {
+              "env": 0.9771410678572623,
+              "command": -0.002331046027623845,
+              "interaction": 0.0019310899639637885
+            },
+            "X04": {
+              "env": 0.9451698195396906,
+              "command": 0.002122224958308531,
+              "interaction": -0.0030260367808776006
+            },
+            "X05": {
+              "env": 0.9607557096359882,
+              "command": -0.0004522279335661652,
+              "interaction": 0.002381945749435646
+            },
+            "X06": {
+              "env": 0.9842199231586872,
+              "command": -0.0019689287883327073,
+              "interaction": 0.001574073051187952
+            },
+            "X07": {
+              "env": 0.9465136149194772,
+              "command": -0.0021623390580032265,
+              "interaction": -0.002105633750305616
+            },
+            "X08": {
+              "env": 0.9858261727260577,
+              "command": -0.0026235838276894206,
+              "interaction": -2.6364401909025523e-06
+            }
+          },
+          "medians": {
+            "env": 0.9774073327211472,
+            "command": -0.002065633923167967,
+            "interaction": 0.0017140512907537363
+          }
+        },
+        "palm": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": 0.9896546022240974,
+              "command": -0.0009581671028229266,
+              "interaction": 0.0016078852919779113
+            },
+            "X02": {
+              "env": 0.9879301164353649,
+              "command": -0.0050006742581653425,
+              "interaction": 0.0009787348252845935
+            },
+            "X03": {
+              "env": 0.9880923331825469,
+              "command": -0.0022817523768499846,
+              "interaction": 0.0019101963558354226
+            },
+            "X04": {
+              "env": 0.9532834939674015,
+              "command": 0.0020297810948035374,
+              "interaction": -0.0045435873043844464
+            },
+            "X05": {
+              "env": 0.9724540363165077,
+              "command": 0.0001924877814979532,
+              "interaction": 0.004156460755761297
+            },
+            "X06": {
+              "env": 0.9918688599139879,
+              "command": -0.0028231957521364214,
+              "interaction": 0.00166557728186313
+            },
+            "X07": {
+              "env": 0.9611226806973276,
+              "command": -0.002443076615397407,
+              "interaction": -0.002925791181742928
+            },
+            "X08": {
+              "env": 0.9962406927581987,
+              "command": -0.0028031726712009052,
+              "interaction": -0.001076232235965967
+            }
+          },
+          "medians": {
+            "env": 0.9880112248089559,
+            "command": -0.0023624144961236957,
+            "interaction": 0.0012933100586312524
+          }
+        }
+      },
+      "sent_audit": {
+        "total": 160,
+        "usable": 132,
+        "within_1deg": 130,
+        "max_error_deg": 180.0
+      }
+    },
+    "band": {
+      "outcomes": {
+        "mismatch": {
+          "n": 16,
+          "success": 10,
+          "collision": 2,
+          "short_contact": 1,
+          "short_no_contact": 3,
+          "never_gripped": 3,
+          "reached": 12,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 16,
+          "abs_proxy_mm": {
+            "34": 2.758382815719841,
+            "74": 1.7755023066241904
+          },
+          "abs_lateral_mm": 2.6836942062042883,
+          "forward_mm": 83.25028991958038,
+          "median_max_mm": 127.58402526378632,
+          "median_min_clearance_mm": 5.5273,
+          "median_peak_lateral_N": 0.1132
+        },
+        "matched": {
+          "n": 16,
+          "success": 10,
+          "collision": 2,
+          "short_contact": 1,
+          "short_no_contact": 3,
+          "never_gripped": 3,
+          "reached": 12,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 16,
+          "abs_proxy_mm": {
+            "34": 3.118749888908283,
+            "74": 1.781580238387832
+          },
+          "abs_lateral_mm": 1.986971999999966,
+          "forward_mm": 83.78398350663115,
+          "median_max_mm": 125.97166001796722,
+          "median_min_clearance_mm": 5.464,
+          "median_peak_lateral_N": 0.11810000000000001
+        },
+        "00": {
+          "n": 8,
+          "success": 5,
+          "collision": 1,
+          "short_contact": 0,
+          "short_no_contact": 2,
+          "never_gripped": 2,
+          "reached": 6,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 2.5672931194665694,
+            "74": 1.801344820376869
+          },
+          "abs_lateral_mm": 1.986971999999966,
+          "forward_mm": 83.558071,
+          "median_max_mm": 127.74018198251724,
+          "median_min_clearance_mm": 6.05075,
+          "median_peak_lateral_N": 0.09745000000000001
+        },
+        "01": {
+          "n": 8,
+          "success": 5,
+          "collision": 1,
+          "short_contact": 0,
+          "short_no_contact": 2,
+          "never_gripped": 2,
+          "reached": 6,
+          "fallbacks": 0,
+          "early_hits": 1,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 2.3770123788754915,
+            "74": 1.7926574791007397
+          },
+          "abs_lateral_mm": 2.0328694999999897,
+          "forward_mm": 83.4895025,
+          "median_max_mm": 128.834567964077,
+          "median_min_clearance_mm": 6.14235,
+          "median_peak_lateral_N": 0.10880000000000001
+        },
+        "10": {
+          "n": 8,
+          "success": 5,
+          "collision": 1,
+          "short_contact": 1,
+          "short_no_contact": 1,
+          "never_gripped": 1,
+          "reached": 6,
+          "fallbacks": 0,
+          "early_hits": 0,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 3.3197879922303315,
+            "74": 1.7649996062613553
+          },
+          "abs_lateral_mm": 3.4289317403384887,
+          "forward_mm": 82.498344814296,
+          "median_max_mm": 125.42833387851715,
+          "median_min_clearance_mm": 5.38055,
+          "median_peak_lateral_N": 0.1522
+        },
+        "11": {
+          "n": 8,
+          "success": 5,
+          "collision": 1,
+          "short_contact": 1,
+          "short_no_contact": 1,
+          "never_gripped": 1,
+          "reached": 6,
+          "fallbacks": 0,
+          "early_hits": 0,
+          "proxy_n": 8,
+          "abs_proxy_mm": {
+            "34": 3.2720746779269234,
+            "74": 1.765795940447262
+          },
+          "abs_lateral_mm": 2.5145672441555496,
+          "forward_mm": 83.78398350663115,
+          "median_max_mm": 125.54783374071121,
+          "median_min_clearance_mm": 5.464,
+          "median_peak_lateral_N": 0.24309999999999998
+        }
+      },
+      "direction": {
+        "base": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": 0.10465330369936193,
+              "command": -0.016683759321109746,
+              "interaction": 0.038913024119905354
+            },
+            "X02": {
+              "env": 0.7198191090378904,
+              "command": 0.13804466283623165,
+              "interaction": 0.18287206377614337
+            },
+            "X03": {
+              "env": 0.5126792383629114,
+              "command": -0.048321753234691615,
+              "interaction": -0.07983364151845586
+            },
+            "X04": {
+              "env": 0.35467591640286855,
+              "command": -0.0023584392321980533,
+              "interaction": 0.06698902651608149
+            },
+            "X05": {
+              "env": -0.07000503597982781,
+              "command": -0.07166999028186499,
+              "interaction": 0.15358149006038957
+            },
+            "X06": {
+              "env": 0.6004237849650672,
+              "command": -0.00205391735550759,
+              "interaction": -0.033759666989700086
+            },
+            "X07": {
+              "env": 0.5820400670052032,
+              "command": -0.006585485592808027,
+              "interaction": -0.00015406020358139157
+            },
+            "X08": {
+              "env": 1.0129553232710515,
+              "command": -0.010091173538787265,
+              "interaction": 0.017695457712565914
+            }
+          },
+          "medians": {
+            "env": 0.5473596526840573,
+            "command": -0.008338329565797647,
+            "interaction": 0.028304240916235634
+          }
+        },
+        "cmd": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": 0.10706465939192829,
+              "command": -0.011900431671140015,
+              "interaction": 0.03635955797233237
+            },
+            "X02": {
+              "env": 0.6940607043227531,
+              "command": 0.14355572088943327,
+              "interaction": 0.2099417679359716
+            },
+            "X03": {
+              "env": 0.5045861141471953,
+              "command": -0.04132796273792552,
+              "interaction": -0.08289848679058626
+            },
+            "X04": {
+              "env": 0.3771258343702628,
+              "command": 0.013490222090022522,
+              "interaction": 0.04406154195061163
+            },
+            "X05": {
+              "env": -0.05116699798248684,
+              "command": -0.027976628116344198,
+              "interaction": 0.1035563461307005
+            },
+            "X06": {
+              "env": 0.6070818212011267,
+              "command": -0.002923654751725735,
+              "interaction": -0.037546319269444614
+            },
+            "X07": {
+              "env": 0.48403769513882366,
+              "command": 0.004527163158873766,
+              "interaction": 0.01043417782356452
+            },
+            "X08": {
+              "env": 0.981015704747667,
+              "command": 0.005670847506059494,
+              "interaction": 0.008919891322496673
+            }
+          },
+          "medians": {
+            "env": 0.4943119046430095,
+            "command": 0.0008017542035740157,
+            "interaction": 0.023396867897948443
+          }
+        },
+        "palm": {
+          "n": 8,
+          "per_anchor": {
+            "X01": {
+              "env": 0.08055098593682272,
+              "command": -0.013154003732969008,
+              "interaction": 0.03569720532958501
+            },
+            "X02": {
+              "env": 0.6796725627062491,
+              "command": 0.1478686182629474,
+              "interaction": 0.20003824883597568
+            },
+            "X03": {
+              "env": 0.4862804684567455,
+              "command": -0.04633329140001921,
+              "interaction": -0.09336278998073214
+            },
+            "X04": {
+              "env": 0.3259622813477468,
+              "command": 0.014995877768430747,
+              "interaction": 0.05116377839543576
+            },
+            "X05": {
+              "env": -0.03810340407703608,
+              "command": 0.01946704961663828,
+              "interaction": 0.016029829118237002
+            },
+            "X06": {
+              "env": 0.5812909176323318,
+              "command": -0.0025368463512967943,
+              "interaction": -0.03763355889062344
+            },
+            "X07": {
+              "env": 0.5069732896566532,
+              "command": 0.0063923639120686306,
+              "interaction": 0.0129669979543918
+            },
+            "X08": {
+              "env": 0.9954532021711928,
+              "command": 0.0048733475509108205,
+              "interaction": 0.005714824325745364
+            }
+          },
+          "medians": {
+            "env": 0.49662687905669933,
+            "command": 0.0056328557314897255,
+            "interaction": 0.0144984135363144
+          }
+        }
+      },
+      "sent_audit": {
+        "total": 160,
+        "usable": 131,
+        "within_1deg": 131,
+        "max_error_deg": 1.8691341665544314e-06
+      }
+    }
+  },
+  "paired": {
+    "axis_minus_plain": {
+      "mismatch": {
+        "n": 16,
+        "wins": [
+          "X03e1u0",
+          "X04e1u0",
+          "X05e1u0"
+        ],
+        "losses": [],
+        "W": 3,
+        "D": 0,
+        "net_pp": 18.75,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 1,
+          "X04": 1,
+          "X05": 1,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": -4,
+        "never_gripped_delta": -1,
+        "reached_delta": 0,
+        "early_divergence": []
+      },
+      "matched": {
+        "n": 16,
+        "wins": [
+          "X03e1u1",
+          "X04e1u1",
+          "X05e1u1"
+        ],
+        "losses": [
+          "X04e0u0"
+        ],
+        "W": 3,
+        "D": 1,
+        "net_pp": 12.5,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 1,
+          "X04": 0,
+          "X05": 1,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": -4,
+        "never_gripped_delta": -1,
+        "reached_delta": -1,
+        "early_divergence": []
+      },
+      "00": {
+        "n": 8,
+        "wins": [],
+        "losses": [
+          "X04e0u0"
+        ],
+        "W": 0,
+        "D": 1,
+        "net_pp": -12.5,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 0,
+          "X04": -1,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": -1,
+        "reached_delta": -1,
+        "early_divergence": []
+      },
+      "01": {
+        "n": 8,
+        "wins": [],
+        "losses": [],
+        "W": 0,
+        "D": 0,
+        "net_pp": 0.0,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 0,
+          "X04": 0,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": -1,
+        "reached_delta": 0,
+        "early_divergence": []
+      },
+      "10": {
+        "n": 8,
+        "wins": [
+          "X03e1u0",
+          "X04e1u0",
+          "X05e1u0"
+        ],
+        "losses": [],
+        "W": 3,
+        "D": 0,
+        "net_pp": 37.5,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 1,
+          "X04": 1,
+          "X05": 1,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": -4,
+        "never_gripped_delta": 0,
+        "reached_delta": 0,
+        "early_divergence": []
+      },
+      "11": {
+        "n": 8,
+        "wins": [
+          "X03e1u1",
+          "X04e1u1",
+          "X05e1u1"
+        ],
+        "losses": [],
+        "W": 3,
+        "D": 0,
+        "net_pp": 37.5,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 1,
+          "X04": 1,
+          "X05": 1,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": -4,
+        "never_gripped_delta": 0,
+        "reached_delta": 0,
+        "early_divergence": []
+      }
+    },
+    "band_minus_axis": {
+      "mismatch": {
+        "n": 16,
+        "wins": [
+          "X02e1u0"
+        ],
+        "losses": [],
+        "W": 1,
+        "D": 0,
+        "net_pp": 6.25,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 1,
+          "X03": 0,
+          "X04": 0,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": 0,
+        "reached_delta": 1,
+        "early_divergence": []
+      },
+      "matched": {
+        "n": 16,
+        "wins": [
+          "X02e1u1",
+          "X04e0u0"
+        ],
+        "losses": [],
+        "W": 2,
+        "D": 0,
+        "net_pp": 12.5,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 1,
+          "X03": 0,
+          "X04": 1,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": 0,
+        "reached_delta": 2,
+        "early_divergence": []
+      },
+      "00": {
+        "n": 8,
+        "wins": [
+          "X04e0u0"
+        ],
+        "losses": [],
+        "W": 1,
+        "D": 0,
+        "net_pp": 12.5,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 0,
+          "X04": 1,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": 0,
+        "reached_delta": 1,
+        "early_divergence": []
+      },
+      "01": {
+        "n": 8,
+        "wins": [],
+        "losses": [],
+        "W": 0,
+        "D": 0,
+        "net_pp": 0.0,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 0,
+          "X04": 0,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": 0,
+        "reached_delta": 0,
+        "early_divergence": []
+      },
+      "10": {
+        "n": 8,
+        "wins": [
+          "X02e1u0"
+        ],
+        "losses": [],
+        "W": 1,
+        "D": 0,
+        "net_pp": 12.5,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 1,
+          "X03": 0,
+          "X04": 0,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": 0,
+        "reached_delta": 1,
+        "early_divergence": []
+      },
+      "11": {
+        "n": 8,
+        "wins": [
+          "X02e1u1"
+        ],
+        "losses": [],
+        "W": 1,
+        "D": 0,
+        "net_pp": 12.5,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 1,
+          "X03": 0,
+          "X04": 0,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": 0,
+        "reached_delta": 1,
+        "early_divergence": []
+      }
+    },
+    "band_minus_plain": {
+      "mismatch": {
+        "n": 16,
+        "wins": [
+          "X02e1u0",
+          "X03e1u0",
+          "X04e1u0",
+          "X05e1u0"
+        ],
+        "losses": [],
+        "W": 4,
+        "D": 0,
+        "net_pp": 25.0,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 1,
+          "X03": 1,
+          "X04": 1,
+          "X05": 1,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": -4,
+        "never_gripped_delta": -1,
+        "reached_delta": 1,
+        "early_divergence": []
+      },
+      "matched": {
+        "n": 16,
+        "wins": [
+          "X02e1u1",
+          "X03e1u1",
+          "X04e1u1",
+          "X05e1u1"
+        ],
+        "losses": [],
+        "W": 4,
+        "D": 0,
+        "net_pp": 25.0,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 1,
+          "X03": 1,
+          "X04": 1,
+          "X05": 1,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": -4,
+        "never_gripped_delta": -1,
+        "reached_delta": 1,
+        "early_divergence": []
+      },
+      "00": {
+        "n": 8,
+        "wins": [],
+        "losses": [],
+        "W": 0,
+        "D": 0,
+        "net_pp": 0.0,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 0,
+          "X04": 0,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": -1,
+        "reached_delta": 0,
+        "early_divergence": []
+      },
+      "01": {
+        "n": 8,
+        "wins": [],
+        "losses": [],
+        "W": 0,
+        "D": 0,
+        "net_pp": 0.0,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 0,
+          "X03": 0,
+          "X04": 0,
+          "X05": 0,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": 0,
+        "never_gripped_delta": -1,
+        "reached_delta": 0,
+        "early_divergence": []
+      },
+      "10": {
+        "n": 8,
+        "wins": [
+          "X02e1u0",
+          "X03e1u0",
+          "X04e1u0",
+          "X05e1u0"
+        ],
+        "losses": [],
+        "W": 4,
+        "D": 0,
+        "net_pp": 50.0,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 1,
+          "X03": 1,
+          "X04": 1,
+          "X05": 1,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": -4,
+        "never_gripped_delta": 0,
+        "reached_delta": 1,
+        "early_divergence": []
+      },
+      "11": {
+        "n": 8,
+        "wins": [
+          "X02e1u1",
+          "X03e1u1",
+          "X04e1u1",
+          "X05e1u1"
+        ],
+        "losses": [],
+        "W": 4,
+        "D": 0,
+        "net_pp": 50.0,
+        "per_anchor": {
+          "X01": 0,
+          "X02": 1,
+          "X03": 1,
+          "X04": 1,
+          "X05": 1,
+          "X06": 0,
+          "X07": 0,
+          "X08": 0
+        },
+        "collision_delta": -4,
+        "never_gripped_delta": 0,
+        "reached_delta": 1,
+        "early_divergence": []
+      }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "stage": "H",
+  "arm": "oracle",
+  "track": "under-proto01__base-3facdb7d__u1-94679413",
+  "camera_id": "under-proto01",
+  "camera_config_sha256": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc",
+  "base_id": "base_dexs0_v2_under_proto01_ep120_3facdb7d",
+  "planner_id": "L_under_proto01_alpha1_94679413",
+  "uses_rail_projection": true,
+  "uses_simulator_truth_geometry": true,
+  "geometry_source_spec": "simulator closed-door USD grip truth + simulator balance axis truth (diagnostic only)",
+  "estimator_version": null,
+  "profile_sha256": "5e0c39698ddb3ccbe0303b4caace4202ac441daa589694dce28de42867a57bda",
+  "push_window_ticks": [
+    24,
+    77
+  ],
+  "normal_clip_mm": [
+    -10.0,
+    10.0
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "stage": "H",
+  "arm": "off",
+  "track": "under-proto01__base-3facdb7d__u1-94679413",
+  "camera_id": "under-proto01",
+  "camera_config_sha256": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc",
+  "base_id": "base_dexs0_v2_under_proto01_ep120_3facdb7d",
+  "planner_id": "L_under_proto01_alpha1_94679413",
+  "uses_rail_projection": false,
+  "uses_simulator_truth_geometry": false,
+  "geometry_source_spec": "none (native U1 baseline)",
+  "estimator_version": null,
+  "profile_sha256": null,
+  "push_window_ticks": null,
+  "normal_clip_mm": null
+}

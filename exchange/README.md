@@ -1,16 +1,19 @@
 # Hi-Dex · 双机实验交接
 
-**当前执行任务 004 ｜ [上游切换后的残差诊断与等预算重训](to-ubuntu/004-residual/README.md)**
+**当前执行任务 005 ｜ [把手位置和滑轨方向分开测](to-ubuntu/005-rail/README.md)**
 
-003 已回传。Ubuntu 先读 [复核](to-ubuntu/004-residual/REVIEW.md)、[实验细则](to-ubuntu/004-residual/PROTOCOL.md) 和 [数据接口](to-ubuntu/004-residual/IO.md)。请在 [004 专用回传区](from-ubuntu/004-residual/) 新增 ACK。先交 16 个原布局的分时对照，再做固定参考诊断与双向训练评测。32 个新布局专供末轮测试。旧任务均归档。
+004 已回传。先读 [逐项复核](to-ubuntu/005-rail/REVIEW.md)、[005 实验协议](to-ubuntu/005-rail/PROTOCOL.md)和[接口](to-ubuntu/005-rail/IO.md)。Ubuntu 在 [005 专用回传区](from-ubuntu/005-rail/) 先发 ACK，再做 Y。当前固定 U1 和 Base_under，关闭残差，不扩大 PPO。完成首批后按协议继续。
 
 ```bash
-# 在已有 bce224-exchange 专用检出目录根部确认可快进
+# 在已有 bce224-exchange 专用检出目录根部确认可快进后运行
 git pull --ff-only origin bce224-exchange
-(cd exchange/to-ubuntu/004-residual && sha256sum -c SHA256SUMS && python -B test_004.py -v)
+(cd exchange/to-ubuntu/005-rail && sha256sum -c SHA256SUMS && python -B test_005.py -v)
+python -B exchange/to-ubuntu/005-rail/audit004.py
 ```
 
 ## 历史记录
+
+[004 上游迁移任务](to-ubuntu/004-residual/README.md) · [004 回传总报告](from-ubuntu/004-residual/report.md) · [005 对 004 的复核](to-ubuntu/005-rail/REVIEW.md)
 
 [003 下置机位任务](to-ubuntu/003-under-wrist/README.md) · [003 回传总报告](from-ubuntu/003-under-wrist/report.md) · [004 对 003 的复核](to-ubuntu/004-residual/REVIEW.md)
 

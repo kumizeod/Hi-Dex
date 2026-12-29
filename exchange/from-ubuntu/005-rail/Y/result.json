@@ -1,0 +1,303 @@
+{
+  "stage": "Y",
+  "rows": 80,
+  "arms": {
+    "off/1": {
+      "all": {
+        "n": 40,
+        "success": 10,
+        "collision": 20,
+        "short_contact": 7,
+        "short_no_contact": 3,
+        "never_gripped": 10,
+        "reached": 24
+      },
+      "body": {
+        "n_pairs": 8,
+        "collision_minus_vs_plus": 1,
+        "contacted_short_plus_vs_minus": 4,
+        "paired_counts_by_anchor": {
+          "Y01": [
+            0,
+            1
+          ],
+          "Y02": [
+            0,
+            0
+          ],
+          "Y03": [
+            0,
+            0
+          ],
+          "Y04": [
+            0,
+            1
+          ],
+          "Y05": [
+            0,
+            0
+          ],
+          "Y06": [
+            0,
+            0
+          ],
+          "Y07": [
+            1,
+            1
+          ],
+          "Y08": [
+            0,
+            1
+          ]
+        }
+      },
+      "fallback": 0,
+      "b0": {
+        "n": 8,
+        "success": 4,
+        "collision": 4,
+        "short_contact": 0,
+        "short_no_contact": 0,
+        "never_gripped": 1,
+        "reached": 7
+      },
+      "bp": {
+        "n": 8,
+        "success": 1,
+        "collision": 3,
+        "short_contact": 4,
+        "short_no_contact": 0,
+        "never_gripped": 1,
+        "reached": 3
+      },
+      "bm": {
+        "n": 8,
+        "success": 2,
+        "collision": 4,
+        "short_contact": 0,
+        "short_no_contact": 2,
+        "never_gripped": 4,
+        "reached": 5
+      },
+      "hp": {
+        "n": 8,
+        "success": 2,
+        "collision": 3,
+        "short_contact": 3,
+        "short_no_contact": 0,
+        "never_gripped": 0,
+        "reached": 4
+      },
+      "hm": {
+        "n": 8,
+        "success": 1,
+        "collision": 6,
+        "short_contact": 0,
+        "short_no_contact": 1,
+        "never_gripped": 4,
+        "reached": 5
+      },
+      "handle": {
+        "n_pairs": 8,
+        "collision_minus_vs_plus": 3,
+        "contacted_short_plus_vs_minus": 3,
+        "paired_counts_by_anchor": {
+          "Y01": [
+            1,
+            0
+          ],
+          "Y02": [
+            1,
+            0
+          ],
+          "Y03": [
+            0,
+            1
+          ],
+          "Y04": [
+            1,
+            1
+          ],
+          "Y05": [
+            0,
+            0
+          ],
+          "Y06": [
+            0,
+            0
+          ],
+          "Y07": [
+            0,
+            0
+          ],
+          "Y08": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "off/2": {
+      "all": {
+        "n": 40,
+        "success": 11,
+        "collision": 18,
+        "short_contact": 8,
+        "short_no_contact": 3,
+        "never_gripped": 12,
+        "reached": 23
+      },
+      "body": {
+        "n_pairs": 8,
+        "collision_minus_vs_plus": 1,
+        "contacted_short_plus_vs_minus": 4,
+        "paired_counts_by_anchor": {
+          "Y01": [
+            0,
+            1
+          ],
+          "Y02": [
+            0,
+            0
+          ],
+          "Y03": [
+            0,
+            0
+          ],
+          "Y04": [
+            0,
+            1
+          ],
+          "Y05": [
+            0,
+            0
+          ],
+          "Y06": [
+            0,
+            0
+          ],
+          "Y07": [
+            1,
+            1
+          ],
+          "Y08": [
+            0,
+            1
+          ]
+        }
+      },
+      "fallback": 0,
+      "b0": {
+        "n": 8,
+        "success": 5,
+        "collision": 3,
+        "short_contact": 0,
+        "short_no_contact": 0,
+        "never_gripped": 3,
+        "reached": 7
+      },
+      "bp": {
+        "n": 8,
+        "success": 1,
+        "collision": 3,
+        "short_contact": 4,
+        "short_no_contact": 0,
+        "never_gripped": 2,
+        "reached": 2
+      },
+      "bm": {
+        "n": 8,
+        "success": 2,
+        "collision": 4,
+        "short_contact": 0,
+        "short_no_contact": 2,
+        "never_gripped": 4,
+        "reached": 5
+      },
+      "hp": {
+        "n": 8,
+        "success": 2,
+        "collision": 2,
+        "short_contact": 4,
+        "short_no_contact": 0,
+        "never_gripped": 0,
+        "reached": 4
+      },
+      "hm": {
+        "n": 8,
+        "success": 1,
+        "collision": 6,
+        "short_contact": 0,
+        "short_no_contact": 1,
+        "never_gripped": 3,
+        "reached": 5
+      },
+      "handle": {
+        "n_pairs": 8,
+        "collision_minus_vs_plus": 4,
+        "contacted_short_plus_vs_minus": 4,
+        "paired_counts_by_anchor": {
+          "Y01": [
+            1,
+            0
+          ],
+          "Y02": [
+            1,
+            0
+          ],
+          "Y03": [
+            0,
+            1
+          ],
+          "Y04": [
+            1,
+            1
+          ],
+          "Y05": [
+            0,
+            0
+          ],
+          "Y06": [
+            0,
+            0
+          ],
+          "Y07": [
+            1,
+            1
+          ],
+          "Y08": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  },
+  "repeat_disagreements": [
+    "Y01b0",
+    "Y07hp"
+  ],
+  "repeat_clean_flips": {
+    "n": 40,
+    "wins": [
+      "Y01b0"
+    ],
+    "losses": [],
+    "W": 1,
+    "D": 0,
+    "net_pp": 2.5,
+    "per_anchor": {
+      "Y01": 1,
+      "Y02": 0,
+      "Y03": 0,
+      "Y04": 0,
+      "Y05": 0,
+      "Y06": 0,
+      "Y07": 0,
+      "Y08": 0
+    },
+    "collision_delta": -2,
+    "never_gripped_delta": 2,
+    "reached_delta": -1
+  }
+}

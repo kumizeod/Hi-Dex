@@ -1,0 +1,29 @@
+{
+  "stage": "006-direction/C",
+  "arm": "off",
+  "track": "under-proto01__base-3facdb7d__u1-94679413",
+  "camera_id": "under-proto01",
+  "camera_config_sha256": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc",
+  "base_id": "base_dexs0_v2_under_proto01_ep120_3facdb7d",
+  "planner_id": "L_under_proto01_alpha1_94679413",
+  "estimator_version": "under_proto01_opaque_rail_handle_v1",
+  "uses_simulator_truth_geometry": false,
+  "uses_handle_position": false,
+  "uses_005_normal_profile": false,
+  "intervention_site": "none",
+  "angle_sign": 0,
+  "push_refresh_ticks": [
+    34,
+    44,
+    54,
+    64,
+    74
+  ],
+  "retract_refresh_tick": 78,
+  "axis_valid_range_deg": [
+    -6.0,
+    6.0
+  ],
+  "order_seed": 20260601,
+  "hardware_forbidden": true
+}

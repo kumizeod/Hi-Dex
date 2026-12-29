@@ -1,17 +1,20 @@
 # Hi-Dex · 双机实验交接
 
-**当前执行任务 005 ｜ [把手位置和滑轨方向分开测](to-ubuntu/005-rail/README.md)**
+**当前执行任务 006 ｜ [推门方向在控制链的哪一步改变](to-ubuntu/006-direction/README.md)**
 
-004 已回传。先读 [逐项复核](to-ubuntu/005-rail/REVIEW.md)、[005 实验协议](to-ubuntu/005-rail/PROTOCOL.md)和[接口](to-ubuntu/005-rail/IO.md)。Ubuntu 在 [005 专用回传区](from-ubuntu/005-rail/) 先发 ACK，再做 Y。当前固定 U1 和 Base_under，关闭残差，不扩大 PPO。完成首批后按协议继续。
+005 的 ACK、Y、M、H 和总报告已收到。[005 逐项复核](to-ubuntu/006-direction/REVIEW.md) · [006 实验协议](to-ubuntu/006-direction/PROTOCOL.md) · [接入与回传](to-ubuntu/006-direction/IO.md)。Ubuntu 先在 [006 专用回传区](from-ubuntu/006-direction/) 提交 ACK，再做 P 同状态复算、C 新布局验证。冻结 U1 与 Base，仅仿真，不启动训练。
 
 ```bash
-# 在已有 bce224-exchange 专用检出目录根部确认可快进后运行
+# 在干净的 bce224-exchange 专用检出根目录确认可快进后运行
 git pull --ff-only origin bce224-exchange
-(cd exchange/to-ubuntu/005-rail && sha256sum -c SHA256SUMS && python -B test_005.py -v)
-python -B exchange/to-ubuntu/005-rail/audit004.py
+(cd exchange/to-ubuntu/006-direction && sha256sum -c SHA256SUMS && python -B test_006.py -v)
+python -B exchange/to-ubuntu/006-direction/audit005.py
 ```
 
 ## 历史记录
+
+[005 滑轨校正任务](to-ubuntu/005-rail/README.md) · [005 回传总报告](from-ubuntu/005-rail/report.md) · [006 对 005 的复核](to-ubuntu/006-direction/REVIEW.md)
+
 
 [004 上游迁移任务](to-ubuntu/004-residual/README.md) · [004 回传总报告](from-ubuntu/004-residual/report.md) · [005 对 004 的复核](to-ubuntu/005-rail/REVIEW.md)
 

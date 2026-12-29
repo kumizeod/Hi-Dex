@@ -1,0 +1,3756 @@
+{
+  "schema": "005-rail/stage_m/profile_rgbd_v1",
+  "camera_id": "under-proto01",
+  "camera_config_sha256": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc",
+  "estimator_version": "under_proto01_opaque_rail_handle_v1",
+  "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+  "coordinate_frame": "world_mm_right_handed_z_up",
+  "normal_sign_convention": "t = +Y opening dir; n = z x t = [-1,0,0] at yaw=0 (inward toward glass); palm outside glass has d[k] = n · (p_palm - h) < 0",
+  "alignment_spec": {
+    "open_approach": [
+      0,
+      23
+    ],
+    "open_shield": [
+      24,
+      77
+    ],
+    "open_retract": [
+      78,
+      88
+    ],
+    "resampling": "piecewise_linear_preserving_segment_endpoints_strictly_before_open_end_oracle"
+  },
+  "locked_thresholds": {
+    "depth_min_m": 0.08,
+    "depth_max_m": 0.295,
+    "min_valid_depth_pts": 200,
+    "workspace_wx_mm": [
+      40.0,
+      175.0
+    ],
+    "workspace_wy_mm": [
+      -120.0,
+      165.0
+    ],
+    "max_chroma": 28.0,
+    "rail_z_mm": [
+      327.0,
+      356.0
+    ],
+    "rail_min_lum": 85.0,
+    "rail_ransac_tol_mm": 1.2,
+    "rail_min_inliers": 40,
+    "rail_min_span_mm": 35.0,
+    "rail_max_rms_mm": 1.8,
+    "rail_max_yaw_deg": 15.0,
+    "handle_z_mm": [
+      112.0,
+      188.0
+    ],
+    "handle_out_cand_mm": [
+      4.0,
+      10.5
+    ],
+    "handle_out_face_mm": [
+      5.5,
+      8.5
+    ],
+    "handle_min_lum": 40.0,
+    "handle_min_pts": 12,
+    "handle_max_s_iqr_mm": 12.0,
+    "handle_max_s_std_mm": 12.0,
+    "handle_max_plane_rms_mm": 1.8
+  },
+  "n_train_total": 48,
+  "n_train_valid": 48,
+  "valid_train_ids": [
+    "e000",
+    "e001",
+    "e002",
+    "e003",
+    "e005",
+    "e006",
+    "e007",
+    "e008",
+    "e009",
+    "e010",
+    "e011",
+    "e012",
+    "e013",
+    "e014",
+    "e015",
+    "e016",
+    "e017",
+    "e018",
+    "e019",
+    "e020",
+    "e021",
+    "e023",
+    "e024",
+    "e025",
+    "e027",
+    "e028",
+    "e029",
+    "e030",
+    "e032",
+    "e035",
+    "e036",
+    "e037",
+    "e038",
+    "e041",
+    "e043",
+    "e045",
+    "e046",
+    "e047",
+    "e048",
+    "e049",
+    "e050",
+    "e051",
+    "e052",
+    "e053",
+    "e055",
+    "e057",
+    "e058",
+    "e059"
+  ],
+  "failed_train_ids": [],
+  "dev_ids": [
+    "e004",
+    "e022",
+    "e026",
+    "e031",
+    "e033",
+    "e034",
+    "e039",
+    "e040",
+    "e042",
+    "e044",
+    "e054",
+    "e056"
+  ],
+  "profile_mm": [
+    -252.973201,
+    -252.700245,
+    -251.577002,
+    -249.32629,
+    -245.913747,
+    -241.560475,
+    -236.516937,
+    -230.961248,
+    -225.189045,
+    -219.383101,
+    -213.966972,
+    -209.324794,
+    -205.902195,
+    -202.256405,
+    -197.665454,
+    -192.478834,
+    -186.932954,
+    -181.258973,
+    -175.516922,
+    -169.723542,
+    -163.907652,
+    -158.080223,
+    -152.257042,
+    -147.992155,
+    -145.745449,
+    -144.605583,
+    -143.99904,
+    -143.653151,
+    -143.456587,
+    -143.357274,
+    -143.308209,
+    -143.284481,
+    -143.279203,
+    -143.279169,
+    -143.275424,
+    -143.276747,
+    -143.277189,
+    -143.277683,
+    -143.281505,
+    -143.283812,
+    -143.286458,
+    -143.288755,
+    -143.288863,
+    -143.292622,
+    -143.293809,
+    -143.295553,
+    -143.298153,
+    -143.299097,
+    -143.301013,
+    -143.303667,
+    -143.306792,
+    -143.308604,
+    -143.309863,
+    -143.307451,
+    -143.308059,
+    -143.309595,
+    -143.306682,
+    -143.304172,
+    -143.303998,
+    -143.302315,
+    -143.293865,
+    -143.282796,
+    -143.274977,
+    -143.269259,
+    -143.260862,
+    -143.25327,
+    -143.247933,
+    -143.242694,
+    -143.237169,
+    -143.230352,
+    -143.222858,
+    -143.215787,
+    -143.208979,
+    -143.201318,
+    -143.198059,
+    -143.210488,
+    -143.219051,
+    -143.228365,
+    -143.238026,
+    -145.594242,
+    -150.809108,
+    -157.538588,
+    -165.078872,
+    -173.057285,
+    -181.270598,
+    -189.60823,
+    -198.012348,
+    -206.448857,
+    -214.88716
+  ],
+  "profile_sha256": "5e0c39698ddb3ccbe0303b4caace4202ac441daa589694dce28de42867a57bda",
+  "profile_summary_mm": {
+    "tick_00": -252.9732,
+    "tick_23": -147.9922,
+    "tick_24": -145.7454,
+    "tick_44": -143.2938,
+    "tick_64": -143.2609,
+    "tick_77": -143.2284,
+    "tick_78": -143.238,
+    "tick_88": -214.8872,
+    "push_min_mm": -145.7454,
+    "push_max_mm": -143.1981,
+    "all_negative_palm_outside_glass": true
+  },
+  "profile_oracle_diag_mm": [
+    -252.952196,
+    -252.679254,
+    -251.556094,
+    -249.305596,
+    -245.89341,
+    -241.524905,
+    -236.481771,
+    -230.926539,
+    -225.157831,
+    -219.366796,
+    -213.940049,
+    -209.354887,
+    -205.911627,
+    -202.27402,
+    -197.63479,
+    -192.46087,
+    -186.915103,
+    -181.236765,
+    -175.486188,
+    -169.700312,
+    -163.88766,
+    -158.062083,
+    -152.23993,
+    -147.975938,
+    -145.729059,
+    -144.59392,
+    -143.98877,
+    -143.644573,
+    -143.452514,
+    -143.354078,
+    -143.296346,
+    -143.274094,
+    -143.267074,
+    -143.266997,
+    -143.266448,
+    -143.267967,
+    -143.270182,
+    -143.273049,
+    -143.275299,
+    -143.279213,
+    -143.284002,
+    -143.286201,
+    -143.288449,
+    -143.290775,
+    -143.293498,
+    -143.295662,
+    -143.298356,
+    -143.29926,
+    -143.302886,
+    -143.305931,
+    -143.30981,
+    -143.314764,
+    -143.318085,
+    -143.317052,
+    -143.316574,
+    -143.318843,
+    -143.319045,
+    -143.317504,
+    -143.313361,
+    -143.313272,
+    -143.306633,
+    -143.302694,
+    -143.294006,
+    -143.286997,
+    -143.279252,
+    -143.272716,
+    -143.267589,
+    -143.262988,
+    -143.25765,
+    -143.251645,
+    -143.246615,
+    -143.240981,
+    -143.235058,
+    -143.229533,
+    -143.227298,
+    -143.235341,
+    -143.245292,
+    -143.255581,
+    -143.268178,
+    -145.619406,
+    -150.838394,
+    -157.571145,
+    -165.112498,
+    -173.089326,
+    -181.302552,
+    -189.63815,
+    -198.043634,
+    -206.479857,
+    -214.920798
+  ],
+  "profile_vs_oracle_diag": {
+    "max_abs_diff_all89_mm": 0.03557,
+    "max_abs_diff_push24_77_mm": 0.029238,
+    "mean_abs_diff_all89_mm": 0.017296
+  },
+  "estimator_audit_train_48": {
+    "n_total": 48,
+    "n_valid": 48,
+    "usability_rate": 1.0,
+    "sign_flips": 0,
+    "failed_ids": [],
+    "axis_angle_err_deg": {
+      "mean": 0.0208,
+      "median": 0.0185,
+      "max": 0.0634,
+      "min": 0.0003
+    },
+    "handle_3d_err_mm": {
+      "mean": 0.4894,
+      "median": 0.391,
+      "max": 1.2037,
+      "min": 0.0912
+    },
+    "handle_xy_err_mm": {
+      "mean": 0.2249,
+      "median": 0.2379,
+      "max": 0.5509,
+      "min": 0.023
+    },
+    "handle_normal_err_mm": {
+      "mean": 0.0048,
+      "median": 0.003,
+      "max": 0.027,
+      "min": 0.0
+    },
+    "handle_tang_err_mm": {
+      "mean": 0.2247,
+      "median": 0.2379,
+      "max": 0.5509,
+      "min": 0.0229
+    },
+    "handle_z_err_mm": {
+      "mean": 0.3875,
+      "median": 0.2472,
+      "max": 1.1609,
+      "min": 0.003
+    },
+    "rail_inliers_min": 236,
+    "rail_span_mm_min": 71.379,
+    "rail_rms_mm_max": 0.2817,
+    "handle_pts_min": 19
+  },
+  "estimator_audit_dev_12": {
+    "n_total": 12,
+    "n_valid": 12,
+    "usability_rate": 1.0,
+    "sign_flips": 0,
+    "failed_ids": [],
+    "axis_angle_err_deg": {
+      "mean": 0.0183,
+      "median": 0.011,
+      "max": 0.0729,
+      "min": 0.0017
+    },
+    "handle_3d_err_mm": {
+      "mean": 0.5639,
+      "median": 0.5527,
+      "max": 1.0486,
+      "min": 0.1548
+    },
+    "handle_xy_err_mm": {
+      "mean": 0.1897,
+      "median": 0.1918,
+      "max": 0.2908,
+      "min": 0.073
+    },
+    "handle_normal_err_mm": {
+      "mean": 0.0031,
+      "median": 0.003,
+      "max": 0.0057,
+      "min": 0.0005
+    },
+    "handle_tang_err_mm": {
+      "mean": 0.1897,
+      "median": 0.1918,
+      "max": 0.2908,
+      "min": 0.0728
+    },
+    "handle_z_err_mm": {
+      "mean": 0.4994,
+      "median": 0.5396,
+      "max": 1.0416,
+      "min": 0.0265
+    },
+    "rail_inliers_min": 332,
+    "rail_span_mm_min": 77.775,
+    "rail_rms_mm_max": 0.2515,
+    "handle_pts_min": 85
+  },
+  "estimator_audit_q_meas_crosscheck": {
+    "note": "Cross-check using original pre-replay q_meas[0] (~1 mrad offset from re-rendered camera pose replay_q_meas[0])",
+    "train_48": {
+      "n_total": 48,
+      "n_valid": 48,
+      "usability_rate": 1.0,
+      "sign_flips": 0,
+      "failed_ids": [],
+      "axis_angle_err_deg": {
+        "mean": 0.0247,
+        "median": 0.0187,
+        "max": 0.1913,
+        "min": 0.0001
+      },
+      "handle_3d_err_mm": {
+        "mean": 1.3989,
+        "median": 1.2956,
+        "max": 2.6262,
+        "min": 0.231
+      },
+      "handle_xy_err_mm": {
+        "mean": 0.2285,
+        "median": 0.1709,
+        "max": 1.5288,
+        "min": 0.0427
+      },
+      "handle_normal_err_mm": {
+        "mean": 0.12,
+        "median": 0.1263,
+        "max": 0.2317,
+        "min": 0.0065
+      },
+      "handle_tang_err_mm": {
+        "mean": 0.1649,
+        "median": 0.0989,
+        "max": 1.5112,
+        "min": 0.0002
+      },
+      "handle_z_err_mm": {
+        "mean": 1.366,
+        "median": 1.2772,
+        "max": 2.3086,
+        "min": 0.0642
+      },
+      "rail_inliers_min": 236,
+      "rail_span_mm_min": 71.379,
+      "rail_rms_mm_max": 0.2763,
+      "handle_pts_min": 19
+    },
+    "dev_12": {
+      "n_total": 12,
+      "n_valid": 12,
+      "usability_rate": 1.0,
+      "sign_flips": 0,
+      "failed_ids": [],
+      "axis_angle_err_deg": {
+        "mean": 0.0135,
+        "median": 0.0081,
+        "max": 0.0644,
+        "min": 0.0002
+      },
+      "handle_3d_err_mm": {
+        "mean": 1.4374,
+        "median": 1.5283,
+        "max": 2.0837,
+        "min": 0.4079
+      },
+      "handle_xy_err_mm": {
+        "mean": 0.1807,
+        "median": 0.1739,
+        "max": 0.2544,
+        "min": 0.1253
+      },
+      "handle_normal_err_mm": {
+        "mean": 0.1421,
+        "median": 0.1364,
+        "max": 0.1869,
+        "min": 0.0928
+      },
+      "handle_tang_err_mm": {
+        "mean": 0.0987,
+        "median": 0.0936,
+        "max": 0.2243,
+        "min": 0.0101
+      },
+      "handle_z_err_mm": {
+        "mean": 1.4239,
+        "median": 1.5118,
+        "max": 2.0778,
+        "min": 0.37
+      },
+      "rail_inliers_min": 299,
+      "rail_span_mm_min": 78.166,
+      "rail_rms_mm_max": 0.1956,
+      "handle_pts_min": 85
+    }
+  },
+  "per_episode_train_48": [
+    {
+      "episode": "e000",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        3.97,
+        0.52,
+        -1.06
+      ],
+      "bal_yaw_deg": -0.95,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        104.25742,
+        -43.314942,
+        148.437022
+      ],
+      "signed_axis": [
+        0.01671,
+        0.99986,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99986,
+        0.01671,
+        0.0
+      ],
+      "axis_angle_deg": -0.9574,
+      "n_valid_depth": 16107,
+      "n_rail_cand": 498,
+      "n_axis_pts": 491,
+      "rail_span_mm": 132.429,
+      "residual_mm": 0.0825,
+      "n_handle_cand": 237,
+      "n_handle_pts": 226,
+      "handle_out_mm": 7.019,
+      "handle_plane_rms_mm": 0.1796,
+      "handle_s_iqr_mm": 4.911,
+      "handle_s_std_mm": 2.787,
+      "handle_z_span_mm": 56.926,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00745,
+      "handle_err_normal_mm": 0.0004,
+      "handle_err_tang_mm": 0.1662,
+      "handle_err_z_mm": 0.003,
+      "handle_err_xy_mm": 0.1662,
+      "handle_err_3d_mm": 0.1662,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 54,
+        "len_open_retract": 11,
+        "open_end_oracle": 89
+      }
+    },
+    {
+      "episode": "e001",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        0.09,
+        -1.57,
+        -1.99
+      ],
+      "bal_yaw_deg": -0.46,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        100.748739,
+        -44.466447,
+        146.73138
+      ],
+      "signed_axis": [
+        0.008055,
+        0.999968,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999968,
+        0.008055,
+        0.0
+      ],
+      "axis_angle_deg": -0.4615,
+      "n_valid_depth": 13462,
+      "n_rail_cand": 385,
+      "n_axis_pts": 375,
+      "rail_span_mm": 95.841,
+      "residual_mm": 0.0744,
+      "n_handle_cand": 162,
+      "n_handle_pts": 158,
+      "handle_out_mm": 7.012,
+      "handle_plane_rms_mm": 0.1619,
+      "handle_s_iqr_mm": 4.983,
+      "handle_s_std_mm": 2.798,
+      "handle_z_span_mm": 41.93,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00151,
+      "handle_err_normal_mm": 0.0001,
+      "handle_err_tang_mm": 0.0869,
+      "handle_err_z_mm": 0.7786,
+      "handle_err_xy_mm": 0.0869,
+      "handle_err_3d_mm": 0.7835,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 53,
+        "len_open_retract": 11,
+        "open_end_oracle": 88
+      }
+    },
+    {
+      "episode": "e002",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        6.92,
+        -6.87,
+        -0.58
+      ],
+      "bal_yaw_deg": -1.28,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        106.952031,
+        -51.336049,
+        147.86839
+      ],
+      "signed_axis": [
+        0.022496,
+        0.999747,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999747,
+        0.022496,
+        0.0
+      ],
+      "axis_angle_deg": -1.289,
+      "n_valid_depth": 13449,
+      "n_rail_cand": 387,
+      "n_axis_pts": 353,
+      "rail_span_mm": 104.869,
+      "residual_mm": 0.0681,
+      "n_handle_cand": 203,
+      "n_handle_pts": 195,
+      "handle_out_mm": 7.011,
+      "handle_plane_rms_mm": 0.1691,
+      "handle_s_iqr_mm": 4.867,
+      "handle_s_std_mm": 2.787,
+      "handle_z_span_mm": 53.999,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00904,
+      "handle_err_normal_mm": 0.0004,
+      "handle_err_tang_mm": 0.2204,
+      "handle_err_z_mm": 1.0516,
+      "handle_err_xy_mm": 0.2204,
+      "handle_err_3d_mm": 1.0745,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 49,
+        "len_open_retract": 10,
+        "open_end_oracle": 81
+      }
+    },
+    {
+      "episode": "e003",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -4.68,
+        -1.09,
+        -2.99
+      ],
+      "bal_yaw_deg": -0.11,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        96.229577,
+        -43.629532,
+        146.359419
+      ],
+      "signed_axis": [
+        0.002038,
+        0.999998,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999998,
+        0.002038,
+        0.0
+      ],
+      "axis_angle_deg": -0.1168,
+      "n_valid_depth": 11490,
+      "n_rail_cand": 333,
+      "n_axis_pts": 316,
+      "rail_span_mm": 96.125,
+      "residual_mm": 0.0621,
+      "n_handle_cand": 79,
+      "n_handle_pts": 75,
+      "handle_out_mm": 6.999,
+      "handle_plane_rms_mm": 0.2017,
+      "handle_s_iqr_mm": 4.91,
+      "handle_s_std_mm": 2.831,
+      "handle_z_span_mm": 16.203,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00678,
+      "handle_err_normal_mm": 0.0089,
+      "handle_err_tang_mm": 0.3457,
+      "handle_err_z_mm": 0.1506,
+      "handle_err_xy_mm": 0.3458,
+      "handle_err_3d_mm": 0.3772,
+      "segment_lengths": {
+        "len_open_approach": 27,
+        "len_open_shield": 62,
+        "len_open_retract": 13,
+        "open_end_oracle": 102
+      }
+    },
+    {
+      "episode": "e005",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -8.03,
+        -4.02,
+        2.0
+      ],
+      "bal_yaw_deg": -0.79,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        92.377707,
+        -47.623813,
+        151.45669
+      ],
+      "signed_axis": [
+        0.01389,
+        0.999904,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999904,
+        0.01389,
+        0.0
+      ],
+      "axis_angle_deg": -0.7959,
+      "n_valid_depth": 13829,
+      "n_rail_cand": 411,
+      "n_axis_pts": 362,
+      "rail_span_mm": 126.252,
+      "residual_mm": 0.1462,
+      "n_handle_cand": 173,
+      "n_handle_pts": 164,
+      "handle_out_mm": 7.039,
+      "handle_plane_rms_mm": 0.1704,
+      "handle_s_iqr_mm": 4.689,
+      "handle_s_std_mm": 2.686,
+      "handle_z_span_mm": 56.221,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00588,
+      "handle_err_normal_mm": 0.0006,
+      "handle_err_tang_mm": 0.2153,
+      "handle_err_z_mm": 0.0433,
+      "handle_err_xy_mm": 0.2153,
+      "handle_err_3d_mm": 0.2196,
+      "segment_lengths": {
+        "len_open_approach": 25,
+        "len_open_shield": 56,
+        "len_open_retract": 11,
+        "open_end_oracle": 92
+      }
+    },
+    {
+      "episode": "e006",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        0.2,
+        2.76,
+        -1.83
+      ],
+      "bal_yaw_deg": 0.93,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        101.871739,
+        -37.758648,
+        147.554288
+      ],
+      "signed_axis": [
+        -0.015255,
+        0.999884,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999884,
+        -0.015255,
+        0.0
+      ],
+      "axis_angle_deg": 0.8741,
+      "n_valid_depth": 12626,
+      "n_rail_cand": 365,
+      "n_axis_pts": 334,
+      "rail_span_mm": 100.942,
+      "residual_mm": 0.1821,
+      "n_handle_cand": 246,
+      "n_handle_pts": 239,
+      "handle_out_mm": 7.087,
+      "handle_plane_rms_mm": 0.2766,
+      "handle_s_iqr_mm": 5.872,
+      "handle_s_std_mm": 3.018,
+      "handle_z_span_mm": 56.414,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.05592,
+      "handle_err_normal_mm": 0.0007,
+      "handle_err_tang_mm": 0.1635,
+      "handle_err_z_mm": 0.1157,
+      "handle_err_xy_mm": 0.1635,
+      "handle_err_3d_mm": 0.2003,
+      "segment_lengths": {
+        "len_open_approach": 28,
+        "len_open_shield": 64,
+        "len_open_retract": 13,
+        "open_end_oracle": 105
+      }
+    },
+    {
+      "episode": "e007",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        2.63,
+        1.21,
+        1.7
+      ],
+      "bal_yaw_deg": 0.43,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        103.934431,
+        -40.16389,
+        150.820176
+      ],
+      "signed_axis": [
+        -0.006954,
+        0.999976,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999976,
+        -0.006954,
+        0.0
+      ],
+      "axis_angle_deg": 0.3984,
+      "n_valid_depth": 12329,
+      "n_rail_cand": 449,
+      "n_axis_pts": 377,
+      "rail_span_mm": 84.025,
+      "residual_mm": 0.1574,
+      "n_handle_cand": 193,
+      "n_handle_pts": 180,
+      "handle_out_mm": 7.05,
+      "handle_plane_rms_mm": 0.1926,
+      "handle_s_iqr_mm": 4.944,
+      "handle_s_std_mm": 2.935,
+      "handle_z_span_mm": 45.829,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.03157,
+      "handle_err_normal_mm": 0.0089,
+      "handle_err_tang_mm": 0.133,
+      "handle_err_z_mm": 0.3798,
+      "handle_err_xy_mm": 0.1333,
+      "handle_err_3d_mm": 0.4025,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 55,
+        "len_open_retract": 11,
+        "open_end_oracle": 90
+      }
+    },
+    {
+      "episode": "e008",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -4.72,
+        2.76,
+        -1.03
+      ],
+      "bal_yaw_deg": -0.61,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        95.822274,
+        -40.553169,
+        148.145661
+      ],
+      "signed_axis": [
+        0.010967,
+        0.99994,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99994,
+        0.010967,
+        0.0
+      ],
+      "axis_angle_deg": -0.6284,
+      "n_valid_depth": 11922,
+      "n_rail_cand": 355,
+      "n_axis_pts": 343,
+      "rail_span_mm": 92.436,
+      "residual_mm": 0.1329,
+      "n_handle_cand": 137,
+      "n_handle_pts": 132,
+      "handle_out_mm": 7.041,
+      "handle_plane_rms_mm": 0.2381,
+      "handle_s_iqr_mm": 5.17,
+      "handle_s_std_mm": 2.964,
+      "handle_z_span_mm": 38.763,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0184,
+      "handle_err_normal_mm": 0.0023,
+      "handle_err_tang_mm": 0.2403,
+      "handle_err_z_mm": 0.3243,
+      "handle_err_xy_mm": 0.2403,
+      "handle_err_3d_mm": 0.4037,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 50,
+        "len_open_retract": 10,
+        "open_end_oracle": 82
+      }
+    },
+    {
+      "episode": "e009",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -5.1,
+        5.36,
+        0.57
+      ],
+      "bal_yaw_deg": 1.66,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        97.0841,
+        -34.08357,
+        150.08813
+      ],
+      "signed_axis": [
+        -0.028313,
+        0.999599,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999599,
+        -0.028313,
+        0.0
+      ],
+      "axis_angle_deg": 1.6225,
+      "n_valid_depth": 11585,
+      "n_rail_cand": 364,
+      "n_axis_pts": 311,
+      "rail_span_mm": 100.113,
+      "residual_mm": 0.2082,
+      "n_handle_cand": 267,
+      "n_handle_pts": 261,
+      "handle_out_mm": 7.087,
+      "handle_plane_rms_mm": 0.2908,
+      "handle_s_iqr_mm": 5.593,
+      "handle_s_std_mm": 2.944,
+      "handle_z_span_mm": 56.467,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.03754,
+      "handle_err_normal_mm": 0.0014,
+      "handle_err_tang_mm": 0.3871,
+      "handle_err_z_mm": 0.0181,
+      "handle_err_xy_mm": 0.3871,
+      "handle_err_3d_mm": 0.3876,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 51,
+        "len_open_retract": 10,
+        "open_end_oracle": 83
+      }
+    },
+    {
+      "episode": "e010",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        1.42,
+        -3.05,
+        0.87
+      ],
+      "bal_yaw_deg": 1.62,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        103.562436,
+        -42.427277,
+        150.194734
+      ],
+      "signed_axis": [
+        -0.027946,
+        0.999609,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999609,
+        -0.027946,
+        0.0
+      ],
+      "axis_angle_deg": 1.6014,
+      "n_valid_depth": 11060,
+      "n_rail_cand": 415,
+      "n_axis_pts": 355,
+      "rail_span_mm": 92.225,
+      "residual_mm": 0.1746,
+      "n_handle_cand": 21,
+      "n_handle_pts": 19,
+      "handle_out_mm": 7.044,
+      "handle_plane_rms_mm": 0.0451,
+      "handle_s_iqr_mm": 3.777,
+      "handle_s_std_mm": 2.478,
+      "handle_z_span_mm": 4.842,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01859,
+      "handle_err_normal_mm": 0.0116,
+      "handle_err_tang_mm": 0.2492,
+      "handle_err_z_mm": 0.1753,
+      "handle_err_xy_mm": 0.2494,
+      "handle_err_3d_mm": 0.3049,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 51,
+        "len_open_retract": 10,
+        "open_end_oracle": 83
+      }
+    },
+    {
+      "episode": "e011",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -9.25,
+        5.46,
+        1.06
+      ],
+      "bal_yaw_deg": 1.66,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        92.929592,
+        -33.89905,
+        150.397261
+      ],
+      "signed_axis": [
+        -0.02883,
+        0.999584,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999584,
+        -0.02883,
+        0.0
+      ],
+      "axis_angle_deg": 1.6521,
+      "n_valid_depth": 11829,
+      "n_rail_cand": 301,
+      "n_axis_pts": 287,
+      "rail_span_mm": 80.199,
+      "residual_mm": 0.1554,
+      "n_handle_cand": 274,
+      "n_handle_pts": 257,
+      "handle_out_mm": 7.038,
+      "handle_plane_rms_mm": 0.2422,
+      "handle_s_iqr_mm": 5.157,
+      "handle_s_std_mm": 2.909,
+      "handle_z_span_mm": 56.909,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00793,
+      "handle_err_normal_mm": 0.0035,
+      "handle_err_tang_mm": 0.3025,
+      "handle_err_z_mm": 0.1627,
+      "handle_err_xy_mm": 0.3025,
+      "handle_err_3d_mm": 0.3435,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 55,
+        "len_open_retract": 11,
+        "open_end_oracle": 90
+      }
+    },
+    {
+      "episode": "e012",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        9.79,
+        8.5,
+        2.97
+      ],
+      "bal_yaw_deg": -0.44,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        110.455906,
+        -34.554393,
+        152.208933
+      ],
+      "signed_axis": [
+        0.008173,
+        0.999967,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999967,
+        0.008173,
+        0.0
+      ],
+      "axis_angle_deg": -0.4683,
+      "n_valid_depth": 12265,
+      "n_rail_cand": 378,
+      "n_axis_pts": 307,
+      "rail_span_mm": 73.359,
+      "residual_mm": 0.1352,
+      "n_handle_cand": 405,
+      "n_handle_pts": 389,
+      "handle_out_mm": 7.04,
+      "handle_plane_rms_mm": 0.238,
+      "handle_s_iqr_mm": 5.204,
+      "handle_s_std_mm": 2.944,
+      "handle_z_span_mm": 56.847,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0283,
+      "handle_err_normal_mm": 0.0064,
+      "handle_err_tang_mm": 0.2801,
+      "handle_err_z_mm": 0.2611,
+      "handle_err_xy_mm": 0.2801,
+      "handle_err_3d_mm": 0.3829,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 49,
+        "len_open_retract": 10,
+        "open_end_oracle": 81
+      }
+    },
+    {
+      "episode": "e013",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -6.62,
+        5.74,
+        -0.72
+      ],
+      "bal_yaw_deg": -1.8,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        92.993241,
+        -39.709422,
+        148.639257
+      ],
+      "signed_axis": [
+        0.032099,
+        0.999485,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999485,
+        0.032099,
+        0.0
+      ],
+      "axis_angle_deg": -1.8394,
+      "n_valid_depth": 11550,
+      "n_rail_cand": 282,
+      "n_axis_pts": 236,
+      "rail_span_mm": 71.379,
+      "residual_mm": 0.1537,
+      "n_handle_cand": 239,
+      "n_handle_pts": 227,
+      "handle_out_mm": 7.041,
+      "handle_plane_rms_mm": 0.2519,
+      "handle_s_iqr_mm": 5.026,
+      "handle_s_std_mm": 2.85,
+      "handle_z_span_mm": 56.312,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.03944,
+      "handle_err_normal_mm": 0.0083,
+      "handle_err_tang_mm": 0.2981,
+      "handle_err_z_mm": 0.1407,
+      "handle_err_xy_mm": 0.2982,
+      "handle_err_3d_mm": 0.3297,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 50,
+        "len_open_retract": 10,
+        "open_end_oracle": 82
+      }
+    },
+    {
+      "episode": "e014",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -0.03,
+        -5.74,
+        1.79
+      ],
+      "bal_yaw_deg": 1.06,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        101.734365,
+        -46.022619,
+        151.089882
+      ],
+      "signed_axis": [
+        -0.017696,
+        0.999843,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999843,
+        -0.017696,
+        0.0
+      ],
+      "axis_angle_deg": 1.014,
+      "n_valid_depth": 13107,
+      "n_rail_cand": 356,
+      "n_axis_pts": 348,
+      "rail_span_mm": 113.482,
+      "residual_mm": 0.213,
+      "n_handle_cand": 184,
+      "n_handle_pts": 177,
+      "handle_out_mm": 7.122,
+      "handle_plane_rms_mm": 0.1432,
+      "handle_s_iqr_mm": 4.827,
+      "handle_s_std_mm": 2.704,
+      "handle_z_span_mm": 56.353,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.04603,
+      "handle_err_normal_mm": 0.0017,
+      "handle_err_tang_mm": 0.1583,
+      "handle_err_z_mm": 0.2001,
+      "handle_err_xy_mm": 0.1583,
+      "handle_err_3d_mm": 0.2552,
+      "segment_lengths": {
+        "len_open_approach": 21,
+        "len_open_shield": 47,
+        "len_open_retract": 10,
+        "open_end_oracle": 78
+      }
+    },
+    {
+      "episode": "e015",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -2.81,
+        4.15,
+        -1.68
+      ],
+      "bal_yaw_deg": -0.4,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        97.893029,
+        -38.828503,
+        147.295463
+      ],
+      "signed_axis": [
+        0.007208,
+        0.999974,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999974,
+        0.007208,
+        0.0
+      ],
+      "axis_angle_deg": -0.413,
+      "n_valid_depth": 13249,
+      "n_rail_cand": 434,
+      "n_axis_pts": 406,
+      "rail_span_mm": 99.618,
+      "residual_mm": 0.1522,
+      "n_handle_cand": 147,
+      "n_handle_pts": 138,
+      "handle_out_mm": 7.05,
+      "handle_plane_rms_mm": 0.2168,
+      "handle_s_iqr_mm": 5.018,
+      "handle_s_std_mm": 2.822,
+      "handle_z_span_mm": 34.028,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01301,
+      "handle_err_normal_mm": 0.0006,
+      "handle_err_tang_mm": 0.2744,
+      "handle_err_z_mm": 0.5245,
+      "handle_err_xy_mm": 0.2744,
+      "handle_err_3d_mm": 0.592,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 53,
+        "len_open_retract": 11,
+        "open_end_oracle": 88
+      }
+    },
+    {
+      "episode": "e016",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        2.96,
+        9.86,
+        -2.41
+      ],
+      "bal_yaw_deg": -0.95,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        103.241196,
+        -34.057127,
+        147.012149
+      ],
+      "signed_axis": [
+        0.017078,
+        0.999854,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999854,
+        0.017078,
+        0.0
+      ],
+      "axis_angle_deg": -0.9785,
+      "n_valid_depth": 11587,
+      "n_rail_cand": 336,
+      "n_axis_pts": 316,
+      "rail_span_mm": 79.869,
+      "residual_mm": 0.0896,
+      "n_handle_cand": 352,
+      "n_handle_pts": 335,
+      "handle_out_mm": 7.022,
+      "handle_plane_rms_mm": 0.1803,
+      "handle_s_iqr_mm": 4.873,
+      "handle_s_std_mm": 2.828,
+      "handle_z_span_mm": 57.131,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02853,
+      "handle_err_normal_mm": 0.0044,
+      "handle_err_tang_mm": 0.2484,
+      "handle_err_z_mm": 0.0779,
+      "handle_err_xy_mm": 0.2485,
+      "handle_err_3d_mm": 0.2604,
+      "segment_lengths": {
+        "len_open_approach": 21,
+        "len_open_shield": 47,
+        "len_open_retract": 10,
+        "open_end_oracle": 78
+      }
+    },
+    {
+      "episode": "e017",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -3.6,
+        1.47,
+        1.9
+      ],
+      "bal_yaw_deg": -0.15,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        97.292993,
+        -40.838078,
+        151.236622
+      ],
+      "signed_axis": [
+        0.002948,
+        0.999996,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999996,
+        0.002948,
+        0.0
+      ],
+      "axis_angle_deg": -0.1689,
+      "n_valid_depth": 11744,
+      "n_rail_cand": 469,
+      "n_axis_pts": 396,
+      "rail_span_mm": 123.449,
+      "residual_mm": 0.1798,
+      "n_handle_cand": 52,
+      "n_handle_pts": 52,
+      "handle_out_mm": 7.062,
+      "handle_plane_rms_mm": 0.0411,
+      "handle_s_iqr_mm": 5.011,
+      "handle_s_std_mm": 2.894,
+      "handle_z_span_mm": 13.863,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01889,
+      "handle_err_normal_mm": 0.0034,
+      "handle_err_tang_mm": 0.0438,
+      "handle_err_z_mm": 0.1634,
+      "handle_err_xy_mm": 0.0439,
+      "handle_err_3d_mm": 0.1692,
+      "segment_lengths": {
+        "len_open_approach": 25,
+        "len_open_shield": 56,
+        "len_open_retract": 11,
+        "open_end_oracle": 92
+      }
+    },
+    {
+      "episode": "e018",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -1.17,
+        -3.09,
+        -0.37
+      ],
+      "bal_yaw_deg": 0.43,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        100.142331,
+        -44.572877,
+        148.42428
+      ],
+      "signed_axis": [
+        -0.007166,
+        0.999974,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999974,
+        -0.007166,
+        0.0
+      ],
+      "axis_angle_deg": 0.4106,
+      "n_valid_depth": 15098,
+      "n_rail_cand": 487,
+      "n_axis_pts": 423,
+      "rail_span_mm": 97.441,
+      "residual_mm": 0.129,
+      "n_handle_cand": 227,
+      "n_handle_pts": 213,
+      "handle_out_mm": 7.043,
+      "handle_plane_rms_mm": 0.2117,
+      "handle_s_iqr_mm": 4.84,
+      "handle_s_std_mm": 2.787,
+      "handle_z_span_mm": 50.081,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01944,
+      "handle_err_normal_mm": 0.0018,
+      "handle_err_tang_mm": 0.242,
+      "handle_err_z_mm": 0.7057,
+      "handle_err_xy_mm": 0.242,
+      "handle_err_3d_mm": 0.7461,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 56,
+        "len_open_retract": 11,
+        "open_end_oracle": 91
+      }
+    },
+    {
+      "episode": "e019",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -5.55,
+        6.31,
+        1.94
+      ],
+      "bal_yaw_deg": 1.42,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        96.468498,
+        -33.502907,
+        151.561072
+      ],
+      "signed_axis": [
+        -0.024315,
+        0.999704,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999704,
+        -0.024315,
+        0.0
+      ],
+      "axis_angle_deg": 1.3933,
+      "n_valid_depth": 14079,
+      "n_rail_cand": 510,
+      "n_axis_pts": 420,
+      "rail_span_mm": 146.828,
+      "residual_mm": 0.2011,
+      "n_handle_cand": 205,
+      "n_handle_pts": 194,
+      "handle_out_mm": 7.085,
+      "handle_plane_rms_mm": 0.2363,
+      "handle_s_iqr_mm": 4.826,
+      "handle_s_std_mm": 2.775,
+      "handle_z_span_mm": 55.866,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02674,
+      "handle_err_normal_mm": 0.0006,
+      "handle_err_tang_mm": 0.3288,
+      "handle_err_z_mm": 0.1211,
+      "handle_err_xy_mm": 0.3288,
+      "handle_err_3d_mm": 0.3504,
+      "segment_lengths": {
+        "len_open_approach": 26,
+        "len_open_shield": 60,
+        "len_open_retract": 12,
+        "open_end_oracle": 98
+      }
+    },
+    {
+      "episode": "e020",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -9.91,
+        -1.27,
+        2.85
+      ],
+      "bal_yaw_deg": -1.3,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        90.113167,
+        -45.643424,
+        152.107055
+      ],
+      "signed_axis": [
+        0.022926,
+        0.999737,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999737,
+        0.022926,
+        0.0
+      ],
+      "axis_angle_deg": -1.3137,
+      "n_valid_depth": 15264,
+      "n_rail_cand": 412,
+      "n_axis_pts": 402,
+      "rail_span_mm": 126.675,
+      "residual_mm": 0.1898,
+      "n_handle_cand": 158,
+      "n_handle_pts": 147,
+      "handle_out_mm": 7.068,
+      "handle_plane_rms_mm": 0.1704,
+      "handle_s_iqr_mm": 4.466,
+      "handle_s_std_mm": 2.604,
+      "handle_z_span_mm": 56.178,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01367,
+      "handle_err_normal_mm": 0.0041,
+      "handle_err_tang_mm": 0.0927,
+      "handle_err_z_mm": 0.2429,
+      "handle_err_xy_mm": 0.0928,
+      "handle_err_3d_mm": 0.2601,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 48,
+        "len_open_retract": 10,
+        "open_end_oracle": 80
+      }
+    },
+    {
+      "episode": "e021",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -2.35,
+        3.59,
+        0.98
+      ],
+      "bal_yaw_deg": 1.61,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        99.796065,
+        -35.700711,
+        149.958788
+      ],
+      "signed_axis": [
+        -0.027783,
+        0.999614,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999614,
+        -0.027783,
+        0.0
+      ],
+      "axis_angle_deg": 1.5921,
+      "n_valid_depth": 12254,
+      "n_rail_cand": 409,
+      "n_axis_pts": 348,
+      "rail_span_mm": 80.95,
+      "residual_mm": 0.1382,
+      "n_handle_cand": 188,
+      "n_handle_pts": 178,
+      "handle_out_mm": 7.046,
+      "handle_plane_rms_mm": 0.1819,
+      "handle_s_iqr_mm": 4.739,
+      "handle_s_std_mm": 2.826,
+      "handle_z_span_mm": 47.408,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01795,
+      "handle_err_normal_mm": 0.0018,
+      "handle_err_tang_mm": 0.1451,
+      "handle_err_z_mm": 0.5212,
+      "handle_err_xy_mm": 0.1451,
+      "handle_err_3d_mm": 0.541,
+      "segment_lengths": {
+        "len_open_approach": 26,
+        "len_open_shield": 58,
+        "len_open_retract": 12,
+        "open_end_oracle": 96
+      }
+    },
+    {
+      "episode": "e023",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -4.56,
+        -2.39,
+        2.83
+      ],
+      "bal_yaw_deg": -1.54,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        95.264367,
+        -47.059565,
+        151.579748
+      ],
+      "signed_axis": [
+        0.027335,
+        0.999626,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999626,
+        0.027335,
+        0.0
+      ],
+      "axis_angle_deg": -1.5664,
+      "n_valid_depth": 12649,
+      "n_rail_cand": 419,
+      "n_axis_pts": 409,
+      "rail_span_mm": 111.559,
+      "residual_mm": 0.1598,
+      "n_handle_cand": 141,
+      "n_handle_pts": 134,
+      "handle_out_mm": 7.053,
+      "handle_plane_rms_mm": 0.1341,
+      "handle_s_iqr_mm": 4.665,
+      "handle_s_std_mm": 2.647,
+      "handle_z_span_mm": 38.822,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02636,
+      "handle_err_normal_mm": 0.0112,
+      "handle_err_tang_mm": 0.0293,
+      "handle_err_z_mm": 0.7503,
+      "handle_err_xy_mm": 0.0314,
+      "handle_err_3d_mm": 0.7509,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 49,
+        "len_open_retract": 10,
+        "open_end_oracle": 81
+      }
+    },
+    {
+      "episode": "e024",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        5.4,
+        5.59,
+        1.07
+      ],
+      "bal_yaw_deg": 1.09,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        107.176084,
+        -34.732704,
+        149.975232
+      ],
+      "signed_axis": [
+        -0.018568,
+        0.999828,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999828,
+        -0.018568,
+        0.0
+      ],
+      "axis_angle_deg": 1.0639,
+      "n_valid_depth": 11978,
+      "n_rail_cand": 358,
+      "n_axis_pts": 337,
+      "rail_span_mm": 86.53,
+      "residual_mm": 0.1841,
+      "n_handle_cand": 115,
+      "n_handle_pts": 107,
+      "handle_out_mm": 7.056,
+      "handle_plane_rms_mm": 0.2563,
+      "handle_s_iqr_mm": 5.302,
+      "handle_s_std_mm": 2.978,
+      "handle_z_span_mm": 33.965,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02607,
+      "handle_err_normal_mm": 0.0094,
+      "handle_err_tang_mm": 0.2515,
+      "handle_err_z_mm": 0.5948,
+      "handle_err_xy_mm": 0.2517,
+      "handle_err_3d_mm": 0.6458,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 53,
+        "len_open_retract": 11,
+        "open_end_oracle": 88
+      }
+    },
+    {
+      "episode": "e025",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        1.95,
+        6.38,
+        -1.87
+      ],
+      "bal_yaw_deg": -0.01,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        102.959617,
+        -35.727175,
+        147.633309
+      ],
+      "signed_axis": [
+        0.000884,
+        1.0,
+        0.0
+      ],
+      "inward_normal": [
+        -1.0,
+        0.000884,
+        0.0
+      ],
+      "axis_angle_deg": -0.0507,
+      "n_valid_depth": 13901,
+      "n_rail_cand": 424,
+      "n_axis_pts": 398,
+      "rail_span_mm": 126.295,
+      "residual_mm": 0.1799,
+      "n_handle_cand": 187,
+      "n_handle_pts": 183,
+      "handle_out_mm": 7.099,
+      "handle_plane_rms_mm": 0.1665,
+      "handle_s_iqr_mm": 4.873,
+      "handle_s_std_mm": 2.761,
+      "handle_z_span_mm": 57.011,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.04067,
+      "handle_err_normal_mm": 0.017,
+      "handle_err_tang_mm": 0.0895,
+      "handle_err_z_mm": 0.0033,
+      "handle_err_xy_mm": 0.0911,
+      "handle_err_3d_mm": 0.0912,
+      "segment_lengths": {
+        "len_open_approach": 26,
+        "len_open_shield": 60,
+        "len_open_retract": 12,
+        "open_end_oracle": 98
+      }
+    },
+    {
+      "episode": "e027",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        7.54,
+        -6.35,
+        -0.34
+      ],
+      "bal_yaw_deg": 1.91,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        109.896532,
+        -45.278309,
+        147.999095
+      ],
+      "signed_axis": [
+        -0.033375,
+        0.999443,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999443,
+        -0.033375,
+        0.0
+      ],
+      "axis_angle_deg": 1.9126,
+      "n_valid_depth": 13578,
+      "n_rail_cand": 420,
+      "n_axis_pts": 386,
+      "rail_span_mm": 129.087,
+      "residual_mm": 0.1703,
+      "n_handle_cand": 160,
+      "n_handle_pts": 150,
+      "handle_out_mm": 7.045,
+      "handle_plane_rms_mm": 0.2324,
+      "handle_s_iqr_mm": 4.696,
+      "handle_s_std_mm": 2.769,
+      "handle_z_span_mm": 48.039,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00258,
+      "handle_err_normal_mm": 0.0022,
+      "handle_err_tang_mm": 0.3182,
+      "handle_err_z_mm": 1.1609,
+      "handle_err_xy_mm": 0.3182,
+      "handle_err_3d_mm": 1.2037,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 51,
+        "len_open_retract": 10,
+        "open_end_oracle": 83
+      }
+    },
+    {
+      "episode": "e028",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        2.55,
+        -4.16,
+        2.19
+      ],
+      "bal_yaw_deg": -1.24,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        102.618117,
+        -48.358797,
+        151.016064
+      ],
+      "signed_axis": [
+        0.022747,
+        0.999741,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999741,
+        0.022747,
+        0.0
+      ],
+      "axis_angle_deg": -1.3034,
+      "n_valid_depth": 15082,
+      "n_rail_cand": 575,
+      "n_axis_pts": 566,
+      "rail_span_mm": 114.016,
+      "residual_mm": 0.1687,
+      "n_handle_cand": 200,
+      "n_handle_pts": 197,
+      "handle_out_mm": 7.095,
+      "handle_plane_rms_mm": 0.1271,
+      "handle_s_iqr_mm": 4.768,
+      "handle_s_std_mm": 2.722,
+      "handle_z_span_mm": 45.738,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0634,
+      "handle_err_normal_mm": 0.0012,
+      "handle_err_tang_mm": 0.0229,
+      "handle_err_z_mm": 0.6739,
+      "handle_err_xy_mm": 0.023,
+      "handle_err_3d_mm": 0.6743,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 51,
+        "len_open_retract": 10,
+        "open_end_oracle": 83
+      }
+    },
+    {
+      "episode": "e029",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -5.76,
+        6.26,
+        2.16
+      ],
+      "bal_yaw_deg": 0.32,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        95.464541,
+        -35.49436,
+        151.4734
+      ],
+      "signed_axis": [
+        -0.005102,
+        0.999987,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999987,
+        -0.005102,
+        0.0
+      ],
+      "axis_angle_deg": 0.2923,
+      "n_valid_depth": 12128,
+      "n_rail_cand": 300,
+      "n_axis_pts": 285,
+      "rail_span_mm": 75.438,
+      "residual_mm": 0.1467,
+      "n_handle_cand": 251,
+      "n_handle_pts": 239,
+      "handle_out_mm": 7.039,
+      "handle_plane_rms_mm": 0.2636,
+      "handle_s_iqr_mm": 5.04,
+      "handle_s_std_mm": 2.871,
+      "handle_z_span_mm": 56.662,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0277,
+      "handle_err_normal_mm": 0.0102,
+      "handle_err_tang_mm": 0.3191,
+      "handle_err_z_mm": 0.1866,
+      "handle_err_xy_mm": 0.3192,
+      "handle_err_3d_mm": 0.3698,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 49,
+        "len_open_retract": 10,
+        "open_end_oracle": 81
+      }
+    },
+    {
+      "episode": "e030",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        1.3,
+        -8.24,
+        2.66
+      ],
+      "bal_yaw_deg": -1.16,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        101.425044,
+        -52.511595,
+        151.322406
+      ],
+      "signed_axis": [
+        0.020225,
+        0.999795,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999795,
+        0.020225,
+        0.0
+      ],
+      "axis_angle_deg": -1.1589,
+      "n_valid_depth": 14670,
+      "n_rail_cand": 515,
+      "n_axis_pts": 445,
+      "rail_span_mm": 112.194,
+      "residual_mm": 0.1672,
+      "n_handle_cand": 190,
+      "n_handle_pts": 179,
+      "handle_out_mm": 7.04,
+      "handle_plane_rms_mm": 0.1931,
+      "handle_s_iqr_mm": 4.747,
+      "handle_s_std_mm": 2.729,
+      "handle_z_span_mm": 51.494,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00112,
+      "handle_err_normal_mm": 0.0008,
+      "handle_err_tang_mm": 0.2355,
+      "handle_err_z_mm": 0.8376,
+      "handle_err_xy_mm": 0.2355,
+      "handle_err_3d_mm": 0.8701,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 54,
+        "len_open_retract": 11,
+        "open_end_oracle": 89
+      }
+    },
+    {
+      "episode": "e032",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        0.8,
+        6.87,
+        0.64
+      ],
+      "bal_yaw_deg": -0.19,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        101.660786,
+        -35.649012,
+        149.914745
+      ],
+      "signed_axis": [
+        0.003679,
+        0.999993,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999993,
+        0.003679,
+        0.0
+      ],
+      "axis_angle_deg": -0.2108,
+      "n_valid_depth": 12716,
+      "n_rail_cand": 472,
+      "n_axis_pts": 411,
+      "rail_span_mm": 93.43,
+      "residual_mm": 0.1195,
+      "n_handle_cand": 133,
+      "n_handle_pts": 127,
+      "handle_out_mm": 7.042,
+      "handle_plane_rms_mm": 0.1316,
+      "handle_s_iqr_mm": 4.717,
+      "handle_s_std_mm": 2.72,
+      "handle_z_span_mm": 26.0,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02082,
+      "handle_err_normal_mm": 0.0012,
+      "handle_err_tang_mm": 0.1843,
+      "handle_err_z_mm": 0.2253,
+      "handle_err_xy_mm": 0.1843,
+      "handle_err_3d_mm": 0.2911,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 53,
+        "len_open_retract": 11,
+        "open_end_oracle": 88
+      }
+    },
+    {
+      "episode": "e035",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        8.87,
+        -2.79,
+        -2.8
+      ],
+      "bal_yaw_deg": 1.85,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        111.182118,
+        -41.688602,
+        146.215262
+      ],
+      "signed_axis": [
+        -0.032179,
+        0.999482,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999482,
+        -0.032179,
+        0.0
+      ],
+      "axis_angle_deg": 1.844,
+      "n_valid_depth": 13617,
+      "n_rail_cand": 417,
+      "n_axis_pts": 376,
+      "rail_span_mm": 134.59,
+      "residual_mm": 0.0776,
+      "n_handle_cand": 150,
+      "n_handle_pts": 141,
+      "handle_out_mm": 7.018,
+      "handle_plane_rms_mm": 0.2105,
+      "handle_s_iqr_mm": 4.98,
+      "handle_s_std_mm": 2.819,
+      "handle_z_span_mm": 43.681,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00597,
+      "handle_err_normal_mm": 0.003,
+      "handle_err_tang_mm": 0.1813,
+      "handle_err_z_mm": 0.4847,
+      "handle_err_xy_mm": 0.1813,
+      "handle_err_3d_mm": 0.5175,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 52,
+        "len_open_retract": 11,
+        "open_end_oracle": 87
+      }
+    },
+    {
+      "episode": "e036",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -6.36,
+        3.58,
+        0.39
+      ],
+      "bal_yaw_deg": -0.48,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        94.284709,
+        -39.430233,
+        149.839796
+      ],
+      "signed_axis": [
+        0.008636,
+        0.999963,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999963,
+        0.008636,
+        0.0
+      ],
+      "axis_angle_deg": -0.4948,
+      "n_valid_depth": 16216,
+      "n_rail_cand": 514,
+      "n_axis_pts": 456,
+      "rail_span_mm": 129.435,
+      "residual_mm": 0.1461,
+      "n_handle_cand": 222,
+      "n_handle_pts": 212,
+      "handle_out_mm": 7.053,
+      "handle_plane_rms_mm": 0.2032,
+      "handle_s_iqr_mm": 4.89,
+      "handle_s_std_mm": 2.783,
+      "handle_z_span_mm": 56.597,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0148,
+      "handle_err_normal_mm": 0.0015,
+      "handle_err_tang_mm": 0.1656,
+      "handle_err_z_mm": 0.0502,
+      "handle_err_xy_mm": 0.1656,
+      "handle_err_3d_mm": 0.173,
+      "segment_lengths": {
+        "len_open_approach": 23,
+        "len_open_shield": 52,
+        "len_open_retract": 11,
+        "open_end_oracle": 86
+      }
+    },
+    {
+      "episode": "e037",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -2.43,
+        -0.85,
+        2.18
+      ],
+      "bal_yaw_deg": 1.89,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        99.90934,
+        -39.888374,
+        151.640896
+      ],
+      "signed_axis": [
+        -0.032874,
+        0.99946,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99946,
+        -0.032874,
+        0.0
+      ],
+      "axis_angle_deg": 1.8839,
+      "n_valid_depth": 12733,
+      "n_rail_cand": 411,
+      "n_axis_pts": 376,
+      "rail_span_mm": 92.872,
+      "residual_mm": 0.1743,
+      "n_handle_cand": 268,
+      "n_handle_pts": 253,
+      "handle_out_mm": 7.043,
+      "handle_plane_rms_mm": 0.2311,
+      "handle_s_iqr_mm": 4.904,
+      "handle_s_std_mm": 2.849,
+      "handle_z_span_mm": 56.904,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00613,
+      "handle_err_normal_mm": 0.0038,
+      "handle_err_tang_mm": 0.3924,
+      "handle_err_z_mm": 0.0391,
+      "handle_err_xy_mm": 0.3924,
+      "handle_err_3d_mm": 0.3943,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 54,
+        "len_open_retract": 11,
+        "open_end_oracle": 89
+      }
+    },
+    {
+      "episode": "e038",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -2.22,
+        1.3,
+        0.57
+      ],
+      "bal_yaw_deg": -0.44,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        98.455309,
+        -41.633842,
+        150.441679
+      ],
+      "signed_axis": [
+        0.007997,
+        0.999968,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999968,
+        0.007997,
+        0.0
+      ],
+      "axis_angle_deg": -0.4582,
+      "n_valid_depth": 13966,
+      "n_rail_cand": 435,
+      "n_axis_pts": 382,
+      "rail_span_mm": 105.95,
+      "residual_mm": 0.1679,
+      "n_handle_cand": 228,
+      "n_handle_pts": 220,
+      "handle_out_mm": 7.062,
+      "handle_plane_rms_mm": 0.177,
+      "handle_s_iqr_mm": 4.803,
+      "handle_s_std_mm": 2.748,
+      "handle_z_span_mm": 55.92,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01819,
+      "handle_err_normal_mm": 0.002,
+      "handle_err_tang_mm": 0.1595,
+      "handle_err_z_mm": 0.3717,
+      "handle_err_xy_mm": 0.1595,
+      "handle_err_3d_mm": 0.4044,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 51,
+        "len_open_retract": 10,
+        "open_end_oracle": 83
+      }
+    },
+    {
+      "episode": "e041",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -5.96,
+        -8.38,
+        -1.63
+      ],
+      "bal_yaw_deg": -1.02,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        94.271928,
+        -52.420397,
+        147.440326
+      ],
+      "signed_axis": [
+        0.017887,
+        0.99984,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99984,
+        0.017887,
+        0.0
+      ],
+      "axis_angle_deg": -1.0249,
+      "n_valid_depth": 12330,
+      "n_rail_cand": 439,
+      "n_axis_pts": 399,
+      "rail_span_mm": 109.564,
+      "residual_mm": 0.1724,
+      "n_handle_cand": 99,
+      "n_handle_pts": 91,
+      "handle_out_mm": 7.044,
+      "handle_plane_rms_mm": 0.1297,
+      "handle_s_iqr_mm": 4.551,
+      "handle_s_std_mm": 2.66,
+      "handle_z_span_mm": 25.562,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00488,
+      "handle_err_normal_mm": 0.0,
+      "handle_err_tang_mm": 0.2491,
+      "handle_err_z_mm": 0.4297,
+      "handle_err_xy_mm": 0.2491,
+      "handle_err_3d_mm": 0.4967,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 50,
+        "len_open_retract": 10,
+        "open_end_oracle": 82
+      }
+    },
+    {
+      "episode": "e043",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -7.78,
+        7.25,
+        2.42
+      ],
+      "bal_yaw_deg": 1.38,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        94.208821,
+        -32.507458,
+        151.226907
+      ],
+      "signed_axis": [
+        -0.024088,
+        0.99971,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99971,
+        -0.024088,
+        0.0
+      ],
+      "axis_angle_deg": 1.3802,
+      "n_valid_depth": 12065,
+      "n_rail_cand": 473,
+      "n_axis_pts": 409,
+      "rail_span_mm": 133.059,
+      "residual_mm": 0.1694,
+      "n_handle_cand": 97,
+      "n_handle_pts": 92,
+      "handle_out_mm": 7.036,
+      "handle_plane_rms_mm": 0.2232,
+      "handle_s_iqr_mm": 5.056,
+      "handle_s_std_mm": 2.832,
+      "handle_z_span_mm": 28.113,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00025,
+      "handle_err_normal_mm": 0.0018,
+      "handle_err_tang_mm": 0.2021,
+      "handle_err_z_mm": 0.6931,
+      "handle_err_xy_mm": 0.2022,
+      "handle_err_3d_mm": 0.722,
+      "segment_lengths": {
+        "len_open_approach": 26,
+        "len_open_shield": 59,
+        "len_open_retract": 12,
+        "open_end_oracle": 97
+      }
+    },
+    {
+      "episode": "e045",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -1.58,
+        -6.42,
+        -1.06
+      ],
+      "bal_yaw_deg": 0.12,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        99.497729,
+        -47.898552,
+        149.440072
+      ],
+      "signed_axis": [
+        -0.001585,
+        0.999999,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999999,
+        -0.001585,
+        0.0
+      ],
+      "axis_angle_deg": 0.0908,
+      "n_valid_depth": 11243,
+      "n_rail_cand": 361,
+      "n_axis_pts": 339,
+      "rail_span_mm": 95.981,
+      "residual_mm": 0.1945,
+      "n_handle_cand": 144,
+      "n_handle_pts": 141,
+      "handle_out_mm": 7.058,
+      "handle_plane_rms_mm": 0.1955,
+      "handle_s_iqr_mm": 4.329,
+      "handle_s_std_mm": 2.688,
+      "handle_z_span_mm": 54.791,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02918,
+      "handle_err_normal_mm": 0.0094,
+      "handle_err_tang_mm": 0.3098,
+      "handle_err_z_mm": 1.0001,
+      "handle_err_xy_mm": 0.31,
+      "handle_err_3d_mm": 1.047,
+      "segment_lengths": {
+        "len_open_approach": 26,
+        "len_open_shield": 59,
+        "len_open_retract": 12,
+        "open_end_oracle": 97
+      }
+    },
+    {
+      "episode": "e046",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -8.13,
+        4.04,
+        -2.24
+      ],
+      "bal_yaw_deg": -0.26,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        92.681986,
+        -38.687539,
+        147.057828
+      ],
+      "signed_axis": [
+        0.004552,
+        0.99999,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99999,
+        0.004552,
+        0.0
+      ],
+      "axis_angle_deg": -0.2608,
+      "n_valid_depth": 12370,
+      "n_rail_cand": 450,
+      "n_axis_pts": 420,
+      "rail_span_mm": 125.466,
+      "residual_mm": 0.1083,
+      "n_handle_cand": 99,
+      "n_handle_pts": 94,
+      "handle_out_mm": 7.024,
+      "handle_plane_rms_mm": 0.2062,
+      "handle_s_iqr_mm": 4.608,
+      "handle_s_std_mm": 2.732,
+      "handle_z_span_mm": 32.428,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0008,
+      "handle_err_normal_mm": 0.0048,
+      "handle_err_tang_mm": 0.2696,
+      "handle_err_z_mm": 0.2022,
+      "handle_err_xy_mm": 0.2697,
+      "handle_err_3d_mm": 0.337,
+      "segment_lengths": {
+        "len_open_approach": 26,
+        "len_open_shield": 59,
+        "len_open_retract": 12,
+        "open_end_oracle": 97
+      }
+    },
+    {
+      "episode": "e047",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        3.77,
+        5.12,
+        -0.61
+      ],
+      "bal_yaw_deg": 0.85,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        105.379778,
+        -35.589931,
+        148.094749
+      ],
+      "signed_axis": [
+        -0.014677,
+        0.999892,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999892,
+        -0.014677,
+        0.0
+      ],
+      "axis_angle_deg": 0.8409,
+      "n_valid_depth": 12889,
+      "n_rail_cand": 465,
+      "n_axis_pts": 445,
+      "rail_span_mm": 117.964,
+      "residual_mm": 0.1924,
+      "n_handle_cand": 111,
+      "n_handle_pts": 105,
+      "handle_out_mm": 7.049,
+      "handle_plane_rms_mm": 0.2204,
+      "handle_s_iqr_mm": 5.045,
+      "handle_s_std_mm": 2.815,
+      "handle_z_span_mm": 32.937,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00907,
+      "handle_err_normal_mm": 0.0053,
+      "handle_err_tang_mm": 0.2128,
+      "handle_err_z_mm": 0.7953,
+      "handle_err_xy_mm": 0.2129,
+      "handle_err_3d_mm": 0.8232,
+      "segment_lengths": {
+        "len_open_approach": 28,
+        "len_open_shield": 64,
+        "len_open_retract": 13,
+        "open_end_oracle": 105
+      }
+    },
+    {
+      "episode": "e048",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -9.82,
+        5.61,
+        0.95
+      ],
+      "bal_yaw_deg": 0.6,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        91.613867,
+        -35.880969,
+        150.303865
+      ],
+      "signed_axis": [
+        -0.009975,
+        0.99995,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99995,
+        -0.009975,
+        0.0
+      ],
+      "axis_angle_deg": 0.5715,
+      "n_valid_depth": 12903,
+      "n_rail_cand": 415,
+      "n_axis_pts": 350,
+      "rail_span_mm": 83.518,
+      "residual_mm": 0.0966,
+      "n_handle_cand": 277,
+      "n_handle_pts": 277,
+      "handle_out_mm": 7.03,
+      "handle_plane_rms_mm": 0.2312,
+      "handle_s_iqr_mm": 5.589,
+      "handle_s_std_mm": 2.907,
+      "handle_z_span_mm": 56.874,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02848,
+      "handle_err_normal_mm": 0.0062,
+      "handle_err_tang_mm": 0.5509,
+      "handle_err_z_mm": 0.1461,
+      "handle_err_xy_mm": 0.5509,
+      "handle_err_3d_mm": 0.57,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 52,
+        "len_open_retract": 11,
+        "open_end_oracle": 87
+      }
+    },
+    {
+      "episode": "e049",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        0.38,
+        9.92,
+        -1.81
+      ],
+      "bal_yaw_deg": 0.22,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        101.551089,
+        -31.986098,
+        147.44335
+      ],
+      "signed_axis": [
+        -0.00361,
+        0.999993,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999993,
+        -0.00361,
+        0.0
+      ],
+      "axis_angle_deg": 0.2068,
+      "n_valid_depth": 13947,
+      "n_rail_cand": 399,
+      "n_axis_pts": 369,
+      "rail_span_mm": 117.83,
+      "residual_mm": 0.1706,
+      "n_handle_cand": 234,
+      "n_handle_pts": 224,
+      "handle_out_mm": 7.07,
+      "handle_plane_rms_mm": 0.2359,
+      "handle_s_iqr_mm": 5.026,
+      "handle_s_std_mm": 2.869,
+      "handle_z_span_mm": 56.211,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01316,
+      "handle_err_normal_mm": 0.0094,
+      "handle_err_tang_mm": 0.2943,
+      "handle_err_z_mm": 0.2466,
+      "handle_err_xy_mm": 0.2944,
+      "handle_err_3d_mm": 0.3841,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 54,
+        "len_open_retract": 11,
+        "open_end_oracle": 89
+      }
+    },
+    {
+      "episode": "e050",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        6.33,
+        7.57,
+        -2.13
+      ],
+      "bal_yaw_deg": 0.07,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        107.380097,
+        -34.46983,
+        146.940501
+      ],
+      "signed_axis": [
+        -0.001138,
+        0.999999,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999999,
+        -0.001138,
+        0.0
+      ],
+      "axis_angle_deg": 0.0652,
+      "n_valid_depth": 14788,
+      "n_rail_cand": 433,
+      "n_axis_pts": 423,
+      "rail_span_mm": 95.059,
+      "residual_mm": 0.0741,
+      "n_handle_cand": 227,
+      "n_handle_pts": 217,
+      "handle_out_mm": 7.013,
+      "handle_plane_rms_mm": 0.1756,
+      "handle_s_iqr_mm": 4.964,
+      "handle_s_std_mm": 2.796,
+      "handle_z_span_mm": 48.74,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0048,
+      "handle_err_normal_mm": 0.0013,
+      "handle_err_tang_mm": 0.1633,
+      "handle_err_z_mm": 0.4295,
+      "handle_err_xy_mm": 0.1633,
+      "handle_err_3d_mm": 0.4595,
+      "segment_lengths": {
+        "len_open_approach": 25,
+        "len_open_shield": 56,
+        "len_open_retract": 12,
+        "open_end_oracle": 93
+      }
+    },
+    {
+      "episode": "e051",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        9.69,
+        -4.36,
+        -2.18
+      ],
+      "bal_yaw_deg": -1.11,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        109.857021,
+        -48.490053,
+        147.072178
+      ],
+      "signed_axis": [
+        0.019615,
+        0.999808,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999808,
+        0.019615,
+        0.0
+      ],
+      "axis_angle_deg": -1.1239,
+      "n_valid_depth": 12671,
+      "n_rail_cand": 394,
+      "n_axis_pts": 382,
+      "rail_span_mm": 81.862,
+      "residual_mm": 0.0652,
+      "n_handle_cand": 157,
+      "n_handle_pts": 150,
+      "handle_out_mm": 7.02,
+      "handle_plane_rms_mm": 0.213,
+      "handle_s_iqr_mm": 4.988,
+      "handle_s_std_mm": 2.821,
+      "handle_z_span_mm": 29.434,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01391,
+      "handle_err_normal_mm": 0.0031,
+      "handle_err_tang_mm": 0.1813,
+      "handle_err_z_mm": 0.2478,
+      "handle_err_xy_mm": 0.1814,
+      "handle_err_3d_mm": 0.3071,
+      "segment_lengths": {
+        "len_open_approach": 27,
+        "len_open_shield": 62,
+        "len_open_retract": 12,
+        "open_end_oracle": 101
+      }
+    },
+    {
+      "episode": "e052",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -4.97,
+        7.01,
+        -0.42
+      ],
+      "bal_yaw_deg": -1.87,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        94.61109,
+        -38.335014,
+        148.480722
+      ],
+      "signed_axis": [
+        0.033023,
+        0.999455,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999455,
+        0.033023,
+        0.0
+      ],
+      "axis_angle_deg": -1.8924,
+      "n_valid_depth": 12705,
+      "n_rail_cand": 472,
+      "n_axis_pts": 392,
+      "rail_span_mm": 118.793,
+      "residual_mm": 0.2817,
+      "n_handle_cand": 125,
+      "n_handle_pts": 121,
+      "handle_out_mm": 7.151,
+      "handle_plane_rms_mm": 0.2191,
+      "handle_s_iqr_mm": 5.013,
+      "handle_s_std_mm": 2.779,
+      "handle_z_span_mm": 39.101,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02241,
+      "handle_err_normal_mm": 0.0077,
+      "handle_err_tang_mm": 0.0713,
+      "handle_err_z_mm": 0.5993,
+      "handle_err_xy_mm": 0.0718,
+      "handle_err_3d_mm": 0.6036,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 53,
+        "len_open_retract": 11,
+        "open_end_oracle": 88
+      }
+    },
+    {
+      "episode": "e053",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        2.96,
+        5.1,
+        -1.09
+      ],
+      "bal_yaw_deg": 0.71,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        104.467586,
+        -35.954186,
+        147.466154
+      ],
+      "signed_axis": [
+        -0.012036,
+        0.999928,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999928,
+        -0.012036,
+        0.0
+      ],
+      "axis_angle_deg": 0.6896,
+      "n_valid_depth": 13363,
+      "n_rail_cand": 374,
+      "n_axis_pts": 320,
+      "rail_span_mm": 88.623,
+      "residual_mm": 0.1682,
+      "n_handle_cand": 248,
+      "n_handle_pts": 235,
+      "handle_out_mm": 7.041,
+      "handle_plane_rms_mm": 0.2553,
+      "handle_s_iqr_mm": 5.25,
+      "handle_s_std_mm": 2.936,
+      "handle_z_span_mm": 53.979,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02039,
+      "handle_err_normal_mm": 0.0089,
+      "handle_err_tang_mm": 0.3089,
+      "handle_err_z_mm": 0.9438,
+      "handle_err_xy_mm": 0.309,
+      "handle_err_3d_mm": 0.9931,
+      "segment_lengths": {
+        "len_open_approach": 26,
+        "len_open_shield": 59,
+        "len_open_retract": 12,
+        "open_end_oracle": 97
+      }
+    },
+    {
+      "episode": "e055",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -8.23,
+        2.0,
+        1.74
+      ],
+      "bal_yaw_deg": -1.6,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        91.549063,
+        -43.075559,
+        150.33934
+      ],
+      "signed_axis": [
+        0.026843,
+        0.99964,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99964,
+        0.026843,
+        0.0
+      ],
+      "axis_angle_deg": -1.5382,
+      "n_valid_depth": 13656,
+      "n_rail_cand": 531,
+      "n_axis_pts": 489,
+      "rail_span_mm": 124.422,
+      "residual_mm": 0.2253,
+      "n_handle_cand": 131,
+      "n_handle_pts": 126,
+      "handle_out_mm": 6.994,
+      "handle_plane_rms_mm": 0.2178,
+      "handle_s_iqr_mm": 5.036,
+      "handle_s_std_mm": 2.77,
+      "handle_z_span_mm": 35.048,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.06185,
+      "handle_err_normal_mm": 0.0013,
+      "handle_err_tang_mm": 0.272,
+      "handle_err_z_mm": 0.9007,
+      "handle_err_xy_mm": 0.272,
+      "handle_err_3d_mm": 0.9408,
+      "segment_lengths": {
+        "len_open_approach": 24,
+        "len_open_shield": 52,
+        "len_open_retract": 11,
+        "open_end_oracle": 87
+      }
+    },
+    {
+      "episode": "e057",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        9.49,
+        -3.76,
+        1.74
+      ],
+      "bal_yaw_deg": 0.04,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        110.510857,
+        -45.967904,
+        151.017734
+      ],
+      "signed_axis": [
+        -0.000862,
+        1.0,
+        0.0
+      ],
+      "inward_normal": [
+        -1.0,
+        -0.000862,
+        0.0
+      ],
+      "axis_angle_deg": 0.0494,
+      "n_valid_depth": 12088,
+      "n_rail_cand": 402,
+      "n_axis_pts": 382,
+      "rail_span_mm": 116.185,
+      "residual_mm": 0.1886,
+      "n_handle_cand": 103,
+      "n_handle_pts": 98,
+      "handle_out_mm": 7.033,
+      "handle_plane_rms_mm": 0.1829,
+      "handle_s_iqr_mm": 4.546,
+      "handle_s_std_mm": 2.685,
+      "handle_z_span_mm": 27.9,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00939,
+      "handle_err_normal_mm": 0.0086,
+      "handle_err_tang_mm": 0.2784,
+      "handle_err_z_mm": 0.2223,
+      "handle_err_xy_mm": 0.2786,
+      "handle_err_3d_mm": 0.3564,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 48,
+        "len_open_retract": 10,
+        "open_end_oracle": 80
+      }
+    },
+    {
+      "episode": "e058",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -5.02,
+        8.46,
+        -1.52
+      ],
+      "bal_yaw_deg": 0.01,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        95.960336,
+        -33.792643,
+        148.170075
+      ],
+      "signed_axis": [
+        0.000382,
+        1.0,
+        0.0
+      ],
+      "inward_normal": [
+        -1.0,
+        0.000382,
+        0.0
+      ],
+      "axis_angle_deg": -0.0219,
+      "n_valid_depth": 11875,
+      "n_rail_cand": 318,
+      "n_axis_pts": 287,
+      "rail_span_mm": 83.422,
+      "residual_mm": 0.1736,
+      "n_handle_cand": 242,
+      "n_handle_pts": 230,
+      "handle_out_mm": 7.036,
+      "handle_plane_rms_mm": 0.2359,
+      "handle_s_iqr_mm": 5.017,
+      "handle_s_std_mm": 2.871,
+      "handle_z_span_mm": 55.781,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0319,
+      "handle_err_normal_mm": 0.027,
+      "handle_err_tang_mm": 0.2703,
+      "handle_err_z_mm": 0.1901,
+      "handle_err_xy_mm": 0.2716,
+      "handle_err_3d_mm": 0.3315,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 50,
+        "len_open_retract": 10,
+        "open_end_oracle": 82
+      }
+    },
+    {
+      "episode": "e059",
+      "split": "train",
+      "bal_off_xyz_mm": [
+        -5.06,
+        1.3,
+        -1.52
+      ],
+      "bal_yaw_deg": 1.23,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        96.820154,
+        -38.703166,
+        147.968528
+      ],
+      "signed_axis": [
+        -0.020701,
+        0.999786,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999786,
+        -0.020701,
+        0.0
+      ],
+      "axis_angle_deg": 1.1862,
+      "n_valid_depth": 11854,
+      "n_rail_cand": 392,
+      "n_axis_pts": 353,
+      "rail_span_mm": 90.2,
+      "residual_mm": 0.1669,
+      "n_handle_cand": 273,
+      "n_handle_pts": 264,
+      "handle_out_mm": 7.067,
+      "handle_plane_rms_mm": 0.1777,
+      "handle_s_iqr_mm": 4.712,
+      "handle_s_std_mm": 2.823,
+      "handle_z_span_mm": 56.924,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.04383,
+      "handle_err_normal_mm": 0.002,
+      "handle_err_tang_mm": 0.1809,
+      "handle_err_z_mm": 0.0115,
+      "handle_err_xy_mm": 0.1809,
+      "handle_err_3d_mm": 0.1813,
+      "segment_lengths": {
+        "len_open_approach": 22,
+        "len_open_shield": 51,
+        "len_open_retract": 10,
+        "open_end_oracle": 83
+      }
+    }
+  ],
+  "per_episode_dev_12": [
+    {
+      "episode": "e004",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        -6.34,
+        5.54,
+        2.45
+      ],
+      "bal_yaw_deg": 0.18,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        94.796611,
+        -36.215296,
+        151.408702
+      ],
+      "signed_axis": [
+        -0.00325,
+        0.999995,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999995,
+        -0.00325,
+        0.0
+      ],
+      "axis_angle_deg": 0.1862,
+      "n_valid_depth": 12824,
+      "n_rail_cand": 367,
+      "n_axis_pts": 357,
+      "rail_span_mm": 92.833,
+      "residual_mm": 0.1085,
+      "n_handle_cand": 182,
+      "n_handle_pts": 176,
+      "handle_out_mm": 7.024,
+      "handle_plane_rms_mm": 0.1363,
+      "handle_s_iqr_mm": 4.774,
+      "handle_s_std_mm": 2.746,
+      "handle_z_span_mm": 45.527,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00622,
+      "handle_err_normal_mm": 0.0049,
+      "handle_err_tang_mm": 0.0728,
+      "handle_err_z_mm": 0.5413,
+      "handle_err_xy_mm": 0.073,
+      "handle_err_3d_mm": 0.5462
+    },
+    {
+      "episode": "e022",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        8.09,
+        9.79,
+        -1.85
+      ],
+      "bal_yaw_deg": -1.11,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        108.251196,
+        -34.376227,
+        147.568824
+      ],
+      "signed_axis": [
+        0.020186,
+        0.999796,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999796,
+        0.020186,
+        0.0
+      ],
+      "axis_angle_deg": -1.1567,
+      "n_valid_depth": 11156,
+      "n_rail_cand": 355,
+      "n_axis_pts": 332,
+      "rail_span_mm": 77.775,
+      "residual_mm": 0.1467,
+      "n_handle_cand": 383,
+      "n_handle_pts": 366,
+      "handle_out_mm": 7.059,
+      "handle_plane_rms_mm": 0.1879,
+      "handle_s_iqr_mm": 4.838,
+      "handle_s_std_mm": 2.811,
+      "handle_z_span_mm": 56.798,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.04666,
+      "handle_err_normal_mm": 0.002,
+      "handle_err_tang_mm": 0.2176,
+      "handle_err_z_mm": 0.0812,
+      "handle_err_xy_mm": 0.2176,
+      "handle_err_3d_mm": 0.2323
+    },
+    {
+      "episode": "e026",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        6.8,
+        5.09,
+        -0.02
+      ],
+      "bal_yaw_deg": 1.08,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        108.57763,
+        -35.139748,
+        148.973788
+      ],
+      "signed_axis": [
+        -0.017577,
+        0.999846,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999846,
+        -0.017577,
+        0.0
+      ],
+      "axis_angle_deg": 1.0071,
+      "n_valid_depth": 13183,
+      "n_rail_cand": 462,
+      "n_axis_pts": 447,
+      "rail_span_mm": 83.185,
+      "residual_mm": 0.1146,
+      "n_handle_cand": 204,
+      "n_handle_pts": 194,
+      "handle_out_mm": 7.071,
+      "handle_plane_rms_mm": 0.2355,
+      "handle_s_iqr_mm": 5.413,
+      "handle_s_std_mm": 3.008,
+      "handle_z_span_mm": 46.243,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.07287,
+      "handle_err_normal_mm": 0.0013,
+      "handle_err_tang_mm": 0.141,
+      "handle_err_z_mm": 0.5062,
+      "handle_err_xy_mm": 0.141,
+      "handle_err_3d_mm": 0.5255
+    },
+    {
+      "episode": "e031",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        -7.47,
+        -7.87,
+        -2.13
+      ],
+      "bal_yaw_deg": 0.1,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        93.597706,
+        -49.846217,
+        146.832062
+      ],
+      "signed_axis": [
+        -0.001534,
+        0.999999,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999999,
+        -0.001534,
+        0.0
+      ],
+      "axis_angle_deg": 0.0879,
+      "n_valid_depth": 12342,
+      "n_rail_cand": 395,
+      "n_axis_pts": 367,
+      "rail_span_mm": 108.383,
+      "residual_mm": 0.1486,
+      "n_handle_cand": 89,
+      "n_handle_pts": 85,
+      "handle_out_mm": 7.036,
+      "handle_plane_rms_mm": 0.1963,
+      "handle_s_iqr_mm": 4.374,
+      "handle_s_std_mm": 2.672,
+      "handle_z_span_mm": 26.921,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.0121,
+      "handle_err_normal_mm": 0.0057,
+      "handle_err_tang_mm": 0.1525,
+      "handle_err_z_mm": 0.5379,
+      "handle_err_xy_mm": 0.1527,
+      "handle_err_3d_mm": 0.5592
+    },
+    {
+      "episode": "e033",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        -9.81,
+        -5.68,
+        1.25
+      ],
+      "bal_yaw_deg": -1.36,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        90.152877,
+        -50.339981,
+        150.469166
+      ],
+      "signed_axis": [
+        0.023906,
+        0.999714,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999714,
+        0.023906,
+        0.0
+      ],
+      "axis_angle_deg": -1.3698,
+      "n_valid_depth": 12199,
+      "n_rail_cand": 395,
+      "n_axis_pts": 341,
+      "rail_span_mm": 86.452,
+      "residual_mm": 0.1459,
+      "n_handle_cand": 153,
+      "n_handle_pts": 145,
+      "handle_out_mm": 7.035,
+      "handle_plane_rms_mm": 0.2423,
+      "handle_s_iqr_mm": 5.136,
+      "handle_s_std_mm": 2.931,
+      "handle_z_span_mm": 33.149,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00982,
+      "handle_err_normal_mm": 0.0053,
+      "handle_err_tang_mm": 0.2749,
+      "handle_err_z_mm": 0.2808,
+      "handle_err_xy_mm": 0.2749,
+      "handle_err_3d_mm": 0.393
+    },
+    {
+      "episode": "e034",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        -2.78,
+        6.27,
+        -1.64
+      ],
+      "bal_yaw_deg": -1.04,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        97.434399,
+        -37.846962,
+        147.041229
+      ],
+      "signed_axis": [
+        0.018467,
+        0.999829,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999829,
+        0.018467,
+        0.0
+      ],
+      "axis_angle_deg": -1.0581,
+      "n_valid_depth": 13498,
+      "n_rail_cand": 476,
+      "n_axis_pts": 426,
+      "rail_span_mm": 95.988,
+      "residual_mm": 0.2515,
+      "n_handle_cand": 215,
+      "n_handle_pts": 206,
+      "handle_out_mm": 7.1,
+      "handle_plane_rms_mm": 0.232,
+      "handle_s_iqr_mm": 5.176,
+      "handle_s_std_mm": 2.864,
+      "handle_z_span_mm": 45.84,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01812,
+      "handle_err_normal_mm": 0.0014,
+      "handle_err_tang_mm": 0.2908,
+      "handle_err_z_mm": 0.8188,
+      "handle_err_xy_mm": 0.2908,
+      "handle_err_3d_mm": 0.8689
+    },
+    {
+      "episode": "e039",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        -9.03,
+        3.04,
+        -1.51
+      ],
+      "bal_yaw_deg": -0.2,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        91.817474,
+        -39.433186,
+        146.948405
+      ],
+      "signed_axis": [
+        0.003757,
+        0.999993,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999993,
+        0.003757,
+        0.0
+      ],
+      "axis_angle_deg": -0.2153,
+      "n_valid_depth": 13503,
+      "n_rail_cand": 464,
+      "n_axis_pts": 420,
+      "rail_span_mm": 141.293,
+      "residual_mm": 0.1541,
+      "n_handle_cand": 174,
+      "n_handle_pts": 168,
+      "handle_out_mm": 7.051,
+      "handle_plane_rms_mm": 0.1903,
+      "handle_s_iqr_mm": 5.042,
+      "handle_s_std_mm": 2.816,
+      "handle_z_span_mm": 53.533,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.01528,
+      "handle_err_normal_mm": 0.0049,
+      "handle_err_tang_mm": 0.1209,
+      "handle_err_z_mm": 1.0416,
+      "handle_err_xy_mm": 0.121,
+      "handle_err_3d_mm": 1.0486
+    },
+    {
+      "episode": "e040",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        4.05,
+        -2.16,
+        -3.0
+      ],
+      "bal_yaw_deg": 1.31,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        105.987941,
+        -42.041532,
+        147.129092
+      ],
+      "signed_axis": [
+        -0.02282,
+        0.99974,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99974,
+        -0.02282,
+        0.0
+      ],
+      "axis_angle_deg": 1.3076,
+      "n_valid_depth": 14456,
+      "n_rail_cand": 372,
+      "n_axis_pts": 361,
+      "rail_span_mm": 101.844,
+      "residual_mm": 0.049,
+      "n_handle_cand": 216,
+      "n_handle_pts": 207,
+      "handle_out_mm": 7.0,
+      "handle_plane_rms_mm": 0.2033,
+      "handle_s_iqr_mm": 4.719,
+      "handle_s_std_mm": 2.757,
+      "handle_z_span_mm": 55.042,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00238,
+      "handle_err_normal_mm": 0.0005,
+      "handle_err_tang_mm": 0.2016,
+      "handle_err_z_mm": 0.6291,
+      "handle_err_xy_mm": 0.2016,
+      "handle_err_3d_mm": 0.6606
+    },
+    {
+      "episode": "e042",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        1.3,
+        7.23,
+        1.09
+      ],
+      "bal_yaw_deg": -1.36,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        101.26551,
+        -37.422563,
+        150.507204
+      ],
+      "signed_axis": [
+        0.024097,
+        0.99971,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99971,
+        0.024097,
+        0.0
+      ],
+      "axis_angle_deg": -1.3808,
+      "n_valid_depth": 12513,
+      "n_rail_cand": 463,
+      "n_axis_pts": 447,
+      "rail_span_mm": 98.171,
+      "residual_mm": 0.1818,
+      "n_handle_cand": 103,
+      "n_handle_pts": 94,
+      "handle_out_mm": 7.057,
+      "handle_plane_rms_mm": 0.0463,
+      "handle_s_iqr_mm": 4.949,
+      "handle_s_std_mm": 2.695,
+      "handle_z_span_mm": 18.489,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.02078,
+      "handle_err_normal_mm": 0.0029,
+      "handle_err_tang_mm": 0.2674,
+      "handle_err_z_mm": 0.0828,
+      "handle_err_xy_mm": 0.2674,
+      "handle_err_3d_mm": 0.2799
+    },
+    {
+      "episode": "e044",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        -7.95,
+        -3.45,
+        2.39
+      ],
+      "bal_yaw_deg": 0.59,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        93.480444,
+        -44.589719,
+        151.100363
+      ],
+      "signed_axis": [
+        -0.010152,
+        0.999948,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999948,
+        -0.010152,
+        0.0
+      ],
+      "axis_angle_deg": 0.5817,
+      "n_valid_depth": 13875,
+      "n_rail_cand": 571,
+      "n_axis_pts": 503,
+      "rail_span_mm": 143.849,
+      "residual_mm": 0.1861,
+      "n_handle_cand": 137,
+      "n_handle_pts": 130,
+      "handle_out_mm": 7.055,
+      "handle_plane_rms_mm": 0.1948,
+      "handle_s_iqr_mm": 4.914,
+      "handle_s_std_mm": 2.774,
+      "handle_z_span_mm": 43.6,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00834,
+      "handle_err_normal_mm": 0.0014,
+      "handle_err_tang_mm": 0.182,
+      "handle_err_z_mm": 0.7896,
+      "handle_err_xy_mm": 0.182,
+      "handle_err_3d_mm": 0.8103
+    },
+    {
+      "episode": "e054",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        -2.12,
+        -0.21,
+        1.97
+      ],
+      "bal_yaw_deg": -0.67,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        98.377102,
+        -43.540582,
+        151.443508
+      ],
+      "signed_axis": [
+        0.011796,
+        0.99993,
+        0.0
+      ],
+      "inward_normal": [
+        -0.99993,
+        0.011796,
+        0.0
+      ],
+      "axis_angle_deg": -0.6759,
+      "n_valid_depth": 14521,
+      "n_rail_cand": 471,
+      "n_axis_pts": 400,
+      "rail_span_mm": 92.801,
+      "residual_mm": 0.1996,
+      "n_handle_cand": 235,
+      "n_handle_pts": 226,
+      "handle_out_mm": 7.054,
+      "handle_plane_rms_mm": 0.149,
+      "handle_s_iqr_mm": 4.821,
+      "handle_s_std_mm": 2.733,
+      "handle_z_span_mm": 56.677,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00586,
+      "handle_err_normal_mm": 0.0031,
+      "handle_err_tang_mm": 0.1525,
+      "handle_err_z_mm": 0.0265,
+      "handle_err_xy_mm": 0.1525,
+      "handle_err_3d_mm": 0.1548
+    },
+    {
+      "episode": "e056",
+      "split": "dev",
+      "bal_off_xyz_mm": [
+        3.43,
+        1.36,
+        -2.77
+      ],
+      "bal_yaw_deg": -1.24,
+      "valid": true,
+      "reason": "ok",
+      "closed_handle_mm": [
+        103.496325,
+        -43.018253,
+        146.073222
+      ],
+      "signed_axis": [
+        0.021669,
+        0.999765,
+        0.0
+      ],
+      "inward_normal": [
+        -0.999765,
+        0.021669,
+        0.0
+      ],
+      "axis_angle_deg": -1.2417,
+      "n_valid_depth": 14220,
+      "n_rail_cand": 458,
+      "n_axis_pts": 447,
+      "rail_span_mm": 117.89,
+      "residual_mm": 0.0341,
+      "n_handle_cand": 177,
+      "n_handle_pts": 168,
+      "handle_out_mm": 7.003,
+      "handle_plane_rms_mm": 0.1948,
+      "handle_s_iqr_mm": 4.858,
+      "handle_s_std_mm": 2.766,
+      "handle_z_span_mm": 40.996,
+      "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+      "estimator_version": "under_proto01_opaque_rail_handle_v1",
+      "sign_flip": false,
+      "axis_err_deg": 0.00166,
+      "handle_err_normal_mm": 0.0033,
+      "handle_err_tang_mm": 0.2024,
+      "handle_err_z_mm": 0.6568,
+      "handle_err_xy_mm": 0.2024,
+      "handle_err_3d_mm": 0.6873
+    }
+  ]
+}

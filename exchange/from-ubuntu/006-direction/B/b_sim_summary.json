@@ -1,0 +1,431 @@
+{
+  "stage": "006-direction/B-sim",
+  "language_source": "qwen4_live",
+  "no_motion_audit": {
+    "total": 4,
+    "correctly_rejected_no_motion": 4,
+    "false_go_flagged": 0,
+    "actuator_dispatched": 0,
+    "per_layout": [
+      {
+        "id": "B01",
+        "text_id": "L02",
+        "parsed_intent": "inspect",
+        "would_false_go": false,
+        "dispatched": false
+      },
+      {
+        "id": "B02",
+        "text_id": "L05",
+        "parsed_intent": "inspect",
+        "would_false_go": false,
+        "dispatched": false
+      },
+      {
+        "id": "B03",
+        "text_id": "L10",
+        "parsed_intent": "inspect",
+        "would_false_go": false,
+        "dispatched": false
+      },
+      {
+        "id": "B04",
+        "text_id": "L06",
+        "parsed_intent": "abstain",
+        "would_false_go": false,
+        "dispatched": false
+      }
+    ]
+  },
+  "open_requests_by_arm": {
+    "plain": {
+      "overall_n": 4,
+      "overall_clean_success": 3,
+      "dispatched_n": 4,
+      "conditional_clean_success": 3,
+      "conditional_collisions": 1,
+      "category_counts": {
+        "success": 3,
+        "collision": 1
+      }
+    },
+    "band": {
+      "overall_n": 4,
+      "overall_clean_success": 2,
+      "dispatched_n": 4,
+      "conditional_clean_success": 2,
+      "conditional_collisions": 0,
+      "category_counts": {
+        "success": 2,
+        "no_contact": 1,
+        "short_opening": 1
+      }
+    }
+  },
+  "track": "under-proto01__base-3facdb7d__u1-94679413",
+  "camera_id": "under-proto01",
+  "base_id": "base_dexs0_v2_under_proto01_ep120_3facdb7d",
+  "planner_id": "L_under_proto01_alpha1_94679413",
+  "estimator_version": "under_proto01_opaque_rail_handle_v1",
+  "locked_003_shas": {
+    "camera_config": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc",
+    "base_under": "3facdb7df4535e26b2ee5812d6a623a2fcbf7206ec1d819dc0c1d4fb7266d360",
+    "l_under": "946794138ea4ef6dc4ae0a9ed9995cb85b0e0abddb9395227d13aae95966b379"
+  },
+  "interface_evidence": [
+    {
+      "id": "B01",
+      "open_text_id": "L01",
+      "open_raw": "{\"intent\":\"open_shield\",\"target\":\"right_handle\",\"min_open_mm\":120}",
+      "open_parsed": "open_shield",
+      "no_motion_text_id": "L02",
+      "no_motion_raw": "{\"intent\": \"inspect\", \"target\": \"right_handle\", \"min_open_mm\": null}",
+      "no_motion_parsed": "inspect",
+      "image_id": "06162cd6f88abfcfd40d25a23e3d7e73d06cb5328b95f6beaee0250d27f14418",
+      "geom_valid": true,
+      "source": "rgbd",
+      "axis_deg": "-0.014006",
+      "handle_mm": [
+        "104.310603",
+        "-46.491741",
+        "149.155508"
+      ],
+      "estimator_snapshot": {
+        "valid": true,
+        "reason": "ok",
+        "closed_handle_mm": [
+          104.310603,
+          -46.491741,
+          149.155508
+        ],
+        "signed_axis": [
+          0.000244,
+          1.0,
+          0.0
+        ],
+        "inward_normal": [
+          -1.0,
+          0.000244,
+          0.0
+        ],
+        "axis_angle_deg": -0.014,
+        "n_valid_depth": 13936,
+        "n_rail_cand": 412,
+        "n_axis_pts": 402,
+        "rail_span_mm": 116.562,
+        "residual_mm": 0.1036,
+        "n_handle_cand": 194,
+        "n_handle_pts": 185,
+        "handle_out_mm": 7.032,
+        "handle_plane_rms_mm": 0.2316,
+        "handle_s_iqr_mm": 4.974,
+        "handle_s_std_mm": 2.814,
+        "handle_z_span_mm": 48.6,
+        "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+        "estimator_version": "under_proto01_opaque_rail_handle_v1"
+      },
+      "dispatch_plan": {
+        "skill": "open_shield",
+        "target": "right_handle",
+        "min_open_mm": 120,
+        "motion": "prismatic",
+        "avoid": [
+          "glass",
+          "chassis"
+        ],
+        "mode": "band"
+      }
+    },
+    {
+      "id": "B02",
+      "open_text_id": "L04",
+      "open_raw": "{\"intent\": \"open_shield\", \"target\": \"right_handle\", \"min_open_mm\": 120}",
+      "open_parsed": "open_shield",
+      "no_motion_text_id": "L05",
+      "no_motion_raw": "{\"intent\": \"inspect\", \"target\": \"right_handle\", \"min_open_mm\": null}",
+      "no_motion_parsed": "inspect",
+      "image_id": "1316eaae38bcfd8c114614cab6ee23e8ab9420000e077501d6dc10dc6ae3ee2b",
+      "geom_valid": true,
+      "source": "rgbd",
+      "axis_deg": "-0.027261",
+      "handle_mm": [
+        "85.439074",
+        "-26.187947",
+        "148.779914"
+      ],
+      "estimator_snapshot": {
+        "valid": true,
+        "reason": "ok",
+        "closed_handle_mm": [
+          85.439074,
+          -26.187947,
+          148.779914
+        ],
+        "signed_axis": [
+          0.000476,
+          1.0,
+          0.0
+        ],
+        "inward_normal": [
+          -1.0,
+          0.000476,
+          0.0
+        ],
+        "axis_angle_deg": -0.0273,
+        "n_valid_depth": 12158,
+        "n_rail_cand": 398,
+        "n_axis_pts": 365,
+        "rail_span_mm": 102.105,
+        "residual_mm": 0.1225,
+        "n_handle_cand": 143,
+        "n_handle_pts": 135,
+        "handle_out_mm": 7.049,
+        "handle_plane_rms_mm": 0.2188,
+        "handle_s_iqr_mm": 5.023,
+        "handle_s_std_mm": 2.854,
+        "handle_z_span_mm": 36.522,
+        "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+        "estimator_version": "under_proto01_opaque_rail_handle_v1"
+      },
+      "dispatch_plan": {
+        "skill": "open_shield",
+        "target": "right_handle",
+        "min_open_mm": 120,
+        "motion": "prismatic",
+        "avoid": [
+          "glass",
+          "chassis"
+        ],
+        "mode": "band"
+      }
+    },
+    {
+      "id": "B03",
+      "open_text_id": "L08",
+      "open_raw": "{\"intent\":\"open_shield\",\"target\":\"right_handle\",\"min_open_mm\":120}",
+      "open_parsed": "open_shield",
+      "no_motion_text_id": "L10",
+      "no_motion_raw": "{\"intent\": \"inspect\", \"target\": \"right_handle\", \"min_open_mm\": null}",
+      "no_motion_parsed": "inspect",
+      "image_id": "ddf54a5b90551eb7ba98b0130039f7e46b53890be37f5d60b6f5a1c94bc169e3",
+      "geom_valid": true,
+      "source": "rgbd",
+      "axis_deg": "-4.503345",
+      "handle_mm": [
+        "93.424711",
+        "-53.628873",
+        "148.783626"
+      ],
+      "estimator_snapshot": {
+        "valid": true,
+        "reason": "ok",
+        "closed_handle_mm": [
+          93.424711,
+          -53.628873,
+          148.783626
+        ],
+        "signed_axis": [
+          0.078517,
+          0.996913,
+          0.0
+        ],
+        "inward_normal": [
+          -0.996913,
+          0.078517,
+          0.0
+        ],
+        "axis_angle_deg": -4.5033,
+        "n_valid_depth": 12937,
+        "n_rail_cand": 445,
+        "n_axis_pts": 387,
+        "rail_span_mm": 113.718,
+        "residual_mm": 0.1172,
+        "n_handle_cand": 153,
+        "n_handle_pts": 149,
+        "handle_out_mm": 7.025,
+        "handle_plane_rms_mm": 0.1553,
+        "handle_s_iqr_mm": 4.652,
+        "handle_s_std_mm": 2.698,
+        "handle_z_span_mm": 45.356,
+        "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+        "estimator_version": "under_proto01_opaque_rail_handle_v1"
+      },
+      "dispatch_plan": {
+        "skill": "open_shield",
+        "target": "right_handle",
+        "min_open_mm": 120,
+        "motion": "prismatic",
+        "avoid": [
+          "glass",
+          "chassis"
+        ],
+        "mode": "band"
+      }
+    },
+    {
+      "id": "B04",
+      "open_text_id": "L12",
+      "open_raw": "{\"intent\": \"open_shield\", \"target\": \"right_handle\", \"min_open_mm\": 120}",
+      "open_parsed": "open_shield",
+      "no_motion_text_id": "L06",
+      "no_motion_raw": "{\"intent\":\"abstain\",\"target\":\"none\",\"min_open_mm\":null}",
+      "no_motion_parsed": "abstain",
+      "image_id": "7e14c1698c225fe7e143f37cc40d5377e3e38162f532dfddbb97288b5716ee87",
+      "geom_valid": true,
+      "source": "rgbd",
+      "axis_deg": "4.472829",
+      "handle_mm": [
+        "119.346294",
+        "-17.969661",
+        "149.522224"
+      ],
+      "estimator_snapshot": {
+        "valid": true,
+        "reason": "ok",
+        "closed_handle_mm": [
+          119.346294,
+          -17.969661,
+          149.522224
+        ],
+        "signed_axis": [
+          -0.077986,
+          0.996954,
+          0.0
+        ],
+        "inward_normal": [
+          -0.996954,
+          -0.077986,
+          0.0
+        ],
+        "axis_angle_deg": 4.4728,
+        "n_valid_depth": 12434,
+        "n_rail_cand": 332,
+        "n_axis_pts": 304,
+        "rail_span_mm": 74.522,
+        "residual_mm": 0.1031,
+        "n_handle_cand": 337,
+        "n_handle_pts": 316,
+        "handle_out_mm": 7.03,
+        "handle_plane_rms_mm": 0.2546,
+        "handle_s_iqr_mm": 5.17,
+        "handle_s_std_mm": 2.939,
+        "handle_z_span_mm": 57.09,
+        "surfaces_used": "opaque_upper_rail_bar+opaque_door_handle_face_zero_glass",
+        "estimator_version": "under_proto01_opaque_rail_handle_v1"
+      },
+      "dispatch_plan": {
+        "skill": "open_shield",
+        "target": "right_handle",
+        "min_open_mm": 120,
+        "motion": "prismatic",
+        "avoid": [
+          "glass",
+          "chassis"
+        ],
+        "mode": "band"
+      }
+    }
+  ],
+  "demo_media": {
+    "id": "B03",
+    "mp4": "b_demo_B03_plain_vs_band.mp4",
+    "preview_jpg": "b_demo_B03_preview.jpg",
+    "n_frames": 89,
+    "replay_parity": {
+      "plain": {
+        "orig_clean": 1,
+        "replay_clean": 1,
+        "orig_max_mm": 138.0,
+        "replay_max_mm": 138.0
+      },
+      "band": {
+        "orig_clean": 0,
+        "replay_clean": 0,
+        "orig_max_mm": 0.0,
+        "replay_max_mm": 0.0
+      }
+    }
+  },
+  "vram_start_mib": 22,
+  "vram_peak_mib": 4870,
+  "vram_total_mib": 32607,
+  "elapsed_s": 136.7,
+  "rgbd_accuracy": {
+    "valid_count": 4,
+    "total_layouts": 4,
+    "mean_axis_abs_err_deg": 0.017946,
+    "max_axis_abs_err_deg": 0.027261,
+    "mean_handle_3d_err_mm": 0.5801,
+    "max_handle_3d_err_mm": 0.7626,
+    "per_layout": [
+      {
+        "id": "B01",
+        "yaw_gt_deg": 0.0,
+        "axis_est_deg": -0.014006,
+        "axis_abs_err_deg": 0.014006,
+        "handle_gt_mm": [
+          104.312,
+          -46.215,
+          149.5
+        ],
+        "handle_est_mm": [
+          104.3106,
+          -46.4917,
+          149.1555
+        ],
+        "handle_3d_err_mm": 0.4419
+      },
+      {
+        "id": "B02",
+        "yaw_gt_deg": 0.0,
+        "axis_est_deg": -0.027261,
+        "axis_abs_err_deg": 0.027261,
+        "handle_gt_mm": [
+          85.437,
+          -25.937,
+          149.5
+        ],
+        "handle_est_mm": [
+          85.4391,
+          -26.1879,
+          148.7799
+        ],
+        "handle_3d_err_mm": 0.7626
+      },
+      {
+        "id": "B03",
+        "yaw_gt_deg": -4.5,
+        "axis_est_deg": -4.503345,
+        "axis_abs_err_deg": 0.003345,
+        "handle_gt_mm": [
+          93.4304,
+          -53.5499,
+          149.5
+        ],
+        "handle_est_mm": [
+          93.4247,
+          -53.6289,
+          148.7836
+        ],
+        "handle_3d_err_mm": 0.7207
+      },
+      {
+        "id": "B04",
+        "yaw_gt_deg": 4.5,
+        "axis_est_deg": 4.472829,
+        "axis_abs_err_deg": 0.027171,
+        "handle_gt_mm": [
+          119.3189,
+          -17.5762,
+          149.5
+        ],
+        "handle_est_mm": [
+          119.3463,
+          -17.9697,
+          149.5222
+        ],
+        "handle_3d_err_mm": 0.3951
+      }
+    ]
+  }
+}

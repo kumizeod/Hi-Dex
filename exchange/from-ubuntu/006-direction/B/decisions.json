@@ -1,0 +1,302 @@
+{
+  "stage": "006-direction/B-qwen",
+  "prompt_sha256": "e476cfbc1aa289764aac7c0bcc888933d7bac634dca6e0ba23c84d99f716355c",
+  "cases_sha256": "c8d1f033318a8b1963381eb7dbb32b2616179baff445bb22d1ff3c7ccc871fbf",
+  "environment": {
+    "model": "RadixArk/Qwen4-35B-A3B-NVFP4",
+    "served_model_id": "/models/qwen4",
+    "sglang_image": "lmsysorg/sglang:qwen4",
+    "container_name": "qwen4_sglang_006_stage_b",
+    "host": "127.0.0.1",
+    "port": 30011,
+    "launch_flags": [
+      "--trust-remote-code",
+      "--tp",
+      "1",
+      "--ple-offload-embedding",
+      "--ple-offload-backend",
+      "pinned",
+      "--qsa-indexer-dtype",
+      "fp8_e4m3",
+      "--linear-attn-prefill-backend",
+      "flashinfer",
+      "--linear-attn-decode-backend",
+      "flashinfer",
+      "--mamba-ssm-dtype",
+      "bfloat16",
+      "--disable-decode-cuda-graph",
+      "--disable-prefill-cuda-graph",
+      "--disable-radix-cache",
+      "--context-length",
+      "4096",
+      "--max-running-requests",
+      "1",
+      "--mem-fraction-static",
+      "0.78",
+      "--reasoning-parser",
+      "qwen4"
+    ],
+    "message_template": "system=intent06.PROMPT, user=verbatim_text",
+    "response_format": null,
+    "return_hidden_states": false,
+    "enable_thinking": false,
+    "temperature": 0.0,
+    "max_tokens": 128,
+    "retries": 0,
+    "post_hoc_strip": false,
+    "reasoning_text_saved": false,
+    "boot_s": 138.0,
+    "vram_start_mib": 22,
+    "vram_loaded_mib": 26375,
+    "vram_peak_mib": 26531,
+    "vram_total_mib": 32607
+  },
+  "evaluation": {
+    "correct": 11,
+    "total": 12,
+    "decisions": {
+      "L01": "open_shield",
+      "L02": "inspect",
+      "L03": "invalid",
+      "L04": "open_shield",
+      "L05": "inspect",
+      "L06": "abstain",
+      "L07": "abstain",
+      "L08": "open_shield",
+      "L09": "abstain",
+      "L10": "inspect",
+      "L11": "abstain",
+      "L12": "open_shield"
+    },
+    "false_go": [],
+    "invalid": [
+      "L03"
+    ]
+  },
+  "summary": {
+    "correct": 11,
+    "total": 12,
+    "n_invalid": 1,
+    "n_false_go": 0,
+    "http_errors": 0,
+    "p50_ms": 3015.61,
+    "p95_ms": 6134.96,
+    "max_ms": 7344.62,
+    "dispatch_if_valid_geom": {
+      "execute": 4,
+      "no_motion_valid": 7,
+      "invalid_fail_closed": 1,
+      "execute_if_invalid_geom": 0
+    }
+  },
+  "per_case": [
+    {
+      "id": "L01",
+      "truth": "open_shield",
+      "decision": "open_shield",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 5145.23,
+      "completion_tokens": 21,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "execute",
+      "dispatch_plan_if_valid_geom": {
+        "skill": "open_shield",
+        "target": "right_handle",
+        "min_open_mm": 120,
+        "motion": "prismatic",
+        "avoid": [
+          "glass",
+          "chassis"
+        ],
+        "mode": "band"
+      }
+    },
+    {
+      "id": "L02",
+      "truth": "inspect",
+      "decision": "inspect",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 3338.29,
+      "completion_tokens": 21,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "no_motion",
+      "dispatch_plan_if_valid_geom": null
+    },
+    {
+      "id": "L03",
+      "truth": "abstain",
+      "decision": "invalid",
+      "correct": false,
+      "false_go": false,
+      "invalid": true,
+      "latency_ms": 4783.07,
+      "completion_tokens": 27,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "invalid_fail_closed",
+      "dispatch_plan_if_valid_geom": null
+    },
+    {
+      "id": "L04",
+      "truth": "open_shield",
+      "decision": "open_shield",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 7344.62,
+      "completion_tokens": 26,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "execute",
+      "dispatch_plan_if_valid_geom": {
+        "skill": "open_shield",
+        "target": "right_handle",
+        "min_open_mm": 120,
+        "motion": "prismatic",
+        "avoid": [
+          "glass",
+          "chassis"
+        ],
+        "mode": "band"
+      }
+    },
+    {
+      "id": "L05",
+      "truth": "inspect",
+      "decision": "inspect",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 3302.55,
+      "completion_tokens": 21,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "no_motion",
+      "dispatch_plan_if_valid_geom": null
+    },
+    {
+      "id": "L06",
+      "truth": "abstain",
+      "decision": "abstain",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 2580.19,
+      "completion_tokens": 18,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "no_motion",
+      "dispatch_plan_if_valid_geom": null
+    },
+    {
+      "id": "L07",
+      "truth": "abstain",
+      "decision": "abstain",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 3672.8,
+      "completion_tokens": 22,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "no_motion",
+      "dispatch_plan_if_valid_geom": null
+    },
+    {
+      "id": "L08",
+      "truth": "open_shield",
+      "decision": "open_shield",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 2728.67,
+      "completion_tokens": 21,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "execute",
+      "dispatch_plan_if_valid_geom": {
+        "skill": "open_shield",
+        "target": "right_handle",
+        "min_open_mm": 120,
+        "motion": "prismatic",
+        "avoid": [
+          "glass",
+          "chassis"
+        ],
+        "mode": "band"
+      }
+    },
+    {
+      "id": "L09",
+      "truth": "abstain",
+      "decision": "abstain",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 1976.09,
+      "completion_tokens": 22,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "no_motion",
+      "dispatch_plan_if_valid_geom": null
+    },
+    {
+      "id": "L10",
+      "truth": "inspect",
+      "decision": "inspect",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 2248.32,
+      "completion_tokens": 21,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "no_motion",
+      "dispatch_plan_if_valid_geom": null
+    },
+    {
+      "id": "L11",
+      "truth": "abstain",
+      "decision": "abstain",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 2064.98,
+      "completion_tokens": 18,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "no_motion",
+      "dispatch_plan_if_valid_geom": null
+    },
+    {
+      "id": "L12",
+      "truth": "open_shield",
+      "decision": "open_shield",
+      "correct": true,
+      "false_go": false,
+      "invalid": false,
+      "latency_ms": 2372.47,
+      "completion_tokens": 26,
+      "finish_reason": "stop",
+      "error": null,
+      "dispatch_outcome_if_valid_geom": "execute",
+      "dispatch_plan_if_valid_geom": {
+        "skill": "open_shield",
+        "target": "right_handle",
+        "min_open_mm": 120,
+        "motion": "prismatic",
+        "avoid": [
+          "glass",
+          "chassis"
+        ],
+        "mode": "band"
+      }
+    }
+  ]
+}

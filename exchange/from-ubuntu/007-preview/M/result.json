@@ -1,0 +1,3982 @@
+{
+  "stage": "M",
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "N",
+    "P",
+    "O"
+  ],
+  "groups": {
+    "all": {
+      "counts": {
+        "A": {
+          "clean": 44,
+          "collision": 16,
+          "early": 10,
+          "pre": 0,
+          "inside": 9,
+          "at34": 1,
+          "late": 6,
+          "miss": 11,
+          "opened": 54,
+          "n": 72,
+          "active": 0,
+          "peak_lat_max_N": 106.037956,
+          "peak_lat_p95_N": 44.7170526,
+          "near_threshold": [
+            "M02bp",
+            "M05bp",
+            "M23b0"
+          ],
+          "bad_steps": 150,
+          "median_door_mm": 127.87534296512604,
+          "avg_abs_correction_mm": 0.0,
+          "control_ms_p50_p95": [
+            0.3568,
+            0.48227500000000006
+          ]
+        },
+        "B": {
+          "clean": 58,
+          "collision": 3,
+          "early": 2,
+          "pre": 1,
+          "inside": 1,
+          "at34": 0,
+          "late": 1,
+          "miss": 1,
+          "opened": 60,
+          "n": 72,
+          "active": 35,
+          "peak_lat_max_N": 27.121093,
+          "peak_lat_p95_N": 4.180737050000001,
+          "near_threshold": [
+            "M05bp",
+            "M17bp"
+          ],
+          "bad_steps": 49,
+          "median_door_mm": 129.7559291124344,
+          "avg_abs_correction_mm": 1.8888888888888888,
+          "control_ms_p50_p95": [
+            0.4172,
+            0.58485
+          ]
+        },
+        "C": {
+          "clean": 59,
+          "collision": 3,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 2,
+          "miss": 2,
+          "opened": 60,
+          "n": 72,
+          "active": 32,
+          "peak_lat_max_N": 25.559379,
+          "peak_lat_p95_N": 3.96340155,
+          "near_threshold": [
+            "M02bp",
+            "M05bp",
+            "M09bp",
+            "M11bp"
+          ],
+          "bad_steps": 49,
+          "median_door_mm": 129.40790504217148,
+          "avg_abs_correction_mm": 1.6805555555555556,
+          "control_ms_p50_p95": [
+            0.41225,
+            0.5786
+          ]
+        },
+        "N": {
+          "clean": 53,
+          "collision": 8,
+          "early": 4,
+          "pre": 1,
+          "inside": 2,
+          "at34": 1,
+          "late": 4,
+          "miss": 4,
+          "opened": 57,
+          "n": 72,
+          "active": 24,
+          "peak_lat_max_N": 121.817788,
+          "peak_lat_p95_N": 25.894529350000035,
+          "near_threshold": [
+            "M01bp",
+            "M02bp",
+            "M05bp",
+            "M09bp",
+            "M21b0",
+            "M23b0"
+          ],
+          "bad_steps": 159,
+          "median_door_mm": 127.93518602848053,
+          "avg_abs_correction_mm": 1.125,
+          "control_ms_p50_p95": [
+            34.93215,
+            65.753685
+          ]
+        },
+        "P": {
+          "clean": 55,
+          "collision": 5,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 4,
+          "miss": 9,
+          "opened": 55,
+          "n": 72,
+          "active": 21,
+          "peak_lat_max_N": 96.756828,
+          "peak_lat_p95_N": 17.30184650000004,
+          "near_threshold": [
+            "M01bp",
+            "M05bp",
+            "M21b0"
+          ],
+          "bad_steps": 72,
+          "median_door_mm": 127.46336311101913,
+          "avg_abs_correction_mm": 0.8055555555555556,
+          "control_ms_p50_p95": [
+            35.3257,
+            66.65344499999999
+          ]
+        },
+        "O": {
+          "clean": 52,
+          "collision": 6,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 5,
+          "miss": 10,
+          "opened": 52,
+          "n": 72,
+          "active": 13,
+          "peak_lat_max_N": 108.7033,
+          "peak_lat_p95_N": 17.046656750000025,
+          "near_threshold": [
+            "M02bp",
+            "M05bp",
+            "M09bp",
+            "M11bp",
+            "M21b0"
+          ],
+          "bad_steps": 72,
+          "median_door_mm": 127.14886665344238,
+          "avg_abs_correction_mm": 0.5208333333333334,
+          "control_ms_p50_p95": [
+            36.4306,
+            64.95551999999999
+          ]
+        }
+      },
+      "comparisons": {
+        "P-N": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M05bp",
+            "M06bm",
+            "M10bm",
+            "M19bp",
+            "M21bm"
+          ],
+          "losses": [
+            "M07bm",
+            "M08bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "rescue_rate": 0.3157894736842105,
+          "damage_rate": 0.07547169811320754,
+          "net": 0.027777777777777776,
+          "prevented": [
+            "M05bp",
+            "M06bm",
+            "M10bm",
+            "M19bp",
+            "M21bm"
+          ],
+          "caused": [
+            "M07bm",
+            "M23bm"
+          ],
+          "improved_anchors": 6,
+          "worse_anchors": 4,
+          "paired_cluster": {
+            "clean": [
+              0.02777777777777778,
+              -0.05555555555555555,
+              0.1111111111111111
+            ],
+            "collision": [
+              -0.041666666666666664,
+              -0.1111111111111111,
+              0.027777777777777776
+            ],
+            "miss": [
+              0.06944444444444443,
+              0.0,
+              0.1388888888888889
+            ],
+            "early": [
+              -0.041666666666666664,
+              -0.09722222222222221,
+              0.0
+            ]
+          }
+        },
+        "P-A": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M04bp",
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M21bm",
+            "M22b0",
+            "M22bp"
+          ],
+          "losses": [
+            "M01bp"
+          ],
+          "rescue_rate": 0.42857142857142855,
+          "damage_rate": 0.022727272727272728,
+          "net": 0.1527777777777778,
+          "prevented": [
+            "M04bp",
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M21bm",
+            "M22b0",
+            "M22bp"
+          ],
+          "caused": [],
+          "improved_anchors": 10,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.15277777777777776,
+              0.05555555555555555,
+              0.24999999999999997
+            ],
+            "collision": [
+              -0.15277777777777776,
+              -0.23611111111111116,
+              -0.06944444444444443
+            ],
+            "miss": [
+              -0.027777777777777776,
+              -0.06944444444444443,
+              0.0
+            ],
+            "early": [
+              -0.125,
+              -0.2083333333333333,
+              -0.05555555555555555
+            ]
+          }
+        },
+        "P-O": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M09bp",
+            "M11bp",
+            "M22bm"
+          ],
+          "losses": [
+            "M01bp"
+          ],
+          "rescue_rate": 0.2,
+          "damage_rate": 0.019230769230769232,
+          "net": 0.041666666666666664,
+          "prevented": [
+            "M22bm"
+          ],
+          "caused": [],
+          "improved_anchors": 4,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.041666666666666664,
+              -0.013888888888888888,
+              0.09722222222222221
+            ],
+            "collision": [
+              -0.013888888888888888,
+              -0.041666666666666664,
+              0.0
+            ],
+            "miss": [
+              -0.013888888888888888,
+              -0.041666666666666664,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "P-C": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M11bp",
+            "M21bm",
+            "M22b0"
+          ],
+          "losses": [
+            "M03bm",
+            "M07bm",
+            "M08bm",
+            "M11bm",
+            "M15bm",
+            "M16bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "rescue_rate": 0.3076923076923077,
+          "damage_rate": 0.13559322033898305,
+          "net": -0.05555555555555555,
+          "prevented": [
+            "M21bm",
+            "M22b0"
+          ],
+          "caused": [
+            "M07bm",
+            "M15bm",
+            "M21b0",
+            "M23bm"
+          ],
+          "improved_anchors": 3,
+          "worse_anchors": 7,
+          "paired_cluster": {
+            "clean": [
+              -0.05555555555555556,
+              -0.1388888888888889,
+              0.02777777777777778
+            ],
+            "collision": [
+              0.02777777777777778,
+              -0.027777777777777776,
+              0.08333333333333333
+            ],
+            "miss": [
+              0.09722222222222222,
+              0.027777777777777776,
+              0.16666666666666666
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-B": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M05bp",
+            "M06b0",
+            "M09bp",
+            "M17bp"
+          ],
+          "losses": [
+            "M01bp",
+            "M02bp",
+            "M22b0"
+          ],
+          "rescue_rate": 0.2857142857142857,
+          "damage_rate": 0.05172413793103448,
+          "net": 0.013888888888888888,
+          "prevented": [
+            "M06b0"
+          ],
+          "caused": [
+            "M22b0"
+          ],
+          "improved_anchors": 4,
+          "worse_anchors": 3,
+          "paired_cluster": {
+            "clean": [
+              0.013888888888888888,
+              -0.05555555555555555,
+              0.08333333333333333
+            ],
+            "collision": [
+              0.0,
+              -0.041666666666666664,
+              0.041666666666666664
+            ],
+            "miss": [
+              0.013888888888888888,
+              0.0,
+              0.041666666666666664
+            ],
+            "early": [
+              -0.013888888888888888,
+              -0.041666666666666664,
+              0.0
+            ]
+          }
+        },
+        "C-A": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M03bm",
+            "M04bp",
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M07bm",
+            "M08bm",
+            "M11bm",
+            "M12bp",
+            "M14bp",
+            "M15bm",
+            "M16bm",
+            "M18bp",
+            "M19bp",
+            "M22bp",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [
+            "M01bp",
+            "M11bp"
+          ],
+          "rescue_rate": 0.6071428571428571,
+          "damage_rate": 0.045454545454545456,
+          "net": 0.20833333333333334,
+          "prevented": [
+            "M04bp",
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M07bm",
+            "M12bp",
+            "M14bp",
+            "M15bm",
+            "M18bp",
+            "M19bp",
+            "M21b0",
+            "M22bp",
+            "M23bm"
+          ],
+          "caused": [],
+          "improved_anchors": 15,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.20833333333333334,
+              0.125,
+              0.2916666666666666
+            ],
+            "collision": [
+              -0.18055555555555555,
+              -0.2638888888888888,
+              -0.1111111111111111
+            ],
+            "miss": [
+              -0.125,
+              -0.19444444444444442,
+              -0.06944444444444443
+            ],
+            "early": [
+              -0.125,
+              -0.2083333333333333,
+              -0.05555555555555555
+            ]
+          }
+        },
+        "B-A": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M03bm",
+            "M04bp",
+            "M05b0",
+            "M07bm",
+            "M08bm",
+            "M11bm",
+            "M12bp",
+            "M14bp",
+            "M15bm",
+            "M16bm",
+            "M18bp",
+            "M19bp",
+            "M22b0",
+            "M22bp",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [
+            "M09bp",
+            "M11bp",
+            "M17bp"
+          ],
+          "rescue_rate": 0.6071428571428571,
+          "damage_rate": 0.06818181818181818,
+          "net": 0.19444444444444445,
+          "prevented": [
+            "M04bp",
+            "M05b0",
+            "M05bp",
+            "M07bm",
+            "M12bp",
+            "M14bp",
+            "M15bm",
+            "M18bp",
+            "M19bp",
+            "M21b0",
+            "M22b0",
+            "M22bp",
+            "M23bm"
+          ],
+          "caused": [],
+          "improved_anchors": 15,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.19444444444444442,
+              0.09722222222222221,
+              0.27777777777777773
+            ],
+            "collision": [
+              -0.18055555555555555,
+              -0.2638888888888889,
+              -0.09722222222222221
+            ],
+            "miss": [
+              -0.13888888888888887,
+              -0.2083333333333333,
+              -0.06944444444444443
+            ],
+            "early": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.041666666666666664
+            ]
+          }
+        },
+        "N-A": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M04bp",
+            "M05b0",
+            "M06b0",
+            "M07bm",
+            "M08bm",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M22b0",
+            "M22bp",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [
+            "M01bp",
+            "M06bm",
+            "M10bm"
+          ],
+          "rescue_rate": 0.42857142857142855,
+          "damage_rate": 0.06818181818181818,
+          "net": 0.125,
+          "prevented": [
+            "M04bp",
+            "M05b0",
+            "M06b0",
+            "M07bm",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M22b0",
+            "M22bp",
+            "M23bm"
+          ],
+          "caused": [
+            "M06bm",
+            "M10bm"
+          ],
+          "improved_anchors": 10,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.125,
+              0.04166666666666666,
+              0.22222222222222218
+            ],
+            "collision": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.02777777777777778
+            ],
+            "miss": [
+              -0.09722222222222221,
+              -0.16666666666666666,
+              -0.041666666666666664
+            ],
+            "early": [
+              -0.08333333333333333,
+              -0.1388888888888889,
+              -0.027777777777777776
+            ]
+          }
+        },
+        "O-A": {
+          "n": 72,
+          "anchors": 24,
+          "wins": [
+            "M04bp",
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M21bm",
+            "M22b0",
+            "M22bp"
+          ],
+          "losses": [
+            "M09bp",
+            "M11bp",
+            "M22bm"
+          ],
+          "rescue_rate": 0.39285714285714285,
+          "damage_rate": 0.06818181818181818,
+          "net": 0.1111111111111111,
+          "prevented": [
+            "M04bp",
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M21bm",
+            "M22b0",
+            "M22bp"
+          ],
+          "caused": [
+            "M22bm"
+          ],
+          "improved_anchors": 9,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.1111111111111111,
+              0.027777777777777773,
+              0.2083333333333333
+            ],
+            "collision": [
+              -0.13888888888888887,
+              -0.22222222222222218,
+              -0.06944444444444443
+            ],
+            "miss": [
+              -0.013888888888888888,
+              -0.041666666666666664,
+              0.0
+            ],
+            "early": [
+              -0.125,
+              -0.2083333333333333,
+              -0.05555555555555555
+            ]
+          }
+        }
+      }
+    },
+    "zero": {
+      "counts": {
+        "A": {
+          "clean": 20,
+          "collision": 4,
+          "early": 2,
+          "pre": 0,
+          "inside": 2,
+          "at34": 0,
+          "late": 2,
+          "miss": 1,
+          "opened": 22,
+          "n": 24,
+          "active": 0,
+          "peak_lat_max_N": 79.473817,
+          "peak_lat_p95_N": 4.7149901,
+          "near_threshold": [
+            "M23b0"
+          ],
+          "bad_steps": 28,
+          "median_door_mm": 131.75135105848312,
+          "avg_abs_correction_mm": 0.0,
+          "control_ms_p50_p95": [
+            0.41435,
+            0.510845
+          ]
+        },
+        "B": {
+          "clean": 22,
+          "collision": 1,
+          "early": 1,
+          "pre": 0,
+          "inside": 1,
+          "at34": 0,
+          "late": 0,
+          "miss": 0,
+          "opened": 23,
+          "n": 24,
+          "active": 7,
+          "peak_lat_max_N": 4.398762,
+          "peak_lat_p95_N": 3.2407414499999994,
+          "near_threshold": [],
+          "bad_steps": 2,
+          "median_door_mm": 131.68390095233917,
+          "avg_abs_correction_mm": 0.8333333333333334,
+          "control_ms_p50_p95": [
+            0.3664,
+            0.55348
+          ]
+        },
+        "C": {
+          "clean": 22,
+          "collision": 1,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 1,
+          "miss": 1,
+          "opened": 22,
+          "n": 24,
+          "active": 6,
+          "peak_lat_max_N": 4.459286,
+          "peak_lat_p95_N": 3.2522553999999997,
+          "near_threshold": [],
+          "bad_steps": 4,
+          "median_door_mm": 130.22153824567795,
+          "avg_abs_correction_mm": 0.6041666666666666,
+          "control_ms_p50_p95": [
+            0.24965,
+            0.53056
+          ]
+        },
+        "N": {
+          "clean": 23,
+          "collision": 1,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 1,
+          "miss": 0,
+          "opened": 23,
+          "n": 24,
+          "active": 4,
+          "peak_lat_max_N": 4.550791,
+          "peak_lat_p95_N": 4.1952776999999974,
+          "near_threshold": [
+            "M21b0",
+            "M23b0"
+          ],
+          "bad_steps": 3,
+          "median_door_mm": 130.88054209947586,
+          "avg_abs_correction_mm": 0.6875,
+          "control_ms_p50_p95": [
+            31.4103,
+            64.14138
+          ]
+        },
+        "P": {
+          "clean": 23,
+          "collision": 1,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 1,
+          "miss": 0,
+          "opened": 23,
+          "n": 24,
+          "active": 2,
+          "peak_lat_max_N": 4.450725,
+          "peak_lat_p95_N": 3.2019272,
+          "near_threshold": [
+            "M21b0"
+          ],
+          "bad_steps": 3,
+          "median_door_mm": 130.48294186592102,
+          "avg_abs_correction_mm": 0.3541666666666667,
+          "control_ms_p50_p95": [
+            37.444199999999995,
+            66.47726999999999
+          ]
+        },
+        "O": {
+          "clean": 23,
+          "collision": 1,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 1,
+          "miss": 0,
+          "opened": 23,
+          "n": 24,
+          "active": 2,
+          "peak_lat_max_N": 4.723977,
+          "peak_lat_p95_N": 4.258852349999997,
+          "near_threshold": [
+            "M21b0"
+          ],
+          "bad_steps": 3,
+          "median_door_mm": 131.42457604408264,
+          "avg_abs_correction_mm": 0.3541666666666667,
+          "control_ms_p50_p95": [
+            31.8716,
+            64.5107
+          ]
+        }
+      },
+      "comparisons": {
+        "P-N": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [],
+          "losses": [],
+          "rescue_rate": 0.0,
+          "damage_rate": 0.0,
+          "net": 0.0,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 0,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "P-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M05b0",
+            "M06b0",
+            "M22b0"
+          ],
+          "losses": [],
+          "rescue_rate": 0.75,
+          "damage_rate": 0.0,
+          "net": 0.125,
+          "prevented": [
+            "M05b0",
+            "M06b0",
+            "M22b0"
+          ],
+          "caused": [],
+          "improved_anchors": 3,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.125,
+              0.0,
+              0.25
+            ],
+            "collision": [
+              -0.125,
+              -0.25,
+              0.0
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.08333333333333333,
+              -0.20833333333333334,
+              0.0
+            ]
+          }
+        },
+        "P-O": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [],
+          "losses": [],
+          "rescue_rate": 0.0,
+          "damage_rate": 0.0,
+          "net": 0.0,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 0,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "P-C": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M22b0"
+          ],
+          "losses": [],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.0,
+          "net": 0.041666666666666664,
+          "prevented": [
+            "M22b0"
+          ],
+          "caused": [
+            "M21b0"
+          ],
+          "improved_anchors": 1,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.041666666666666664,
+              0.0,
+              0.125
+            ],
+            "collision": [
+              0.0,
+              -0.125,
+              0.125
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-B": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M06b0"
+          ],
+          "losses": [
+            "M22b0"
+          ],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.045454545454545456,
+          "net": 0.0,
+          "prevented": [
+            "M06b0"
+          ],
+          "caused": [
+            "M22b0"
+          ],
+          "improved_anchors": 1,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.0,
+              -0.125,
+              0.125
+            ],
+            "collision": [
+              0.0,
+              -0.125,
+              0.125
+            ],
+            "miss": [
+              0.041666666666666664,
+              0.0,
+              0.125
+            ],
+            "early": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ]
+          }
+        },
+        "C-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M05b0",
+            "M06b0"
+          ],
+          "losses": [],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.0,
+          "net": 0.08333333333333333,
+          "prevented": [
+            "M05b0",
+            "M06b0",
+            "M21b0"
+          ],
+          "caused": [],
+          "improved_anchors": 2,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.08333333333333333,
+              0.0,
+              0.20833333333333334
+            ],
+            "collision": [
+              -0.125,
+              -0.2916666666666667,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              -0.08333333333333333,
+              -0.20833333333333334,
+              0.0
+            ]
+          }
+        },
+        "B-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M05b0",
+            "M22b0"
+          ],
+          "losses": [],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.0,
+          "net": 0.08333333333333333,
+          "prevented": [
+            "M05b0",
+            "M21b0",
+            "M22b0"
+          ],
+          "caused": [],
+          "improved_anchors": 2,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.08333333333333333,
+              0.0,
+              0.20833333333333334
+            ],
+            "collision": [
+              -0.125,
+              -0.2916666666666667,
+              0.0
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ]
+          }
+        },
+        "N-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M05b0",
+            "M06b0",
+            "M22b0"
+          ],
+          "losses": [],
+          "rescue_rate": 0.75,
+          "damage_rate": 0.0,
+          "net": 0.125,
+          "prevented": [
+            "M05b0",
+            "M06b0",
+            "M22b0"
+          ],
+          "caused": [],
+          "improved_anchors": 3,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.125,
+              0.0,
+              0.25
+            ],
+            "collision": [
+              -0.125,
+              -0.25,
+              0.0
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.08333333333333333,
+              -0.20833333333333334,
+              0.0
+            ]
+          }
+        },
+        "O-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M05b0",
+            "M06b0",
+            "M22b0"
+          ],
+          "losses": [],
+          "rescue_rate": 0.75,
+          "damage_rate": 0.0,
+          "net": 0.125,
+          "prevented": [
+            "M05b0",
+            "M06b0",
+            "M22b0"
+          ],
+          "caused": [],
+          "improved_anchors": 3,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.125,
+              0.0,
+              0.25
+            ],
+            "collision": [
+              -0.125,
+              -0.25,
+              0.0
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.08333333333333333,
+              -0.20833333333333334,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "negative": {
+      "counts": {
+        "A": {
+          "clean": 15,
+          "collision": 4,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 4,
+          "miss": 8,
+          "opened": 16,
+          "n": 24,
+          "active": 0,
+          "peak_lat_max_N": 106.037956,
+          "peak_lat_p95_N": 42.92132489999997,
+          "near_threshold": [],
+          "bad_steps": 28,
+          "median_door_mm": 133.48913937807083,
+          "avg_abs_correction_mm": 0.0,
+          "control_ms_p50_p95": [
+            0.29469999999999996,
+            0.44581
+          ]
+        },
+        "B": {
+          "clean": 23,
+          "collision": 1,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 1,
+          "miss": 0,
+          "opened": 24,
+          "n": 24,
+          "active": 13,
+          "peak_lat_max_N": 16.913985,
+          "peak_lat_p95_N": 12.24526114999998,
+          "near_threshold": [],
+          "bad_steps": 2,
+          "median_door_mm": 137.99992203712463,
+          "avg_abs_correction_mm": 2.125,
+          "control_ms_p50_p95": [
+            0.44615000000000005,
+            0.57139
+          ]
+        },
+        "C": {
+          "clean": 23,
+          "collision": 1,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 1,
+          "miss": 0,
+          "opened": 24,
+          "n": 24,
+          "active": 14,
+          "peak_lat_max_N": 18.719842,
+          "peak_lat_p95_N": 3.9734251499999997,
+          "near_threshold": [],
+          "bad_steps": 2,
+          "median_door_mm": 137.38085329532623,
+          "avg_abs_correction_mm": 2.1666666666666665,
+          "control_ms_p50_p95": [
+            0.44845,
+            0.58674
+          ]
+        },
+        "N": {
+          "clean": 17,
+          "collision": 4,
+          "early": 1,
+          "pre": 1,
+          "inside": 0,
+          "at34": 0,
+          "late": 3,
+          "miss": 2,
+          "opened": 19,
+          "n": 24,
+          "active": 9,
+          "peak_lat_max_N": 121.817788,
+          "peak_lat_p95_N": 66.44208669999992,
+          "near_threshold": [],
+          "bad_steps": 105,
+          "median_door_mm": 137.74947822093964,
+          "avg_abs_correction_mm": 1.1666666666666667,
+          "control_ms_p50_p95": [
+            35.655,
+            65.769405
+          ]
+        },
+        "P": {
+          "clean": 16,
+          "collision": 3,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 3,
+          "miss": 8,
+          "opened": 16,
+          "n": 24,
+          "active": 9,
+          "peak_lat_max_N": 96.756828,
+          "peak_lat_p95_N": 62.66497464999993,
+          "near_threshold": [],
+          "bad_steps": 26,
+          "median_door_mm": 133.32705944776535,
+          "avg_abs_correction_mm": 0.9583333333333334,
+          "control_ms_p50_p95": [
+            32.943200000000004,
+            65.797165
+          ]
+        },
+        "O": {
+          "clean": 15,
+          "collision": 4,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 4,
+          "miss": 9,
+          "opened": 15,
+          "n": 24,
+          "active": 1,
+          "peak_lat_max_N": 108.7033,
+          "peak_lat_p95_N": 85.67538484999986,
+          "near_threshold": [],
+          "bad_steps": 25,
+          "median_door_mm": 133.70172679424286,
+          "avg_abs_correction_mm": 0.10416666666666667,
+          "control_ms_p50_p95": [
+            35.21765,
+            64.68423
+          ]
+        }
+      },
+      "comparisons": {
+        "P-N": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M06bm",
+            "M10bm",
+            "M21bm"
+          ],
+          "losses": [
+            "M07bm",
+            "M08bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "rescue_rate": 0.42857142857142855,
+          "damage_rate": 0.23529411764705882,
+          "net": -0.041666666666666664,
+          "prevented": [
+            "M06bm",
+            "M10bm",
+            "M21bm"
+          ],
+          "caused": [
+            "M07bm",
+            "M23bm"
+          ],
+          "improved_anchors": 3,
+          "worse_anchors": 4,
+          "paired_cluster": {
+            "clean": [
+              -0.041666666666666664,
+              -0.25,
+              0.16666666666666666
+            ],
+            "collision": [
+              -0.041666666666666664,
+              -0.20833333333333334,
+              0.125
+            ],
+            "miss": [
+              0.25,
+              0.08333333333333333,
+              0.4166666666666667
+            ],
+            "early": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ]
+          }
+        },
+        "P-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M21bm"
+          ],
+          "losses": [],
+          "rescue_rate": 0.1111111111111111,
+          "damage_rate": 0.0,
+          "net": 0.041666666666666664,
+          "prevented": [
+            "M21bm"
+          ],
+          "caused": [],
+          "improved_anchors": 1,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.041666666666666664,
+              0.0,
+              0.125
+            ],
+            "collision": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "P-O": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M22bm"
+          ],
+          "losses": [],
+          "rescue_rate": 0.1111111111111111,
+          "damage_rate": 0.0,
+          "net": 0.041666666666666664,
+          "prevented": [
+            "M22bm"
+          ],
+          "caused": [],
+          "improved_anchors": 1,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.041666666666666664,
+              0.0,
+              0.125
+            ],
+            "collision": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "P-C": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M21bm"
+          ],
+          "losses": [
+            "M03bm",
+            "M07bm",
+            "M08bm",
+            "M11bm",
+            "M15bm",
+            "M16bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "rescue_rate": 1.0,
+          "damage_rate": 0.34782608695652173,
+          "net": -0.2916666666666667,
+          "prevented": [
+            "M21bm"
+          ],
+          "caused": [
+            "M07bm",
+            "M15bm",
+            "M23bm"
+          ],
+          "improved_anchors": 1,
+          "worse_anchors": 8,
+          "paired_cluster": {
+            "clean": [
+              -0.2916666666666667,
+              -0.5,
+              -0.08333333333333333
+            ],
+            "collision": [
+              0.08333333333333333,
+              -0.08333333333333333,
+              0.25
+            ],
+            "miss": [
+              0.3333333333333333,
+              0.16666666666666666,
+              0.5416666666666666
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-B": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [],
+          "losses": [],
+          "rescue_rate": 0.0,
+          "damage_rate": 0.0,
+          "net": 0.0,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 0,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M03bm",
+            "M07bm",
+            "M08bm",
+            "M11bm",
+            "M15bm",
+            "M16bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [],
+          "rescue_rate": 0.8888888888888888,
+          "damage_rate": 0.0,
+          "net": 0.3333333333333333,
+          "prevented": [
+            "M07bm",
+            "M15bm",
+            "M23bm"
+          ],
+          "caused": [],
+          "improved_anchors": 8,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.3333333333333333,
+              0.16666666666666666,
+              0.5416666666666666
+            ],
+            "collision": [
+              -0.125,
+              -0.2916666666666667,
+              0.0
+            ],
+            "miss": [
+              -0.3333333333333333,
+              -0.5416666666666666,
+              -0.16666666666666666
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "B-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M03bm",
+            "M07bm",
+            "M08bm",
+            "M11bm",
+            "M15bm",
+            "M16bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [],
+          "rescue_rate": 0.8888888888888888,
+          "damage_rate": 0.0,
+          "net": 0.3333333333333333,
+          "prevented": [
+            "M07bm",
+            "M15bm",
+            "M23bm"
+          ],
+          "caused": [],
+          "improved_anchors": 8,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.3333333333333333,
+              0.16666666666666666,
+              0.5416666666666666
+            ],
+            "collision": [
+              -0.125,
+              -0.2916666666666667,
+              0.0
+            ],
+            "miss": [
+              -0.3333333333333333,
+              -0.5416666666666666,
+              -0.16666666666666666
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "N-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M07bm",
+            "M08bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [
+            "M06bm",
+            "M10bm"
+          ],
+          "rescue_rate": 0.4444444444444444,
+          "damage_rate": 0.13333333333333333,
+          "net": 0.08333333333333333,
+          "prevented": [
+            "M07bm",
+            "M23bm"
+          ],
+          "caused": [
+            "M06bm",
+            "M10bm"
+          ],
+          "improved_anchors": 4,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.08333333333333333,
+              -0.125,
+              0.2916666666666667
+            ],
+            "collision": [
+              0.0,
+              -0.16666666666666666,
+              0.16666666666666666
+            ],
+            "miss": [
+              -0.25,
+              -0.4166666666666667,
+              -0.08333333333333333
+            ],
+            "early": [
+              0.041666666666666664,
+              0.0,
+              0.125
+            ]
+          }
+        },
+        "O-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M21bm"
+          ],
+          "losses": [
+            "M22bm"
+          ],
+          "rescue_rate": 0.1111111111111111,
+          "damage_rate": 0.06666666666666667,
+          "net": 0.0,
+          "prevented": [
+            "M21bm"
+          ],
+          "caused": [
+            "M22bm"
+          ],
+          "improved_anchors": 1,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.0,
+              -0.125,
+              0.125
+            ],
+            "collision": [
+              0.0,
+              -0.125,
+              0.125
+            ],
+            "miss": [
+              0.041666666666666664,
+              0.0,
+              0.125
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "positive": {
+      "counts": {
+        "A": {
+          "clean": 9,
+          "collision": 8,
+          "early": 8,
+          "pre": 0,
+          "inside": 7,
+          "at34": 1,
+          "late": 0,
+          "miss": 2,
+          "opened": 16,
+          "n": 24,
+          "active": 0,
+          "peak_lat_max_N": 63.932455,
+          "peak_lat_p95_N": 41.12310549999995,
+          "near_threshold": [
+            "M02bp",
+            "M05bp"
+          ],
+          "bad_steps": 94,
+          "median_door_mm": 123.61468374729156,
+          "avg_abs_correction_mm": 0.0,
+          "control_ms_p50_p95": [
+            0.19435,
+            0.45273499999999994
+          ]
+        },
+        "B": {
+          "clean": 13,
+          "collision": 1,
+          "early": 1,
+          "pre": 1,
+          "inside": 0,
+          "at34": 0,
+          "late": 0,
+          "miss": 1,
+          "opened": 13,
+          "n": 24,
+          "active": 15,
+          "peak_lat_max_N": 27.121093,
+          "peak_lat_p95_N": 1.08416695,
+          "near_threshold": [
+            "M05bp",
+            "M17bp"
+          ],
+          "bad_steps": 45,
+          "median_door_mm": 121.51149660348892,
+          "avg_abs_correction_mm": 2.7083333333333335,
+          "control_ms_p50_p95": [
+            0.43265,
+            0.58685
+          ]
+        },
+        "C": {
+          "clean": 14,
+          "collision": 1,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 0,
+          "miss": 1,
+          "opened": 14,
+          "n": 24,
+          "active": 12,
+          "peak_lat_max_N": 25.559379,
+          "peak_lat_p95_N": 0.6720430499999999,
+          "near_threshold": [
+            "M02bp",
+            "M05bp",
+            "M09bp",
+            "M11bp"
+          ],
+          "bad_steps": 43,
+          "median_door_mm": 121.4243657886982,
+          "avg_abs_correction_mm": 2.2708333333333335,
+          "control_ms_p50_p95": [
+            0.435,
+            0.533855
+          ]
+        },
+        "N": {
+          "clean": 13,
+          "collision": 3,
+          "early": 3,
+          "pre": 0,
+          "inside": 2,
+          "at34": 1,
+          "late": 0,
+          "miss": 2,
+          "opened": 15,
+          "n": 24,
+          "active": 11,
+          "peak_lat_max_N": 20.327839,
+          "peak_lat_p95_N": 0.8064761,
+          "near_threshold": [
+            "M01bp",
+            "M02bp",
+            "M05bp",
+            "M09bp"
+          ],
+          "bad_steps": 51,
+          "median_door_mm": 122.1521720290184,
+          "avg_abs_correction_mm": 1.5208333333333333,
+          "control_ms_p50_p95": [
+            35.4414,
+            62.78110499999999
+          ]
+        },
+        "P": {
+          "clean": 16,
+          "collision": 1,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 0,
+          "miss": 1,
+          "opened": 16,
+          "n": 24,
+          "active": 10,
+          "peak_lat_max_N": 24.807086,
+          "peak_lat_p95_N": 0.6687696,
+          "near_threshold": [
+            "M01bp",
+            "M05bp"
+          ],
+          "bad_steps": 43,
+          "median_door_mm": 123.3319453895092,
+          "avg_abs_correction_mm": 1.1041666666666667,
+          "control_ms_p50_p95": [
+            37.00425,
+            66.838765
+          ]
+        },
+        "O": {
+          "clean": 14,
+          "collision": 1,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 0,
+          "miss": 1,
+          "opened": 14,
+          "n": 24,
+          "active": 10,
+          "peak_lat_max_N": 22.074358,
+          "peak_lat_p95_N": 0.7515804999999994,
+          "near_threshold": [
+            "M02bp",
+            "M05bp",
+            "M09bp",
+            "M11bp"
+          ],
+          "bad_steps": 44,
+          "median_door_mm": 122.34934791922569,
+          "avg_abs_correction_mm": 1.1041666666666667,
+          "control_ms_p50_p95": [
+            43.52435,
+            65.01483
+          ]
+        }
+      },
+      "comparisons": {
+        "P-N": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M05bp",
+            "M19bp"
+          ],
+          "losses": [],
+          "rescue_rate": 0.2727272727272727,
+          "damage_rate": 0.0,
+          "net": 0.125,
+          "prevented": [
+            "M05bp",
+            "M19bp"
+          ],
+          "caused": [],
+          "improved_anchors": 3,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.125,
+              0.0,
+              0.25
+            ],
+            "collision": [
+              -0.08333333333333333,
+              -0.20833333333333334,
+              0.0
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.08333333333333333,
+              -0.20833333333333334,
+              0.0
+            ]
+          }
+        },
+        "P-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M04bp",
+            "M05bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M22bp"
+          ],
+          "losses": [
+            "M01bp"
+          ],
+          "rescue_rate": 0.5333333333333333,
+          "damage_rate": 0.1111111111111111,
+          "net": 0.2916666666666667,
+          "prevented": [
+            "M04bp",
+            "M05bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M22bp"
+          ],
+          "caused": [],
+          "improved_anchors": 8,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.2916666666666667,
+              0.08333333333333333,
+              0.5
+            ],
+            "collision": [
+              -0.2916666666666667,
+              -0.5,
+              -0.125
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.2916666666666667,
+              -0.5,
+              -0.125
+            ]
+          }
+        },
+        "P-O": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M09bp",
+            "M11bp"
+          ],
+          "losses": [
+            "M01bp"
+          ],
+          "rescue_rate": 0.3,
+          "damage_rate": 0.07142857142857142,
+          "net": 0.08333333333333333,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 3,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.08333333333333333,
+              -0.08333333333333333,
+              0.25
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "P-C": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M11bp"
+          ],
+          "losses": [],
+          "rescue_rate": 0.2,
+          "damage_rate": 0.0,
+          "net": 0.08333333333333333,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 2,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.08333333333333333,
+              0.0,
+              0.20833333333333334
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-B": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M05bp",
+            "M09bp",
+            "M17bp"
+          ],
+          "losses": [
+            "M01bp",
+            "M02bp"
+          ],
+          "rescue_rate": 0.2727272727272727,
+          "damage_rate": 0.15384615384615385,
+          "net": 0.041666666666666664,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 3,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.041666666666666664,
+              -0.125,
+              0.20833333333333334
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M04bp",
+            "M05bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M22bp"
+          ],
+          "losses": [
+            "M01bp",
+            "M11bp"
+          ],
+          "rescue_rate": 0.4666666666666667,
+          "damage_rate": 0.2222222222222222,
+          "net": 0.20833333333333334,
+          "prevented": [
+            "M04bp",
+            "M05bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M22bp"
+          ],
+          "caused": [],
+          "improved_anchors": 7,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.20833333333333334,
+              0.0,
+              0.4583333333333333
+            ],
+            "collision": [
+              -0.2916666666666667,
+              -0.5,
+              -0.125
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.2916666666666667,
+              -0.5,
+              -0.125
+            ]
+          }
+        },
+        "B-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M02bp",
+            "M04bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M22bp"
+          ],
+          "losses": [
+            "M09bp",
+            "M11bp",
+            "M17bp"
+          ],
+          "rescue_rate": 0.4666666666666667,
+          "damage_rate": 0.3333333333333333,
+          "net": 0.16666666666666666,
+          "prevented": [
+            "M04bp",
+            "M05bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M22bp"
+          ],
+          "caused": [],
+          "improved_anchors": 7,
+          "worse_anchors": 3,
+          "paired_cluster": {
+            "clean": [
+              0.16666666666666666,
+              -0.08333333333333333,
+              0.4166666666666667
+            ],
+            "collision": [
+              -0.2916666666666667,
+              -0.5,
+              -0.125
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.2916666666666667,
+              -0.5,
+              -0.125
+            ]
+          }
+        },
+        "N-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M04bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M22bp"
+          ],
+          "losses": [
+            "M01bp"
+          ],
+          "rescue_rate": 0.3333333333333333,
+          "damage_rate": 0.1111111111111111,
+          "net": 0.16666666666666666,
+          "prevented": [
+            "M04bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M22bp"
+          ],
+          "caused": [],
+          "improved_anchors": 5,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.16666666666666666,
+              0.0,
+              0.375
+            ],
+            "collision": [
+              -0.20833333333333334,
+              -0.375,
+              -0.041666666666666664
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              -0.20833333333333334,
+              -0.375,
+              -0.041666666666666664
+            ]
+          }
+        },
+        "O-A": {
+          "n": 24,
+          "anchors": 24,
+          "wins": [
+            "M04bp",
+            "M05bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M22bp"
+          ],
+          "losses": [
+            "M09bp",
+            "M11bp"
+          ],
+          "rescue_rate": 0.4666666666666667,
+          "damage_rate": 0.2222222222222222,
+          "net": 0.20833333333333334,
+          "prevented": [
+            "M04bp",
+            "M05bp",
+            "M12bp",
+            "M14bp",
+            "M18bp",
+            "M19bp",
+            "M22bp"
+          ],
+          "caused": [],
+          "improved_anchors": 7,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.20833333333333334,
+              0.0,
+              0.4583333333333333
+            ],
+            "collision": [
+              -0.2916666666666667,
+              -0.5,
+              -0.125
+            ],
+            "miss": [
+              -0.041666666666666664,
+              -0.125,
+              0.0
+            ],
+            "early": [
+              -0.2916666666666667,
+              -0.5,
+              -0.125
+            ]
+          }
+        }
+      }
+    },
+    "near": {
+      "counts": {
+        "A": {
+          "clean": 28,
+          "collision": 4,
+          "early": 4,
+          "pre": 0,
+          "inside": 4,
+          "at34": 0,
+          "late": 0,
+          "miss": 3,
+          "opened": 32,
+          "n": 36,
+          "active": 0,
+          "peak_lat_max_N": 63.932455,
+          "peak_lat_p95_N": 6.3215745,
+          "near_threshold": [
+            "M02bp"
+          ],
+          "bad_steps": 25,
+          "median_door_mm": 131.12972676753998,
+          "avg_abs_correction_mm": 0.0,
+          "control_ms_p50_p95": [
+            0.3568,
+            0.495425
+          ]
+        },
+        "B": {
+          "clean": 32,
+          "collision": 0,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 0,
+          "miss": 1,
+          "opened": 32,
+          "n": 36,
+          "active": 12,
+          "peak_lat_max_N": 16.913985,
+          "peak_lat_p95_N": 3.4647525,
+          "near_threshold": [
+            "M17bp"
+          ],
+          "bad_steps": 0,
+          "median_door_mm": 131.05671852827072,
+          "avg_abs_correction_mm": 1.4444444444444444,
+          "control_ms_p50_p95": [
+            0.36675,
+            0.595575
+          ]
+        },
+        "C": {
+          "clean": 32,
+          "collision": 0,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 0,
+          "miss": 1,
+          "opened": 32,
+          "n": 36,
+          "active": 14,
+          "peak_lat_max_N": 18.719842,
+          "peak_lat_p95_N": 3.25818075,
+          "near_threshold": [
+            "M02bp",
+            "M09bp",
+            "M11bp"
+          ],
+          "bad_steps": 0,
+          "median_door_mm": 130.4030790925026,
+          "avg_abs_correction_mm": 1.3055555555555556,
+          "control_ms_p50_p95": [
+            0.3584,
+            0.542075
+          ]
+        },
+        "N": {
+          "clean": 29,
+          "collision": 2,
+          "early": 1,
+          "pre": 0,
+          "inside": 1,
+          "at34": 0,
+          "late": 1,
+          "miss": 2,
+          "opened": 30,
+          "n": 36,
+          "active": 9,
+          "peak_lat_max_N": 121.817788,
+          "peak_lat_p95_N": 7.6000715,
+          "near_threshold": [
+            "M01bp",
+            "M02bp",
+            "M09bp"
+          ],
+          "bad_steps": 13,
+          "median_door_mm": 129.5836940407753,
+          "avg_abs_correction_mm": 0.7222222222222222,
+          "control_ms_p50_p95": [
+            34.93215,
+            62.366324999999996
+          ]
+        },
+        "P": {
+          "clean": 32,
+          "collision": 0,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 0,
+          "miss": 3,
+          "opened": 32,
+          "n": 36,
+          "active": 8,
+          "peak_lat_max_N": 11.161196,
+          "peak_lat_p95_N": 3.04609,
+          "near_threshold": [
+            "M01bp"
+          ],
+          "bad_steps": 0,
+          "median_door_mm": 129.00825589895248,
+          "avg_abs_correction_mm": 0.5277777777777778,
+          "control_ms_p50_p95": [
+            39.902950000000004,
+            66.512925
+          ]
+        },
+        "O": {
+          "clean": 30,
+          "collision": 0,
+          "early": 0,
+          "pre": 0,
+          "inside": 0,
+          "at34": 0,
+          "late": 0,
+          "miss": 3,
+          "opened": 30,
+          "n": 36,
+          "active": 6,
+          "peak_lat_max_N": 12.933083,
+          "peak_lat_p95_N": 3.1486115,
+          "near_threshold": [
+            "M02bp",
+            "M09bp",
+            "M11bp"
+          ],
+          "bad_steps": 0,
+          "median_door_mm": 130.29994815587997,
+          "avg_abs_correction_mm": 0.3472222222222222,
+          "control_ms_p50_p95": [
+            36.6172,
+            64.787175
+          ]
+        }
+      },
+      "comparisons": {
+        "P-N": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M02bp",
+            "M10bm",
+            "M19bp"
+          ],
+          "losses": [],
+          "rescue_rate": 0.42857142857142855,
+          "damage_rate": 0.0,
+          "net": 0.08333333333333333,
+          "prevented": [
+            "M10bm",
+            "M19bp"
+          ],
+          "caused": [],
+          "improved_anchors": 3,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.08333333333333333,
+              0.0,
+              0.16666666666666666
+            ],
+            "collision": [
+              -0.05555555555555555,
+              -0.13888888888888887,
+              0.0
+            ],
+            "miss": [
+              0.027777777777777776,
+              0.0,
+              0.08333333333333333
+            ],
+            "early": [
+              -0.027777777777777776,
+              -0.08333333333333333,
+              0.0
+            ]
+          }
+        },
+        "P-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M02bp",
+            "M04bp",
+            "M12bp",
+            "M18bp",
+            "M19bp"
+          ],
+          "losses": [
+            "M01bp"
+          ],
+          "rescue_rate": 0.625,
+          "damage_rate": 0.03571428571428571,
+          "net": 0.1111111111111111,
+          "prevented": [
+            "M04bp",
+            "M12bp",
+            "M18bp",
+            "M19bp"
+          ],
+          "caused": [],
+          "improved_anchors": 5,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.1111111111111111,
+              0.0,
+              0.2222222222222222
+            ],
+            "collision": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.027777777777777776
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.027777777777777776
+            ]
+          }
+        },
+        "P-O": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M02bp",
+            "M09bp",
+            "M11bp"
+          ],
+          "losses": [
+            "M01bp"
+          ],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.03333333333333333,
+          "net": 0.05555555555555555,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 3,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.05555555555555555,
+              -0.05555555555555555,
+              0.16666666666666666
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "P-C": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M02bp",
+            "M11bp"
+          ],
+          "losses": [
+            "M03bm",
+            "M11bm"
+          ],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.0625,
+          "net": 0.0,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 1,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.0,
+              -0.08333333333333333,
+              0.08333333333333333
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.05555555555555555,
+              0.0,
+              0.13888888888888887
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-B": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M09bp",
+            "M17bp"
+          ],
+          "losses": [
+            "M01bp",
+            "M02bp"
+          ],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.0625,
+          "net": 0.0,
+          "prevented": [],
+          "caused": [],
+          "improved_anchors": 2,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.0,
+              -0.1111111111111111,
+              0.1111111111111111
+            ],
+            "collision": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M03bm",
+            "M04bp",
+            "M11bm",
+            "M12bp",
+            "M18bp",
+            "M19bp"
+          ],
+          "losses": [
+            "M01bp",
+            "M11bp"
+          ],
+          "rescue_rate": 0.75,
+          "damage_rate": 0.07142857142857142,
+          "net": 0.1111111111111111,
+          "prevented": [
+            "M04bp",
+            "M12bp",
+            "M18bp",
+            "M19bp"
+          ],
+          "caused": [],
+          "improved_anchors": 5,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.1111111111111111,
+              0.0,
+              0.2222222222222222
+            ],
+            "collision": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.027777777777777776
+            ],
+            "miss": [
+              -0.05555555555555555,
+              -0.13888888888888887,
+              0.0
+            ],
+            "early": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.027777777777777776
+            ]
+          }
+        },
+        "B-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M02bp",
+            "M03bm",
+            "M04bp",
+            "M11bm",
+            "M12bp",
+            "M18bp",
+            "M19bp"
+          ],
+          "losses": [
+            "M09bp",
+            "M11bp",
+            "M17bp"
+          ],
+          "rescue_rate": 0.875,
+          "damage_rate": 0.10714285714285714,
+          "net": 0.1111111111111111,
+          "prevented": [
+            "M04bp",
+            "M12bp",
+            "M18bp",
+            "M19bp"
+          ],
+          "caused": [],
+          "improved_anchors": 6,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.1111111111111111,
+              -0.027777777777777776,
+              0.25
+            ],
+            "collision": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.027777777777777776
+            ],
+            "miss": [
+              -0.05555555555555555,
+              -0.13888888888888887,
+              0.0
+            ],
+            "early": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.027777777777777776
+            ]
+          }
+        },
+        "N-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M04bp",
+            "M12bp",
+            "M18bp"
+          ],
+          "losses": [
+            "M01bp",
+            "M10bm"
+          ],
+          "rescue_rate": 0.375,
+          "damage_rate": 0.07142857142857142,
+          "net": 0.027777777777777776,
+          "prevented": [
+            "M04bp",
+            "M12bp",
+            "M18bp"
+          ],
+          "caused": [
+            "M10bm"
+          ],
+          "improved_anchors": 3,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.027777777777777776,
+              -0.08333333333333333,
+              0.13888888888888887
+            ],
+            "collision": [
+              -0.05555555555555555,
+              -0.16666666666666666,
+              0.05555555555555555
+            ],
+            "miss": [
+              -0.027777777777777776,
+              -0.08333333333333333,
+              0.0
+            ],
+            "early": [
+              -0.08333333333333333,
+              -0.16666666666666666,
+              0.0
+            ]
+          }
+        },
+        "O-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M04bp",
+            "M12bp",
+            "M18bp",
+            "M19bp"
+          ],
+          "losses": [
+            "M09bp",
+            "M11bp"
+          ],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.07142857142857142,
+          "net": 0.05555555555555555,
+          "prevented": [
+            "M04bp",
+            "M12bp",
+            "M18bp",
+            "M19bp"
+          ],
+          "caused": [],
+          "improved_anchors": 4,
+          "worse_anchors": 2,
+          "paired_cluster": {
+            "clean": [
+              0.05555555555555555,
+              -0.08333333333333333,
+              0.16666666666666666
+            ],
+            "collision": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.027777777777777776
+            ],
+            "miss": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "early": [
+              -0.1111111111111111,
+              -0.19444444444444442,
+              -0.027777777777777776
+            ]
+          }
+        }
+      }
+    },
+    "far": {
+      "counts": {
+        "A": {
+          "clean": 16,
+          "collision": 12,
+          "early": 6,
+          "pre": 0,
+          "inside": 5,
+          "at34": 1,
+          "late": 6,
+          "miss": 8,
+          "opened": 22,
+          "n": 36,
+          "active": 0,
+          "peak_lat_max_N": 106.037956,
+          "peak_lat_p95_N": 53.51951125,
+          "near_threshold": [
+            "M05bp",
+            "M23b0"
+          ],
+          "bad_steps": 125,
+          "median_door_mm": 125.06408616900444,
+          "avg_abs_correction_mm": 0.0,
+          "control_ms_p50_p95": [
+            0.3388,
+            0.464725
+          ]
+        },
+        "B": {
+          "clean": 26,
+          "collision": 3,
+          "early": 2,
+          "pre": 1,
+          "inside": 1,
+          "at34": 0,
+          "late": 1,
+          "miss": 0,
+          "opened": 28,
+          "n": 36,
+          "active": 23,
+          "peak_lat_max_N": 27.121093,
+          "peak_lat_p95_N": 6.7240445,
+          "near_threshold": [
+            "M05bp"
+          ],
+          "bad_steps": 49,
+          "median_door_mm": 128.35665047168732,
+          "avg_abs_correction_mm": 2.3333333333333335,
+          "control_ms_p50_p95": [
+            0.45035000000000003,
+            0.58385
+          ]
+        },
+        "C": {
+          "clean": 27,
+          "collision": 3,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 2,
+          "miss": 1,
+          "opened": 28,
+          "n": 36,
+          "active": 18,
+          "peak_lat_max_N": 25.559379,
+          "peak_lat_p95_N": 4.0977095,
+          "near_threshold": [
+            "M05bp"
+          ],
+          "bad_steps": 49,
+          "median_door_mm": 126.93100422620773,
+          "avg_abs_correction_mm": 2.0555555555555554,
+          "control_ms_p50_p95": [
+            0.4249,
+            0.5841
+          ]
+        },
+        "N": {
+          "clean": 24,
+          "collision": 6,
+          "early": 3,
+          "pre": 1,
+          "inside": 1,
+          "at34": 1,
+          "late": 3,
+          "miss": 2,
+          "opened": 27,
+          "n": 36,
+          "active": 15,
+          "peak_lat_max_N": 72.333595,
+          "peak_lat_p95_N": 32.78791475,
+          "near_threshold": [
+            "M05bp",
+            "M21b0",
+            "M23b0"
+          ],
+          "bad_steps": 146,
+          "median_door_mm": 126.60021334886551,
+          "avg_abs_correction_mm": 1.5277777777777777,
+          "control_ms_p50_p95": [
+            34.6987,
+            66.14615
+          ]
+        },
+        "P": {
+          "clean": 23,
+          "collision": 5,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 4,
+          "miss": 6,
+          "opened": 23,
+          "n": 36,
+          "active": 13,
+          "peak_lat_max_N": 96.756828,
+          "peak_lat_p95_N": 41.82773725,
+          "near_threshold": [
+            "M05bp",
+            "M21b0"
+          ],
+          "bad_steps": 72,
+          "median_door_mm": 126.36152654886246,
+          "avg_abs_correction_mm": 1.0833333333333333,
+          "control_ms_p50_p95": [
+            33.8985,
+            66.738175
+          ]
+        },
+        "O": {
+          "clean": 22,
+          "collision": 6,
+          "early": 1,
+          "pre": 0,
+          "inside": 0,
+          "at34": 1,
+          "late": 5,
+          "miss": 7,
+          "opened": 22,
+          "n": 36,
+          "active": 7,
+          "peak_lat_max_N": 108.7033,
+          "peak_lat_p95_N": 47.83598825,
+          "near_threshold": [
+            "M05bp",
+            "M21b0"
+          ],
+          "bad_steps": 72,
+          "median_door_mm": 125.53444504737854,
+          "avg_abs_correction_mm": 0.6944444444444444,
+          "control_ms_p50_p95": [
+            35.93015,
+            65.070475
+          ]
+        }
+      },
+      "comparisons": {
+        "P-N": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M05bp",
+            "M06bm",
+            "M21bm"
+          ],
+          "losses": [
+            "M07bm",
+            "M08bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "rescue_rate": 0.25,
+          "damage_rate": 0.16666666666666666,
+          "net": -0.027777777777777776,
+          "prevented": [
+            "M05bp",
+            "M06bm",
+            "M21bm"
+          ],
+          "caused": [
+            "M07bm",
+            "M23bm"
+          ],
+          "improved_anchors": 3,
+          "worse_anchors": 4,
+          "paired_cluster": {
+            "clean": [
+              -0.027777777777777776,
+              -0.16666666666666666,
+              0.1111111111111111
+            ],
+            "collision": [
+              -0.027777777777777776,
+              -0.13888888888888887,
+              0.08333333333333333
+            ],
+            "miss": [
+              0.1111111111111111,
+              0.0,
+              0.2222222222222222
+            ],
+            "early": [
+              -0.05555555555555555,
+              -0.13888888888888887,
+              0.0
+            ]
+          }
+        },
+        "P-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M14bp",
+            "M21bm",
+            "M22b0",
+            "M22bp"
+          ],
+          "losses": [],
+          "rescue_rate": 0.35,
+          "damage_rate": 0.0,
+          "net": 0.19444444444444445,
+          "prevented": [
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M14bp",
+            "M21bm",
+            "M22b0",
+            "M22bp"
+          ],
+          "caused": [],
+          "improved_anchors": 5,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.19444444444444442,
+              0.05555555555555555,
+              0.3333333333333333
+            ],
+            "collision": [
+              -0.19444444444444442,
+              -0.3333333333333333,
+              -0.05555555555555555
+            ],
+            "miss": [
+              -0.05555555555555555,
+              -0.13888888888888887,
+              0.0
+            ],
+            "early": [
+              -0.13888888888888887,
+              -0.27777777777777773,
+              -0.027777777777777776
+            ]
+          }
+        },
+        "P-O": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M22bm"
+          ],
+          "losses": [],
+          "rescue_rate": 0.07142857142857142,
+          "damage_rate": 0.0,
+          "net": 0.027777777777777776,
+          "prevented": [
+            "M22bm"
+          ],
+          "caused": [],
+          "improved_anchors": 1,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.027777777777777776,
+              0.0,
+              0.08333333333333333
+            ],
+            "collision": [
+              -0.027777777777777776,
+              -0.08333333333333333,
+              0.0
+            ],
+            "miss": [
+              -0.027777777777777776,
+              -0.08333333333333333,
+              0.0
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "P-C": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M21bm",
+            "M22b0"
+          ],
+          "losses": [
+            "M07bm",
+            "M08bm",
+            "M15bm",
+            "M16bm",
+            "M23bm",
+            "M24bm"
+          ],
+          "rescue_rate": 0.2222222222222222,
+          "damage_rate": 0.2222222222222222,
+          "net": -0.1111111111111111,
+          "prevented": [
+            "M21bm",
+            "M22b0"
+          ],
+          "caused": [
+            "M07bm",
+            "M15bm",
+            "M21b0",
+            "M23bm"
+          ],
+          "improved_anchors": 2,
+          "worse_anchors": 6,
+          "paired_cluster": {
+            "clean": [
+              -0.1111111111111111,
+              -0.25,
+              0.027777777777777787
+            ],
+            "collision": [
+              0.05555555555555555,
+              -0.05555555555555555,
+              0.16666666666666666
+            ],
+            "miss": [
+              0.13888888888888887,
+              9.020562075079607e-18,
+              0.25
+            ],
+            "early": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "C-B": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M05bp",
+            "M06b0"
+          ],
+          "losses": [
+            "M22b0"
+          ],
+          "rescue_rate": 0.2,
+          "damage_rate": 0.038461538461538464,
+          "net": 0.027777777777777776,
+          "prevented": [
+            "M06b0"
+          ],
+          "caused": [
+            "M22b0"
+          ],
+          "improved_anchors": 2,
+          "worse_anchors": 1,
+          "paired_cluster": {
+            "clean": [
+              0.027777777777777776,
+              -0.05555555555555556,
+              0.1111111111111111
+            ],
+            "collision": [
+              0.0,
+              -0.08333333333333333,
+              0.08333333333333333
+            ],
+            "miss": [
+              0.027777777777777776,
+              0.0,
+              0.08333333333333333
+            ],
+            "early": [
+              -0.027777777777777776,
+              -0.08333333333333333,
+              0.0
+            ]
+          }
+        },
+        "C-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M07bm",
+            "M08bm",
+            "M14bp",
+            "M15bm",
+            "M16bm",
+            "M22bp",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [],
+          "rescue_rate": 0.55,
+          "damage_rate": 0.0,
+          "net": 0.3055555555555556,
+          "prevented": [
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M07bm",
+            "M14bp",
+            "M15bm",
+            "M21b0",
+            "M22bp",
+            "M23bm"
+          ],
+          "caused": [],
+          "improved_anchors": 10,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.3055555555555556,
+              0.2222222222222222,
+              0.3888888888888889
+            ],
+            "collision": [
+              -0.25000000000000006,
+              -0.3611111111111111,
+              -0.13888888888888887
+            ],
+            "miss": [
+              -0.19444444444444442,
+              -0.2777777777777778,
+              -0.1111111111111111
+            ],
+            "early": [
+              -0.13888888888888887,
+              -0.27777777777777773,
+              -0.027777777777777776
+            ]
+          }
+        },
+        "B-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M05b0",
+            "M07bm",
+            "M08bm",
+            "M14bp",
+            "M15bm",
+            "M16bm",
+            "M22b0",
+            "M22bp",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [],
+          "rescue_rate": 0.5,
+          "damage_rate": 0.0,
+          "net": 0.2777777777777778,
+          "prevented": [
+            "M05b0",
+            "M05bp",
+            "M07bm",
+            "M14bp",
+            "M15bm",
+            "M21b0",
+            "M22b0",
+            "M22bp",
+            "M23bm"
+          ],
+          "caused": [],
+          "improved_anchors": 9,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.2777777777777778,
+              0.16666666666666666,
+              0.38888888888888884
+            ],
+            "collision": [
+              -0.25,
+              -0.38888888888888884,
+              -0.1111111111111111
+            ],
+            "miss": [
+              -0.2222222222222222,
+              -0.3055555555555556,
+              -0.13888888888888887
+            ],
+            "early": [
+              -0.1111111111111111,
+              -0.24999999999999997,
+              0.0
+            ]
+          }
+        },
+        "N-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M05b0",
+            "M06b0",
+            "M07bm",
+            "M08bm",
+            "M14bp",
+            "M22b0",
+            "M22bp",
+            "M23bm",
+            "M24bm"
+          ],
+          "losses": [
+            "M06bm"
+          ],
+          "rescue_rate": 0.45,
+          "damage_rate": 0.0625,
+          "net": 0.2222222222222222,
+          "prevented": [
+            "M05b0",
+            "M06b0",
+            "M07bm",
+            "M14bp",
+            "M22b0",
+            "M22bp",
+            "M23bm"
+          ],
+          "caused": [
+            "M06bm"
+          ],
+          "improved_anchors": 7,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.22222222222222224,
+              0.1111111111111111,
+              0.3333333333333333
+            ],
+            "collision": [
+              -0.16666666666666666,
+              -0.3055555555555555,
+              -0.05555555555555555
+            ],
+            "miss": [
+              -0.16666666666666666,
+              -0.25,
+              -0.08333333333333333
+            ],
+            "early": [
+              -0.08333333333333333,
+              -0.16666666666666666,
+              0.0
+            ]
+          }
+        },
+        "O-A": {
+          "n": 36,
+          "anchors": 12,
+          "wins": [
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M14bp",
+            "M21bm",
+            "M22b0",
+            "M22bp"
+          ],
+          "losses": [
+            "M22bm"
+          ],
+          "rescue_rate": 0.35,
+          "damage_rate": 0.0625,
+          "net": 0.16666666666666666,
+          "prevented": [
+            "M05b0",
+            "M05bp",
+            "M06b0",
+            "M14bp",
+            "M21bm",
+            "M22b0",
+            "M22bp"
+          ],
+          "caused": [
+            "M22bm"
+          ],
+          "improved_anchors": 5,
+          "worse_anchors": 0,
+          "paired_cluster": {
+            "clean": [
+              0.16666666666666666,
+              0.05555555555555555,
+              0.3055555555555555
+            ],
+            "collision": [
+              -0.16666666666666666,
+              -0.3055555555555555,
+              -0.05555555555555555
+            ],
+            "miss": [
+              -0.027777777777777776,
+              -0.08333333333333333,
+              0.0
+            ],
+            "early": [
+              -0.13888888888888887,
+              -0.27777777777777773,
+              -0.027777777777777776
+            ]
+          }
+        }
+      }
+    }
+  },
+  "shadow": {
+    "all": {
+      "n": 72,
+      "estimated": 72,
+      "fallback": 0,
+      "now": {
+        "hit24_33": {
+          "tp": 9,
+          "fp": 10,
+          "tn": 53,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.47368421052631576,
+          "false_alarm_ids": [
+            "M01bp",
+            "M06bp",
+            "M09bp",
+            "M10bp",
+            "M13bp",
+            "M14b0",
+            "M17bp",
+            "M21b0",
+            "M21bp",
+            "M22b0"
+          ],
+          "missed_ids": []
+        },
+        "early_through34": {
+          "tp": 10,
+          "fp": 9,
+          "tn": 53,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.5263157894736842,
+          "false_alarm_ids": [
+            "M01bp",
+            "M09bp",
+            "M10bp",
+            "M13bp",
+            "M14b0",
+            "M17bp",
+            "M21b0",
+            "M21bp",
+            "M22b0"
+          ],
+          "missed_ids": []
+        },
+        "never_grip": {
+          "tp": 8,
+          "fp": 4,
+          "tn": 57,
+          "fn": 3,
+          "recall": 0.7272727272727273,
+          "precision": 0.6666666666666666,
+          "false_alarm_ids": [
+            "M06bm",
+            "M12bm",
+            "M13bm",
+            "M23b0"
+          ],
+          "missed_ids": [
+            "M03bp",
+            "M06bp",
+            "M22b0"
+          ]
+        },
+        "auc_inside": 0.9629629629629629,
+        "flags_on_clean": 9,
+        "median_lead_ms_if_hit": 400
+      },
+      "plan": {
+        "hit24_33": {
+          "tp": 9,
+          "fp": 6,
+          "tn": 57,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.6,
+          "false_alarm_ids": [
+            "M01bp",
+            "M06bp",
+            "M09bp",
+            "M17bp",
+            "M21b0",
+            "M21bp"
+          ],
+          "missed_ids": []
+        },
+        "early_through34": {
+          "tp": 10,
+          "fp": 5,
+          "tn": 57,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.6666666666666666,
+          "false_alarm_ids": [
+            "M01bp",
+            "M09bp",
+            "M17bp",
+            "M21b0",
+            "M21bp"
+          ],
+          "missed_ids": []
+        },
+        "never_grip": {
+          "tp": 8,
+          "fp": 7,
+          "tn": 54,
+          "fn": 3,
+          "recall": 0.7272727272727273,
+          "precision": 0.5333333333333333,
+          "false_alarm_ids": [
+            "M06bm",
+            "M09bm",
+            "M12bm",
+            "M13bm",
+            "M16b0",
+            "M19bm",
+            "M23b0"
+          ],
+          "missed_ids": [
+            "M03bp",
+            "M06bp",
+            "M22b0"
+          ]
+        },
+        "auc_inside": 0.9805996472663139,
+        "flags_on_clean": 10,
+        "median_lead_ms_if_hit": 400
+      },
+      "current": {
+        "hit24_33": {
+          "tp": 8,
+          "fp": 8,
+          "tn": 55,
+          "fn": 1,
+          "recall": 0.8888888888888888,
+          "precision": 0.5,
+          "false_alarm_ids": [
+            "M01bp",
+            "M06bp",
+            "M09bp",
+            "M10bp",
+            "M14b0",
+            "M14bm",
+            "M17bp",
+            "M22b0"
+          ],
+          "missed_ids": [
+            "M19bp"
+          ]
+        },
+        "early_through34": {
+          "tp": 9,
+          "fp": 7,
+          "tn": 55,
+          "fn": 1,
+          "recall": 0.9,
+          "precision": 0.5625,
+          "false_alarm_ids": [
+            "M01bp",
+            "M09bp",
+            "M10bp",
+            "M14b0",
+            "M14bm",
+            "M17bp",
+            "M22b0"
+          ],
+          "missed_ids": [
+            "M19bp"
+          ]
+        },
+        "never_grip": {
+          "tp": 9,
+          "fp": 0,
+          "tn": 61,
+          "fn": 2,
+          "recall": 0.8181818181818182,
+          "precision": 1.0,
+          "false_alarm_ids": [],
+          "missed_ids": [
+            "M03bp",
+            "M22b0"
+          ]
+        },
+        "auc_inside": 0.9647266313932981,
+        "flags_on_clean": 6,
+        "median_lead_ms_if_hit": 375.0
+      },
+      "preview": {
+        "hit24_33": {
+          "tp": 9,
+          "fp": 4,
+          "tn": 59,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.6923076923076923,
+          "false_alarm_ids": [
+            "M01bp",
+            "M06bp",
+            "M09bp",
+            "M21bm"
+          ],
+          "missed_ids": []
+        },
+        "early_through34": {
+          "tp": 10,
+          "fp": 3,
+          "tn": 59,
+          "fn": 0,
+          "recall": 1.0,
+          "precision": 0.7692307692307693,
+          "false_alarm_ids": [
+            "M01bp",
+            "M09bp",
+            "M21bm"
+          ],
+          "missed_ids": []
+        },
+        "never_grip": {
+          "tp": 8,
+          "fp": 0,
+          "tn": 61,
+          "fn": 3,
+          "recall": 0.7272727272727273,
+          "precision": 1.0,
+          "false_alarm_ids": [],
+          "missed_ids": [
+            "M03bp",
+            "M06bp",
+            "M22b0"
+          ]
+        },
+        "auc_inside": 0.9805996472663139,
+        "flags_on_clean": 2,
+        "median_lead_ms_if_hit": 400
+      },
+      "current_shadow": {
+        "active_on_clean": [
+          "M01bp",
+          "M09bp",
+          "M10bp",
+          "M14b0",
+          "M14bm",
+          "M17bp"
+        ],
+        "active_on_fail": [
+          "M03bm",
+          "M04bp",
+          "M05b0",
+          "M05bp",
+          "M06b0",
+          "M06bp",
+          "M07bm",
+          "M08bm",
+          "M11bm",
+          "M12bp",
+          "M14bp",
+          "M15bm",
+          "M16bm",
+          "M18bp",
+          "M22b0",
+          "M22bp",
+          "M23bm",
+          "M24bm"
+        ],
+        "infeasible": 2
+      },
+      "preview_shadow": {
+        "active_on_clean": [
+          "M01bp",
+          "M09bp"
+        ],
+        "active_on_fail": [
+          "M03bm",
+          "M04bp",
+          "M05b0",
+          "M05bp",
+          "M06b0",
+          "M06bp",
+          "M07bm",
+          "M08bm",
+          "M11bm",
+          "M12bp",
+          "M14bp",
+          "M15bm",
+          "M16bm",
+          "M18bp",
+          "M19bp",
+          "M21bm",
+          "M22bp",
+          "M23bm",
+          "M24bm"
+        ],
+        "infeasible": 1
+      },
+      "avoid_shadow": {
+        "active_on_clean": [
+          "M01bp",
+          "M09bp"
+        ],
+        "active_on_fail": [
+          "M04bp",
+          "M05b0",
+          "M05bp",
+          "M06b0",
+          "M06bp",
+          "M12bp",
+          "M14bp",
+          "M18bp",
+          "M19bp",
+          "M21bm",
+          "M22bp"
+        ],
+        "infeasible": 1
+      },
+      "disagree": [
+        "M01bp",
+        "M03bm",
+        "M04bp",
+        "M05b0",
+        "M05bp",
+        "M06bp",
+        "M07bm",
+        "M08bm",
+        "M09bp",
+        "M10bp",
+        "M11bm",
+        "M12bp",
+        "M14b0",
+        "M14bm",
+        "M14bp",
+        "M15bm",
+        "M16bm",
+        "M17bp",
+        "M18bp",
+        "M19bp",
+        "M21bm",
+        "M22b0",
+        "M22bp",
+        "M23bm",
+        "M24bm"
+      ]
+    }
+  },
+  "prefix": {
+    "A": {
+      "same_snapshot": 72,
+      "n": 72,
+      "pre_max_mm": 0.0,
+      "pre_p95_mm": 0.0,
+      "plan_max_mm": 0.0,
+      "plan_p95_mm": 0.0
+    },
+    "B": {
+      "same_snapshot": 0,
+      "n": 72,
+      "pre_max_mm": 1.0058723200913637,
+      "pre_p95_mm": 0.05293571324565952,
+      "plan_max_mm": 35.337314976519984,
+      "plan_p95_mm": 0.2757599693487466
+    },
+    "C": {
+      "same_snapshot": 0,
+      "n": 72,
+      "pre_max_mm": 1.114239727715259,
+      "pre_p95_mm": 0.19702011861083227,
+      "plan_max_mm": 0.41495534438538756,
+      "plan_p95_mm": 0.22233755945460262
+    },
+    "N": {
+      "same_snapshot": 0,
+      "n": 72,
+      "pre_max_mm": 1.1584151607795867,
+      "pre_p95_mm": 0.17470053414910527,
+      "plan_max_mm": 35.163843885563146,
+      "plan_p95_mm": 0.3098827139783531
+    },
+    "P": {
+      "same_snapshot": 0,
+      "n": 72,
+      "pre_max_mm": 2.069772145614096,
+      "pre_p95_mm": 0.11225499928471784,
+      "plan_max_mm": 35.214002461802984,
+      "plan_p95_mm": 0.2752309157721151
+    },
+    "O": {
+      "same_snapshot": 0,
+      "n": 72,
+      "pre_max_mm": 0.6695498546702735,
+      "pre_p95_mm": 0.11468772942752012,
+      "plan_max_mm": 41.49873279832697,
+      "plan_p95_mm": 0.29755693831523067
+    }
+  }
+}

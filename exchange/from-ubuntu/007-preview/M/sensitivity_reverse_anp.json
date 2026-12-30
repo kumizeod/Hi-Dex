@@ -1,0 +1,846 @@
+{
+  "note": "Sensitivity appendix ONLY (NEVER modifies main 432). First 4 of 10 P-vs-N flipped anchors re-run in reverse anchor/layout/arm order.",
+  "all_flipped_anchors_in_main": [
+    "M02",
+    "M05",
+    "M06",
+    "M07",
+    "M08",
+    "M10",
+    "M19",
+    "M21",
+    "M23",
+    "M24"
+  ],
+  "tested_anchors": [
+    "M02",
+    "M05",
+    "M06",
+    "M07"
+  ],
+  "n_layouts": 12,
+  "n_rollouts": 36,
+  "main_clean_counts_on_subset": {
+    "A": 5,
+    "N": 7,
+    "P": 9
+  },
+  "rev_clean_counts_on_subset": {
+    "A": 4,
+    "N": 6,
+    "P": 6
+  },
+  "main_P_minus_N_on_subset": 2,
+  "rev_P_minus_N_on_subset": 0,
+  "exact_clean_match_counts": {
+    "A": 11,
+    "N": 11,
+    "P": 9
+  },
+  "layouts": [
+    {
+      "pair_id": "M07bp",
+      "anchor": "M07",
+      "yaw_deg": 4.8,
+      "forward_anp_order": [
+        "A",
+        "N",
+        "P"
+      ],
+      "reverse_anp_order": [
+        "P",
+        "N",
+        "A"
+      ],
+      "arms": {
+        "P": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "short_contact",
+          "main_outcome": "short_contact",
+          "rev_max_mm": 116.78,
+          "main_max_mm": 116.534,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "N": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "short_contact",
+          "main_outcome": "short_contact",
+          "rev_max_mm": 116.385,
+          "main_max_mm": 116.302,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.105299
+        },
+        "A": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "short_contact",
+          "main_outcome": "short_contact",
+          "rev_max_mm": 116.544,
+          "main_max_mm": 116.345,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.125869
+        }
+      },
+      "main_P_minus_N": 0,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M07b0",
+      "anchor": "M07",
+      "yaw_deg": 0.0,
+      "forward_anp_order": [
+        "P",
+        "N",
+        "A"
+      ],
+      "reverse_anp_order": [
+        "A",
+        "N",
+        "P"
+      ],
+      "arms": {
+        "A": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 124.798,
+          "main_max_mm": 124.134,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "N": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 124.165,
+          "main_max_mm": 124.21,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.132195
+        },
+        "P": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 123.805,
+          "main_max_mm": 123.762,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.15705
+        }
+      },
+      "main_P_minus_N": 0,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M07bm",
+      "anchor": "M07",
+      "yaw_deg": -4.8,
+      "forward_anp_order": [
+        "A",
+        "N",
+        "P"
+      ],
+      "reverse_anp_order": [
+        "P",
+        "N",
+        "A"
+      ],
+      "arms": {
+        "P": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "collision",
+          "main_outcome": "collision",
+          "rev_max_mm": 20.078,
+          "main_max_mm": 19.786,
+          "rev_delta_mm": 2.5,
+          "main_delta_mm": 2.5,
+          "rev_first_bad": "79",
+          "main_first_bad": "80",
+          "rev_first_bad_pair": "right_middle_distal_link <-> right_door/Collisions/pane/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "N": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 138.0,
+          "main_max_mm": 130.344,
+          "rev_delta_mm": 4.0,
+          "main_delta_mm": 4.5,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.162456
+        },
+        "A": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "collision",
+          "main_outcome": "collision",
+          "rev_max_mm": 16.674,
+          "main_max_mm": 20.74,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "80",
+          "main_first_bad": "80",
+          "rev_first_bad_pair": "right_middle_distal_link <-> right_door/Collisions/pane/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.133042
+        }
+      },
+      "main_P_minus_N": -1,
+      "rev_P_minus_N": -1
+    },
+    {
+      "pair_id": "M06bp",
+      "anchor": "M06",
+      "yaw_deg": 4.8,
+      "forward_anp_order": [
+        "A",
+        "P",
+        "N"
+      ],
+      "reverse_anp_order": [
+        "N",
+        "P",
+        "A"
+      ],
+      "arms": {
+        "N": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "collision",
+          "main_outcome": "collision",
+          "rev_max_mm": 121.932,
+          "main_max_mm": 116.851,
+          "rev_delta_mm": -6.0,
+          "main_delta_mm": -1.0,
+          "rev_first_bad": "34",
+          "main_first_bad": "34",
+          "rev_first_bad_pair": "right_middle_distal_link <-> right_door/Collisions/pane/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "P": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "collision",
+          "main_outcome": "collision",
+          "rev_max_mm": 121.883,
+          "main_max_mm": 116.798,
+          "rev_delta_mm": -6.0,
+          "main_delta_mm": -5.5,
+          "rev_first_bad": "34",
+          "main_first_bad": "34",
+          "rev_first_bad_pair": "right_middle_distal_link <-> right_door/Collisions/pane/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.195537,
+          "rev_r24_plan_max_diff_mm": 0.222776
+        },
+        "A": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "collision",
+          "main_outcome": "collision",
+          "rev_max_mm": 119.64,
+          "main_max_mm": 113.194,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "33",
+          "main_first_bad": "34",
+          "rev_first_bad_pair": "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.024432,
+          "rev_r24_plan_max_diff_mm": 0.26695
+        }
+      },
+      "main_P_minus_N": 0,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M06b0",
+      "anchor": "M06",
+      "yaw_deg": 0.0,
+      "forward_anp_order": [
+        "A",
+        "N",
+        "P"
+      ],
+      "reverse_anp_order": [
+        "P",
+        "N",
+        "A"
+      ],
+      "arms": {
+        "P": {
+          "rev_clean": 0,
+          "main_clean": 1,
+          "clean_match": false,
+          "rev_outcome": "collision",
+          "main_outcome": "success",
+          "rev_max_mm": 130.7,
+          "main_max_mm": 126.503,
+          "rev_delta_mm": -2.5,
+          "main_delta_mm": -6.0,
+          "rev_first_bad": "33",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "right_middle_distal_link <-> chassis/Collisions/front_glass/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "N": {
+          "rev_clean": 0,
+          "main_clean": 1,
+          "clean_match": false,
+          "rev_outcome": "collision",
+          "main_outcome": "success",
+          "rev_max_mm": 124.392,
+          "main_max_mm": 125.842,
+          "rev_delta_mm": -4.0,
+          "main_delta_mm": -6.0,
+          "rev_first_bad": "34",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "right_middle_touch_link <-> right_door/Collisions/pane/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.736088,
+          "rev_r24_plan_max_diff_mm": 0.226833
+        },
+        "A": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "collision",
+          "main_outcome": "collision",
+          "rev_max_mm": 128.525,
+          "main_max_mm": 135.132,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "33",
+          "main_first_bad": "32",
+          "rev_first_bad_pair": "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.711355,
+          "rev_r24_plan_max_diff_mm": 0.21159
+        }
+      },
+      "main_P_minus_N": 0,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M06bm",
+      "anchor": "M06",
+      "yaw_deg": -4.8,
+      "forward_anp_order": [
+        "N",
+        "P",
+        "A"
+      ],
+      "reverse_anp_order": [
+        "A",
+        "P",
+        "N"
+      ],
+      "arms": {
+        "A": {
+          "rev_clean": 0,
+          "main_clean": 1,
+          "clean_match": false,
+          "rev_outcome": "short_no_contact",
+          "main_outcome": "success",
+          "rev_max_mm": 0.0,
+          "main_max_mm": 138.0,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "P": {
+          "rev_clean": 0,
+          "main_clean": 1,
+          "clean_match": false,
+          "rev_outcome": "short_no_contact",
+          "main_outcome": "success",
+          "rev_max_mm": 0.001,
+          "main_max_mm": 138.0,
+          "rev_delta_mm": 2.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.078723,
+          "rev_r24_plan_max_diff_mm": 0.240218
+        },
+        "N": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "short_no_contact",
+          "main_outcome": "collision",
+          "rev_max_mm": 0.0,
+          "main_max_mm": 138.0,
+          "rev_delta_mm": 1.5,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "4",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.030602,
+          "rev_r24_plan_max_diff_mm": 0.50351
+        }
+      },
+      "main_P_minus_N": 1,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M05bp",
+      "anchor": "M05",
+      "yaw_deg": 4.15,
+      "forward_anp_order": [
+        "A",
+        "P",
+        "N"
+      ],
+      "reverse_anp_order": [
+        "N",
+        "P",
+        "A"
+      ],
+      "arms": {
+        "N": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "short_contact",
+          "main_outcome": "collision",
+          "rev_max_mm": 119.976,
+          "main_max_mm": 120.85,
+          "rev_delta_mm": -6.0,
+          "main_delta_mm": -3.5,
+          "rev_first_bad": "none",
+          "main_first_bad": "33",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "P": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 120.387,
+          "main_max_mm": 120.015,
+          "rev_delta_mm": -6.0,
+          "main_delta_mm": -5.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.150412
+        },
+        "A": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "collision",
+          "main_outcome": "collision",
+          "rev_max_mm": 103.565,
+          "main_max_mm": 120.861,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "32",
+          "main_first_bad": "33",
+          "rev_first_bad_pair": "right_middle_touch_link <-> chassis/Collisions/front_glass/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.126165
+        }
+      },
+      "main_P_minus_N": 1,
+      "rev_P_minus_N": 1
+    },
+    {
+      "pair_id": "M05b0",
+      "anchor": "M05",
+      "yaw_deg": 0.0,
+      "forward_anp_order": [
+        "P",
+        "N",
+        "A"
+      ],
+      "reverse_anp_order": [
+        "A",
+        "N",
+        "P"
+      ],
+      "arms": {
+        "A": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "collision",
+          "main_outcome": "collision",
+          "rev_max_mm": 130.519,
+          "main_max_mm": 130.789,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "30",
+          "main_first_bad": "30",
+          "rev_first_bad_pair": "right_middle_distal_link <-> right_door/Collisions/pane/Geom",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "N": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 129.808,
+          "main_max_mm": 130.398,
+          "rev_delta_mm": -6.0,
+          "main_delta_mm": -5.5,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.213311
+        },
+        "P": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 127.102,
+          "main_max_mm": 128.612,
+          "rev_delta_mm": -3.0,
+          "main_delta_mm": -2.5,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.104159
+        }
+      },
+      "main_P_minus_N": 0,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M05bm",
+      "anchor": "M05",
+      "yaw_deg": -4.15,
+      "forward_anp_order": [
+        "A",
+        "P",
+        "N"
+      ],
+      "reverse_anp_order": [
+        "N",
+        "P",
+        "A"
+      ],
+      "arms": {
+        "N": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 138.0,
+          "main_max_mm": 138.0,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "P": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 138.0,
+          "main_max_mm": 138.0,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.141194
+        },
+        "A": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 138.0,
+          "main_max_mm": 138.0,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.215208
+        }
+      },
+      "main_P_minus_N": 0,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M02bp",
+      "anchor": "M02",
+      "yaw_deg": 4.8,
+      "forward_anp_order": [
+        "N",
+        "P",
+        "A"
+      ],
+      "reverse_anp_order": [
+        "A",
+        "P",
+        "N"
+      ],
+      "arms": {
+        "A": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "short_contact",
+          "main_outcome": "short_contact",
+          "rev_max_mm": 119.052,
+          "main_max_mm": 119.062,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "P": {
+          "rev_clean": 0,
+          "main_clean": 1,
+          "clean_match": false,
+          "rev_outcome": "short_contact",
+          "main_outcome": "success",
+          "rev_max_mm": 119.889,
+          "main_max_mm": 121.838,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.251522
+        },
+        "N": {
+          "rev_clean": 0,
+          "main_clean": 0,
+          "clean_match": true,
+          "rev_outcome": "short_contact",
+          "main_outcome": "short_contact",
+          "rev_max_mm": 118.556,
+          "main_max_mm": 119.15,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.174159
+        }
+      },
+      "main_P_minus_N": 1,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M02b0",
+      "anchor": "M02",
+      "yaw_deg": 0.0,
+      "forward_anp_order": [
+        "P",
+        "N",
+        "A"
+      ],
+      "reverse_anp_order": [
+        "A",
+        "N",
+        "P"
+      ],
+      "arms": {
+        "A": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 125.356,
+          "main_max_mm": 126.06,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "N": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 126.593,
+          "main_max_mm": 126.645,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.189269
+        },
+        "P": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 126.165,
+          "main_max_mm": 126.247,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.166651
+        }
+      },
+      "main_P_minus_N": 0,
+      "rev_P_minus_N": 0
+    },
+    {
+      "pair_id": "M02bm",
+      "anchor": "M02",
+      "yaw_deg": -4.8,
+      "forward_anp_order": [
+        "A",
+        "P",
+        "N"
+      ],
+      "reverse_anp_order": [
+        "N",
+        "P",
+        "A"
+      ],
+      "arms": {
+        "N": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 138.0,
+          "main_max_mm": 128.962,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.0
+        },
+        "P": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 129.605,
+          "main_max_mm": 128.694,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.0,
+          "rev_r24_plan_max_diff_mm": 0.237114
+        },
+        "A": {
+          "rev_clean": 1,
+          "main_clean": 1,
+          "clean_match": true,
+          "rev_outcome": "success",
+          "main_outcome": "success",
+          "rev_max_mm": 129.95,
+          "main_max_mm": 129.692,
+          "rev_delta_mm": 0.0,
+          "main_delta_mm": 0.0,
+          "rev_first_bad": "none",
+          "main_first_bad": "none",
+          "rev_first_bad_pair": "none",
+          "rev_pre24_max_palm_diff_mm": 0.000114,
+          "rev_r24_plan_max_diff_mm": 0.199471
+        }
+      },
+      "main_P_minus_N": 0,
+      "rev_P_minus_N": 0
+    }
+  ]
+}

@@ -1,19 +1,19 @@
 # Hi-Dex · 双机实验交接
 
-**当前任务 [006 v2 ｜ 哪些上游信息该保留，哪些该纠正](to-ubuntu/006-direction/README.md)**
+**当前任务 [007 ｜ 手指动作预览能否减少碰撞与误改](to-ubuntu/007-preview/README.md)**
 
-用本版接替 7af40d9 的启动说明。原 C 计划与计分不变，只跑一次。Ubuntu 在 [006 回传区](from-ubuntu/006-direction/) 先发 ACK，依次完成 P（含 P+）、C、X、B。[P/C 细则](to-ubuntu/006-direction/PROTOCOL.md) · [增补协议](to-ubuntu/006-direction/EXTENSION.md)。仅仿真，不启动新训练。
+Ubuntu 收到后请直接开工。先校验、复算并在 [007 回传区](from-ubuntu/007-preview/) 新增 ACK，再按 D → M → G → R 分批回传。主比较为 P（计划腕指动作）和 N（当前手形加示教典型位移）。固定同一几何修正器，测试净空变化和独立转轴拨片。限单卡仿真，关闭残差 RL，不训练，不接真机。
 
 ```bash
-# 在干净的 bce224-exchange 专用检出根目录确认可快进后运行
+# 在 bce224-exchange 的干净工作树根目录执行
 git pull --ff-only origin bce224-exchange
-P=exchange/to-ubuntu/006-direction
-(cd "$P" && sha256sum -c SHA256SUMS && python -B -m unittest discover -p 'test*.py' -v)
-python -B "$P/audit005.py"
-python -B "$P/check005.py"
+P=exchange/to-ubuntu/007-preview
+(cd "$P" && sha256sum -c SHA256SUMS && python -B plan07.py && python -B -m unittest discover -p 'test*.py' -v && python -B check006.py)
 ```
 
 ## 历史记录
+
+[006 v2 方向与接触约束](to-ubuntu/006-direction/README.md) · [006 回传总报告](from-ubuntu/006-direction/report.md) · [007 核验与判据](to-ubuntu/007-preview/PROTOCOL.md)
 
 [005 滑轨校正任务](to-ubuntu/005-rail/README.md) · [005 回传总报告](from-ubuntu/005-rail/report.md) · [006 对 005 的复核](to-ubuntu/006-direction/REVIEW.md)
 

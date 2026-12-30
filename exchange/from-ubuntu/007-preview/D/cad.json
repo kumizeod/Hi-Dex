@@ -1,0 +1,245 @@
+{
+  "schema": "007-preview/cad_v1",
+  "asset": "bce224-1ccn/asset.usda (static USD Cube primitives, closed-door pose)",
+  "frame": {
+    "origin_balance_mm": [
+      101.0,
+      -42.0,
+      149.5
+    ],
+    "axes": "t=+Y_bal (opening), n=-X_bal (inward toward glass), z=+Z_bal (up)",
+    "units": "mm",
+    "box_format": "[ct, cn, cz, ht, hn, hz]"
+  },
+  "handle_grip_box": [
+    0.0,
+    0.0,
+    0.0,
+    5.0,
+    5.5,
+    29.5
+  ],
+  "target_box": [
+    -6.0,
+    0.0,
+    0.0,
+    11.0,
+    5.5,
+    29.5
+  ],
+  "target_box_note": "Handle grip body t in [-5, +5] expanded 12.0 mm along -t -> t in [-17, +5]; n in [-5.5, +5.5] and z in [-29.5, +29.5] unexpanded.",
+  "fixtures": {
+    "stock": {
+      "box_names": [
+        "right_pane",
+        "front_glass",
+        "front_sill",
+        "right_sill",
+        "right_lower_lip",
+        "right_cap",
+        "right_roof_guide",
+        "right_post",
+        "chamber_floor",
+        "top_door_pane"
+      ],
+      "forbidden_boxes": [
+        [
+          91.0,
+          7.0,
+          55.0,
+          102.0,
+          1.5,
+          124.5
+        ],
+        [
+          -11.0,
+          101.0,
+          56.0,
+          1.5,
+          92.0,
+          123.5
+        ],
+        [
+          -11.0,
+          101.0,
+          -70.5,
+          2.5,
+          94.0,
+          3.0
+        ],
+        [
+          91.0,
+          7.0,
+          -71.5,
+          104.0,
+          6.0,
+          2.0
+        ],
+        [
+          91.0,
+          4.0,
+          -67.5,
+          104.0,
+          1.0,
+          2.0
+        ],
+        [
+          91.0,
+          9.0,
+          182.5,
+          104.0,
+          7.5,
+          3.0
+        ],
+        [
+          91.0,
+          4.0,
+          190.5,
+          104.0,
+          2.5,
+          5.0
+        ],
+        [
+          185.0,
+          19.0,
+          51.0,
+          8.0,
+          8.5,
+          122.5
+        ],
+        [
+          91.0,
+          101.0,
+          -72.5,
+          102.0,
+          92.0,
+          1.0
+        ],
+        [
+          91.0,
+          101.0,
+          187.0,
+          102.0,
+          93.5,
+          1.5
+        ]
+      ],
+      "right_pane_outer_n_mm": 5.5,
+      "right_pane_inner_n_mm": 8.5,
+      "exposed_handle_n_mm": 11.0,
+      "sha256": "b4cb2a7bd5cab9f84311c9a41030a08fb07be5eace88433d555a3119faecc7b9"
+    },
+    "guard2": {
+      "box_names": [
+        "right_pane",
+        "front_glass",
+        "front_sill",
+        "right_sill",
+        "right_lower_lip",
+        "right_cap",
+        "right_roof_guide",
+        "right_post",
+        "chamber_floor",
+        "top_door_pane"
+      ],
+      "forbidden_boxes": [
+        [
+          91.0,
+          6.0,
+          55.0,
+          102.0,
+          2.5,
+          124.5
+        ],
+        [
+          -11.0,
+          101.0,
+          56.0,
+          1.5,
+          92.0,
+          123.5
+        ],
+        [
+          -11.0,
+          101.0,
+          -70.5,
+          2.5,
+          94.0,
+          3.0
+        ],
+        [
+          91.0,
+          7.0,
+          -71.5,
+          104.0,
+          6.0,
+          2.0
+        ],
+        [
+          91.0,
+          4.0,
+          -67.5,
+          104.0,
+          1.0,
+          2.0
+        ],
+        [
+          91.0,
+          9.0,
+          182.5,
+          104.0,
+          7.5,
+          3.0
+        ],
+        [
+          91.0,
+          4.0,
+          190.5,
+          104.0,
+          2.5,
+          5.0
+        ],
+        [
+          185.0,
+          19.0,
+          51.0,
+          8.0,
+          8.5,
+          122.5
+        ],
+        [
+          91.0,
+          101.0,
+          -72.5,
+          102.0,
+          92.0,
+          1.0
+        ],
+        [
+          91.0,
+          101.0,
+          187.0,
+          102.0,
+          93.5,
+          1.5
+        ]
+      ],
+      "right_pane_outer_n_mm": 3.5,
+      "right_pane_inner_n_mm": 8.5,
+      "exposed_handle_n_mm": 9.0,
+      "outer_shift_minus_n_mm": 2.0,
+      "sha256": "a80544a2a8a5527bb58150622e940931c7d20768c37c2abe13b0cd41b620622a"
+    }
+  },
+  "guard2_static_cad_audit": {
+    "stroke_mm": [
+      0.0,
+      138.0
+    ],
+    "handle_protrusion_outside_pane_mm": 9.0,
+    "front_glass_gap_mm": 0.5,
+    "right_cap_gap_z_mm": 0.0,
+    "right_lower_lip_overlap_note": "Static CAD right_door/pane (X in [92.5, 97.5], Z in [80, 329] mm) overlaps chassis/right_lower_lip (X in [96.0, 98.0], Z in [80, 84] mm) by 1.5 mm in X and 4.0 mm in Z. Because Balance articulation has physxArticulation:enabledSelfCollisions=0, PhysX does not jam the sliding door; live Isaac Sim full-stroke 0..138 mm test verifies free motion.",
+    "unmodeled_surfaces_note": "Lower curved balance housing (sculpted_housing, Z<=76 mm, >36 mm below hand in approach) and rear/left panels are omitted as non-boxy/distant; all 10 right/front/chamber Cube colliders are modeled."
+  }
+}

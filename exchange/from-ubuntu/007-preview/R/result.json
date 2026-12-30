@@ -1,0 +1,160 @@
+{
+  "stage": "R",
+  "n_layouts": 16,
+  "n_anchors": 8,
+  "counts": {
+    "A": {
+      "clean": 8,
+      "collision": 6,
+      "miss": 4,
+      "early": 4,
+      "active": 0,
+      "registered": 16
+    },
+    "N": {
+      "clean": 14,
+      "collision": 0,
+      "miss": 2,
+      "early": 0,
+      "active": 10,
+      "registered": 16
+    },
+    "P": {
+      "clean": 14,
+      "collision": 0,
+      "miss": 2,
+      "early": 0,
+      "active": 8,
+      "registered": 16
+    },
+    "O": {
+      "clean": 14,
+      "collision": 0,
+      "miss": 2,
+      "early": 0,
+      "active": 6,
+      "registered": 16
+    }
+  },
+  "contrasts": {
+    "P-N": {
+      "n": 16,
+      "anchors": 8,
+      "wins": [],
+      "losses": [],
+      "rescue_rate": 0.0,
+      "damage_rate": 0.0,
+      "net": 0.0,
+      "prevented": [],
+      "caused": [],
+      "improved_anchors": 0,
+      "worse_anchors": 0,
+      "paired_cluster": {
+        "clean": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "collision": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "miss": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "early": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "P-A": {
+      "n": 16,
+      "anchors": 8,
+      "wins": [
+        "R02m",
+        "R03m",
+        "R04m",
+        "R06m",
+        "R07m",
+        "R08m"
+      ],
+      "losses": [],
+      "rescue_rate": 0.75,
+      "damage_rate": 0.0,
+      "net": 0.375,
+      "prevented": [
+        "R02m",
+        "R03m",
+        "R04m",
+        "R06m",
+        "R07m",
+        "R08m"
+      ],
+      "caused": [],
+      "improved_anchors": 6,
+      "worse_anchors": 0,
+      "paired_cluster": {
+        "clean": [
+          0.375,
+          0.1875,
+          0.5
+        ],
+        "collision": [
+          -0.375,
+          -0.5,
+          -0.1875
+        ],
+        "miss": [
+          -0.125,
+          -0.3125,
+          0.0
+        ],
+        "early": [
+          -0.25,
+          -0.4375,
+          -0.0625
+        ]
+      }
+    },
+    "P-O": {
+      "n": 16,
+      "anchors": 8,
+      "wins": [],
+      "losses": [],
+      "rescue_rate": 0.0,
+      "damage_rate": 0.0,
+      "net": 0.0,
+      "prevented": [],
+      "caused": [],
+      "improved_anchors": 0,
+      "worse_anchors": 0,
+      "paired_cluster": {
+        "clean": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "collision": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "miss": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "early": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,492 @@
+{
+  "schema": "007-preview/r_fixture_v1",
+  "description": "Independent revolute paddle fixture in separate Isaac Sim 5.1 stage (NO BCE224 cabinet).",
+  "nominal_handle_world_mm": [
+    101.0,
+    -42.0,
+    149.5
+  ],
+  "nominal_pivot_world_mm": [
+    -19.0,
+    -42.0,
+    149.5
+  ],
+  "pivot_radius_mm": 120.0,
+  "hinge_axis": "+Z",
+  "hinge_limits_deg": [
+    0.0,
+    15.0
+  ],
+  "hinge_drive_mode": "passive_viscous_damper_only (stiffness=0, targetVelocity=0, no active position lock)",
+  "hinge_damping_N_m_s_per_rad": 0.02,
+  "hinge_damping_usd_N_m_s_per_deg": 0.00034906585039886593,
+  "hinge_unit_conversion_note": "USD UsdPhysicsDriveAPI('angular') expects damping in N*m*s/deg, so USD attribute is set to 0.02 * pi / 180 = 3.4906585e-4 N*m*s/deg; Isaac Sim ArticulationController.set_gains uses SI radians and is explicitly set to kp=0.0 N*m/rad, kd=0.02 N*m*s/rad. Empirically verified in dev_check.",
+  "hinge_joint_friction": 0.0,
+  "hinge_armature": 0.0002,
+  "paddle_inertia": {
+    "total_mass_kg": 0.1,
+    "uniform_density_kg_m3": 2669.152,
+    "part_masses_kg": {
+      "grip": 0.017323,
+      "retainer": 6.7e-05,
+      "guard_panel": 0.051248,
+      "hinge_arm": 0.031363
+    },
+    "com_handle_frame_m": [
+      -0.0246748,
+      0.0148618,
+      0.0
+    ],
+    "inertia_com_kg_m2": [
+      [
+        8.13686017404354e-05,
+        -2.6268035683505545e-05,
+        0.0
+      ],
+      [
+        -2.6268035683505545e-05,
+        0.00015238267445999036,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.00016851388472115486
+      ]
+    ],
+    "diagonal_inertia_kg_m2": [
+      7.270823688931437e-05,
+      0.0001610430393111114,
+      0.00016851388472115486
+    ],
+    "principal_axes_quat_wxyz": [
+      0.0,
+      -0.15856288523689585,
+      0.987348880297816,
+      0.0
+    ],
+    "I_zz_about_pivot_kg_m2": 0.00109929,
+    "damping_time_constant_s": 0.05496
+  },
+  "paddle_parts_mm": {
+    "grip": {
+      "center_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        11.0,
+        10.0,
+        59.0
+      ],
+      "allowed_contact": true,
+      "material": "handle_opaque",
+      "phys_mat": "door_grip"
+    },
+    "retainer": {
+      "center_mm": [
+        5.7,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        0.8,
+        5.6,
+        5.6
+      ],
+      "allowed_contact": true,
+      "material": "handle_opaque",
+      "phys_mat": "door_grip"
+    },
+    "guard_panel": {
+      "center_mm": [
+        -7.0,
+        29.0,
+        0.0
+      ],
+      "size_mm": [
+        3.0,
+        80.0,
+        80.0
+      ],
+      "allowed_contact": false,
+      "material": "guard_glass",
+      "phys_mat": "glass"
+    },
+    "hinge_arm": {
+      "center_mm": [
+        -67.25,
+        0.0,
+        0.0
+      ],
+      "size_mm": [
+        117.5,
+        10.0,
+        10.0
+      ],
+      "allowed_contact": false,
+      "material": "dark_matte",
+      "phys_mat": "housing"
+    }
+  },
+  "stand_parts_mm": {
+    "base_plate": {
+      "center_mm": [
+        -130.0,
+        35.0,
+        -142.0
+      ],
+      "size_mm": [
+        140.0,
+        210.0,
+        15.0
+      ],
+      "material": "dark_matte",
+      "phys_mat": "rubber_foot",
+      "include_in_cad": true
+    },
+    "pivot_column_back": {
+      "center_mm": [
+        -145.0,
+        0.0,
+        42.0
+      ],
+      "size_mm": [
+        20.0,
+        24.0,
+        353.0
+      ],
+      "material": "dark_matte",
+      "phys_mat": "housing",
+      "include_in_cad": true
+    },
+    "hinge_clevis_lower": {
+      "center_mm": [
+        -120.0,
+        0.0,
+        -73.0
+      ],
+      "size_mm": [
+        36.0,
+        24.0,
+        123.0
+      ],
+      "material": "dark_matte",
+      "phys_mat": "housing",
+      "include_in_cad": true
+    },
+    "hinge_clevis_upper": {
+      "center_mm": [
+        -120.0,
+        0.0,
+        115.0
+      ],
+      "size_mm": [
+        36.0,
+        24.0,
+        207.0
+      ],
+      "material": "dark_matte",
+      "phys_mat": "housing",
+      "include_in_cad": true
+    },
+    "overhead_tie": {
+      "center_mm": [
+        -145.0,
+        65.0,
+        213.5
+      ],
+      "size_mm": [
+        20.0,
+        154.0,
+        10.0
+      ],
+      "material": "dark_matte",
+      "phys_mat": "housing",
+      "include_in_cad": false
+    },
+    "overhead_beam": {
+      "center_mm": [
+        -75.0,
+        140.0,
+        213.5
+      ],
+      "size_mm": [
+        140.0,
+        24.0,
+        10.0
+      ],
+      "material": "dark_matte",
+      "phys_mat": "housing",
+      "include_in_cad": false
+    },
+    "guide_mount": {
+      "center_mm": [
+        -12.0,
+        140.0,
+        202.0
+      ],
+      "size_mm": [
+        10.0,
+        18.0,
+        13.0
+      ],
+      "material": "dark_matte",
+      "phys_mat": "housing",
+      "include_in_cad": false
+    },
+    "right_cap": {
+      "center_mm": [
+        -9.0,
+        91.0,
+        182.5
+      ],
+      "size_mm": [
+        15.0,
+        208.0,
+        6.0
+      ],
+      "material": "rail_opaque",
+      "phys_mat": "housing",
+      "include_in_cad": true
+    },
+    "right_roof_guide": {
+      "center_mm": [
+        -4.0,
+        91.0,
+        190.5
+      ],
+      "size_mm": [
+        5.0,
+        208.0,
+        10.0
+      ],
+      "material": "rail_opaque",
+      "phys_mat": "housing",
+      "include_in_cad": true
+    }
+  },
+  "kinematics_check": {
+    "0.0deg": {
+      "disp_local_tnz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "world_nominal_mm": [
+        101.0,
+        -42.0,
+        149.5
+      ]
+    },
+    "5.0deg": {
+      "disp_local_tnz_mm": [
+        10.4587,
+        0.4566,
+        0.0
+      ],
+      "world_nominal_mm": [
+        100.5434,
+        -31.5413,
+        149.5
+      ]
+    },
+    "10.0deg": {
+      "disp_local_tnz_mm": [
+        20.8378,
+        1.8231,
+        0.0
+      ],
+      "world_nominal_mm": [
+        99.1769,
+        -21.1622,
+        149.5
+      ]
+    },
+    "15.0deg": {
+      "disp_local_tnz_mm": [
+        31.0583,
+        4.0889,
+        0.0
+      ],
+      "world_nominal_mm": [
+        96.9111,
+        -10.9417,
+        149.5
+      ]
+    }
+  },
+  "cad": {
+    "schema": "007-preview/r_cad_v1",
+    "frame": {
+      "origin_nominal_world_mm": [
+        101.0,
+        -42.0,
+        149.5
+      ],
+      "axes": "t=+Y_nom, n=-X_nom, z=+Z_nom",
+      "units": "mm",
+      "box_format": "[ct, cn, cz, ht, hn, hz]"
+    },
+    "handle_grip_box": [
+      0.0,
+      -0.0,
+      0.0,
+      5.0,
+      5.5,
+      29.5
+    ],
+    "target_box": [
+      -6.0,
+      0.0,
+      0.0,
+      11.0,
+      5.5,
+      29.5
+    ],
+    "box_names": [
+      "guard_panel",
+      "hinge_arm",
+      "base_plate",
+      "pivot_column_back",
+      "hinge_clevis_lower",
+      "hinge_clevis_upper",
+      "right_cap",
+      "right_roof_guide"
+    ],
+    "forbidden_boxes": [
+      [
+        29.0,
+        7.0,
+        0.0,
+        40.0,
+        1.5,
+        40.0
+      ],
+      [
+        0.0,
+        67.25,
+        0.0,
+        5.0,
+        58.75,
+        5.0
+      ],
+      [
+        35.0,
+        130.0,
+        -142.0,
+        105.0,
+        70.0,
+        7.5
+      ],
+      [
+        0.0,
+        145.0,
+        42.0,
+        12.0,
+        10.0,
+        176.5
+      ],
+      [
+        0.0,
+        120.0,
+        -73.0,
+        12.0,
+        18.0,
+        61.5
+      ],
+      [
+        0.0,
+        120.0,
+        115.0,
+        12.0,
+        18.0,
+        103.5
+      ],
+      [
+        91.0,
+        9.0,
+        182.5,
+        104.0,
+        7.5,
+        3.0
+      ],
+      [
+        91.0,
+        4.0,
+        190.5,
+        104.0,
+        2.5,
+        5.0
+      ]
+    ],
+    "guard_panel_n_bounds_mm": [
+      5.5,
+      8.5
+    ],
+    "guard_panel_t_bounds_mm": [
+      -11.0,
+      69.0
+    ],
+    "guard_panel_z_bounds_mm": [
+      -40.0,
+      40.0
+    ],
+    "sha256": "e744b0169ef6708c9dff2cdb5a0cf3e3443f18f24a07732ee03aa2bd7f5cf1ab"
+  },
+  "rgbd_roi_audit": {
+    "rail_z_mm_bounds": [
+      329.0,
+      345.0
+    ],
+    "rail_z_ok": true,
+    "rail_outer_x_mm": 99.5,
+    "rail_flush_ok": true,
+    "rail_span_y_mm": 208.0,
+    "handle_z_mm_bounds": [
+      120.0,
+      179.0
+    ],
+    "handle_z_ok": true,
+    "handle_out_mm": 7.0,
+    "handle_out_ok": true,
+    "guard_out_mm": -4.0,
+    "guard_outside_handle_roi": true,
+    "bright_rail_roi_intruders": [],
+    "clevis_gap_below_mm": 6.5,
+    "clevis_gap_above_mm": 6.5,
+    "workspace_ok_all_offsets": true,
+    "all_checks_pass": true
+  },
+  "dev_check": {
+    "max_idle_drift_deg": 1.8e-05,
+    "max_idle_stand_shift_mm": 4e-06,
+    "post_cal_max_idle_drift_deg": 1.8e-05,
+    "idle_stable_pass": true,
+    "rgbd_source": "rgbd",
+    "rgbd_valid": true,
+    "rgbd_reason": "ok",
+    "rgbd_n_axis_pts": 516,
+    "rgbd_n_handle_pts": 228,
+    "rgbd_handle_3d_err_mm": 0.3718,
+    "rgbd_axis_err_deg": 0.0239,
+    "cal_tau_nm": 0.05,
+    "cal_vel_peak_rads": 1.9029,
+    "cal_c_eff_nm_s_rad": 0.02628,
+    "cal_max_deg": 15.0,
+    "cal_free_swing_pass": true,
+    "cal_handle_disp_near_10deg_world_mm": [
+      -0.958,
+      15.129,
+      0.0
+    ],
+    "nominal_smoke_e000_pre_contact_max_deg": 1.8e-05,
+    "nominal_smoke_e000_first_grip": 31,
+    "nominal_smoke_e000_first_motion": 31,
+    "nominal_smoke_e000_max_deg": 15.0,
+    "nominal_smoke_e000_final_deg": 15.0,
+    "nominal_smoke_e000_grip_steps": 15,
+    "nominal_smoke_e000_bad_steps": 0
+  }
+}

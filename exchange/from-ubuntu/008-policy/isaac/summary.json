@@ -1,0 +1,221 @@
+{
+  "simulator": "Isaac Sim 5.1 (PhysX TGS 240 Hz, control 20 Hz, FR3 v2 + Revo 2 right hand + under-proto01 224x224 RGB)",
+  "camera_config_sha256": "5cccc20fe0a81aede1ffcbe371d68459cfa0aa41bbff4fa52803e047e1cbdbcc",
+  "free_contact_guarantees": "No attachment, no weld, no teleport, no hidden support, no runtime oracle or ground-truth mask",
+  "single_medium": {
+    "asset": "weighing_boat_medium.usda (unmodified collision & 10 g mass; cyan visual material bound on stage for unmodified primitive08.feature)",
+    "fit_npz_bytes": 54296,
+    "fit_npz_sha256": "a829ce161624d4d4e8659b0dbc10fbcff222fb8e5a88f69d9280e144888a0c7b",
+    "audit08_unmodified": "PASSED (75/75 traces verified)",
+    "train": {
+      "expert": {
+        "success": "10/15",
+        "lift": 15,
+        "carry": 12,
+        "release": 10,
+        "clean": 15,
+        "mean_err_mm": 4.596,
+        "mean_peak_N": 5.74,
+        "max_peak_N": 6.91,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      }
+    },
+    "dev": {
+      "learned": {
+        "success": "2/3",
+        "lift": 3,
+        "carry": 2,
+        "release": 2,
+        "clean": 3,
+        "mean_err_mm": 4.629,
+        "mean_peak_N": 4.77,
+        "max_peak_N": 5.38,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "mean": {
+        "success": "3/3",
+        "lift": 3,
+        "carry": 3,
+        "release": 3,
+        "clean": 3,
+        "mean_err_mm": 7.145,
+        "mean_peak_N": 5.14,
+        "max_peak_N": 5.73,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "open": {
+        "success": "0/3",
+        "lift": 0,
+        "carry": 0,
+        "release": 0,
+        "clean": 3,
+        "mean_err_mm": 58.221,
+        "mean_peak_N": 0.0,
+        "max_peak_N": 0.0,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "script": {
+        "success": "2/3",
+        "lift": 3,
+        "carry": 2,
+        "release": 2,
+        "clean": 3,
+        "mean_err_mm": 4.595,
+        "mean_peak_N": 4.8,
+        "max_peak_N": 5.42,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      }
+    },
+    "test": {
+      "learned": {
+        "success": "10/12",
+        "lift": 12,
+        "carry": 11,
+        "release": 10,
+        "clean": 12,
+        "mean_err_mm": 4.598,
+        "mean_peak_N": 4.53,
+        "max_peak_N": 4.74,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "mean": {
+        "success": "8/12",
+        "lift": 12,
+        "carry": 10,
+        "release": 8,
+        "clean": 12,
+        "mean_err_mm": 6.808,
+        "mean_peak_N": 5.94,
+        "max_peak_N": 9.56,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "open": {
+        "success": "0/12",
+        "lift": 0,
+        "carry": 0,
+        "release": 0,
+        "clean": 12,
+        "mean_err_mm": 60.49,
+        "mean_peak_N": 0.0,
+        "max_peak_N": 0.0,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "script": {
+        "success": "9/12",
+        "lift": 12,
+        "carry": 12,
+        "release": 9,
+        "clean": 12,
+        "mean_err_mm": 4.518,
+        "mean_peak_N": 4.65,
+        "max_peak_N": 6.0,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      }
+    }
+  },
+  "width_var": {
+    "asset": "Y-scaled weighing_boat_medium.usda (sy = width_mm / 57.3, 10 g mass, sloped walls & 16.8 mm lip)",
+    "fit_npz_bytes": 54296,
+    "fit_npz_sha256": "56e447f46261b09ccc0e0e112c3851a14ac6777cdada8d2f94515f8e58221243",
+    "audit_isaac": "PASSED (95/95 traces verified; exact Primitive replay atol=1e-10 & bit-identical 7-DOF arm commands on all paired controls; RTX non-bit-identical reset RGB logged via feature diff <= 1.86 px)",
+    "train": {
+      "expert": {
+        "success": "31/35",
+        "lift": 35,
+        "carry": 31,
+        "release": 31,
+        "clean": 35,
+        "mean_err_mm": 4.544,
+        "mean_peak_N": 6.89,
+        "max_peak_N": 25.33,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      }
+    },
+    "dev": {
+      "learned": {
+        "success": "3/4",
+        "lift": 4,
+        "carry": 3,
+        "release": 3,
+        "clean": 4,
+        "mean_err_mm": 4.612,
+        "mean_peak_N": 7.34,
+        "max_peak_N": 8.41,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "nominal": {
+        "success": "1/4",
+        "lift": 2,
+        "carry": 1,
+        "release": 1,
+        "clean": 4,
+        "mean_err_mm": 53.309,
+        "mean_peak_N": 21.0,
+        "max_peak_N": 48.98,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "tight": {
+        "success": "2/4",
+        "lift": 4,
+        "carry": 2,
+        "release": 2,
+        "clean": 4,
+        "mean_err_mm": 5.435,
+        "mean_peak_N": 6.51,
+        "max_peak_N": 6.67,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      }
+    },
+    "confirm": {
+      "learned": {
+        "success": "13/16",
+        "lift": 15,
+        "carry": 14,
+        "release": 13,
+        "clean": 14,
+        "mean_err_mm": 8.943,
+        "mean_peak_N": 6.42,
+        "max_peak_N": 9.35,
+        "total_forbidden_ticks": 193,
+        "total_waits": 42
+      },
+      "nominal": {
+        "success": "10/16",
+        "lift": 11,
+        "carry": 11,
+        "release": 10,
+        "clean": 16,
+        "mean_err_mm": 32.168,
+        "mean_peak_N": 11.04,
+        "max_peak_N": 24.04,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      },
+      "tight": {
+        "success": "10/16",
+        "lift": 15,
+        "carry": 11,
+        "release": 10,
+        "clean": 16,
+        "mean_err_mm": 9.569,
+        "mean_peak_N": 6.78,
+        "max_peak_N": 8.76,
+        "total_forbidden_ticks": 0,
+        "total_waits": 0
+      }
+    }
+  }
+}

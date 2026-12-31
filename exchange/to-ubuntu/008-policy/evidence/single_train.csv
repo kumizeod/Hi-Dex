@@ -1,0 +1,16 @@
+id,dx,dy,yaw,mode,lift,carry,release,clean,success,dual_seen_in_air,final_error_mm,max_bottom_mm,error,waits,reset_ms,step_p95_ms,forbidden_ticks,dual_frames,peak_tilt_deg
+train_expert_00,0,0,0,expert,True,True,True,True,True,True,0.2907233892291137,49.392213678896425,,0,0.0,0.0171,0,86,1.362384228753951
+train_expert_01,0,-9,0,expert,True,True,True,True,True,True,0.2896279786492121,49.42946304651035,,0,0.0,0.0336,0,86,1.3626089707928277
+train_expert_02,0,9,0,expert,True,True,True,True,True,True,0.291920374797151,49.35789213720924,,0,0.0,0.0388,0,86,1.3621042285110379
+train_expert_03,-9,0,0,expert,True,True,True,True,True,True,0.2898050863672522,49.57320681783508,,0,0.0,0.0373,0,86,1.3630361676090594
+train_expert_04,-9,-9,0,expert,True,True,True,True,True,True,0.28878637232298343,49.630698608223916,,0,0.0,0.0395,0,86,1.363233080729359
+train_expert_05,-9,9,0,expert,True,True,True,True,True,True,0.29074274766582436,49.51395563878944,,0,0.0,0.0383,0,86,1.3627703782292269
+train_expert_06,9,0,0,expert,True,True,True,True,True,True,0.2921693604288092,49.38815853563809,,0,0.0,0.0503,0,86,1.3615340881647657
+train_expert_07,9,-9,0,expert,True,True,True,True,True,True,0.2910323706744077,49.40034946856152,,0,0.0,0.0391,0,86,1.3616702394332278
+train_expert_08,9,9,0,expert,True,True,True,True,True,True,0.2938331472604245,49.36575530226233,,0,0.0,0.0403,0,86,1.3640739327139932
+train_expert_09,-5,5,-5,expert,True,True,True,True,True,True,0.2943273288262504,49.29652929164532,,0,0.0,0.057,0,86,1.3613310080585277
+train_expert_10,-5,5,5,expert,True,True,True,True,True,True,0.2868170303580019,49.786304874109206,,0,0.0,0.0516,0,86,1.3636275273498708
+train_expert_11,5,-5,-5,expert,True,True,True,True,True,True,0.29576414962627817,49.34209533139862,,0,0.0,0.0523,0,86,1.3633206859154852
+train_expert_12,5,-5,5,expert,True,True,True,True,True,True,0.2861704607389527,49.534603189583464,,0,0.0,0.0506,0,86,1.363025777833907
+train_expert_13,0,0,-5,expert,True,True,True,True,True,True,0.29515105626256616,49.300833648719674,,0,0.0,0.0416,0,86,1.3611239824822141
+train_expert_14,0,0,5,expert,True,True,True,True,True,True,0.2862339412086908,49.65173925470269,,0,0.0,0.0463,0,86,1.3626671292456023

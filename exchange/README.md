@@ -1,16 +1,10 @@
 # Hi-Dex · 双机实验交接
 
-**当前任务 [008 ｜ FR3 + Revo2 空称量舟抓放策略](to-ubuntu/008-policy/README.md)**
+**当前任务 [Run008 ｜ 空称量舟端侧策略](to-ubuntu/008-policy/README.md)**
 
-Ubuntu 读取后直接开始。优先交付第一条学习策略自主抓放录像和可加载的本地 checkpoint，权重保留在本机。先做仿真，真机可并行被动记录，禁止自动驱动硬件。暂停扩展碰撞预测、残差 RL 和云端规划。
+Windows 已完成 MuJoCo 验证。Ubuntu 收到本版后请按 008 入口复跑，随后在现有 Isaac Sim 5.1 仿真适配。只做本地策略，暂停其他路线。文件交接不会自动启动远端。禁止自动操作真机。
 
-[真机记录与训练](to-ubuntu/008-policy/DATA.md) · [008 回传区](from-ubuntu/008-policy/) · [已有仿真结论](from-ubuntu/007-preview/report.md)
-
-```bash
-git pull --ff-only origin bce224-exchange
-P=exchange/to-ubuntu/008-policy
-(cd "$P" && sha256sum -c SHA256SUMS && python -B -m unittest -v test08 && python -B check07.py)
-```
+[结果及限制](to-ubuntu/008-policy/RESULTS.md) · [配对视频](to-ubuntu/008-policy/evidence/run008.mp4) · [数据接口](to-ubuntu/008-policy/DATA.md) · [回传](from-ubuntu/008-policy/)
 
 ## 历史记录
 

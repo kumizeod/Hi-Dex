@@ -1,17 +1,20 @@
 # Hi-Dex · 双机实验交接
 
-**当前任务 [007 ｜ 手指动作预览能否减少碰撞与误改](to-ubuntu/007-preview/README.md)**
+**当前任务 [008 ｜ FR3 + Revo2 空称量舟抓放策略](to-ubuntu/008-policy/README.md)**
 
-Ubuntu 收到后请直接开工。先校验、复算并在 [007 回传区](from-ubuntu/007-preview/) 新增 ACK，再按 D → M → G → R 分批回传。主比较为 P（计划腕指动作）和 N（当前手形加示教典型位移）。固定同一几何修正器，测试净空变化和独立转轴拨片。限单卡仿真，关闭残差 RL，不训练，不接真机。
+Ubuntu 读取后直接开始。优先交付第一条学习策略自主抓放录像和可加载的本地 checkpoint，权重保留在本机。先做仿真，真机可并行被动记录，禁止自动驱动硬件。暂停扩展碰撞预测、残差 RL 和云端规划。
+
+[真机记录与训练](to-ubuntu/008-policy/DATA.md) · [008 回传区](from-ubuntu/008-policy/) · [已有仿真结论](from-ubuntu/007-preview/report.md)
 
 ```bash
-# 在 bce224-exchange 的干净工作树根目录执行
 git pull --ff-only origin bce224-exchange
-P=exchange/to-ubuntu/007-preview
-(cd "$P" && sha256sum -c SHA256SUMS && python -B plan07.py && python -B -m unittest discover -p 'test*.py' -v && python -B check006.py)
+P=exchange/to-ubuntu/008-policy
+(cd "$P" && sha256sum -c SHA256SUMS && python -B -m unittest -v test08 && python -B check07.py)
 ```
 
 ## 历史记录
+
+[007 手指动作预览](to-ubuntu/007-preview/README.md) · [007 回传总报告](from-ubuntu/007-preview/report.md)
 
 [006 v2 方向与接触约束](to-ubuntu/006-direction/README.md) · [006 回传总报告](from-ubuntu/006-direction/report.md) · [007 核验与判据](to-ubuntu/007-preview/PROTOCOL.md)
 

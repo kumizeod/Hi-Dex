@@ -1,0 +1,22 @@
+{
+  "task": "Independent BCE224-1CCN door opening (NEVER chained with weighing boat; NEVER scored with score08.py)",
+  "criteria": "max_door_open_mm >= 120.0 AND unintended_contacts == 0 AND error == ''",
+  "checkpoint_bytes": 81321,
+  "checkpoint_sha256": "114804b17b7b96572e313854849266ae8e8dd273b3247ae67aeee47606798fdf",
+  "train_expert": {
+    "success": "15/15",
+    "mean_open_mm": 137.0
+  },
+  "test_learned": {
+    "success": "8/12",
+    "open_ge_120": "12/12",
+    "mean_open_mm": 136.9,
+    "collision_eps": 4
+  },
+  "test_mean": {
+    "success": "5/12",
+    "open_ge_120": "8/12",
+    "mean_open_mm": 102.0,
+    "collision_eps": 5
+  }
+}

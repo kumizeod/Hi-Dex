@@ -1,0 +1,25 @@
+id,dx,dy,yaw,mode,success,max_door_open_mm,final_door_open_mm,unintended_contacts,waits,reset_ms,step_p95_ms,error,first_unintended
+door_test_learned_00,-1.0,2.0,1.0,learned,False,137.636,137.636,104,12,0.911,0.0609,,open_shield | right_middle_distal_link <-> right_door/Collisions/pane/Geom
+door_test_learned_01,2.0,1.0,-1.0,learned,True,136.904,136.898,0,12,0.483,0.0642,,
+door_test_learned_02,0.0,-2.0,1.5,learned,False,136.712,136.711,13,12,0.427,0.0639,,open_shield | right_middle_distal_link <-> right_door/Collisions/pane/Geom
+door_test_learned_03,-2.0,-1.0,-1.5,learned,True,136.775,136.775,0,12,0.509,0.0584,,
+door_test_learned_04,-7.0,2.0,0.0,learned,True,137.062,137.055,0,12,0.908,0.0563,,
+door_test_learned_05,8.0,-3.0,0.0,learned,True,136.89,136.89,0,12,0.425,0.0591,,
+door_test_learned_06,3.0,7.0,0.0,learned,True,136.891,136.889,0,12,0.848,0.0567,,
+door_test_learned_07,-4.0,-8.0,0.0,learned,True,137.283,137.278,0,12,0.438,0.0599,,
+door_test_learned_08,7.0,6.0,2.5,learned,False,137.587,137.587,170,12,0.42,0.065,,open_shield | right_middle_distal_link <-> right_door/Collisions/pane/Geom
+door_test_learned_09,-8.0,6.0,-2.5,learned,False,136.688,136.688,87,12,0.915,0.0591,,open_shield | right_middle_distal_link <-> right_door/Collisions/pane/Geom
+door_test_learned_10,6.0,-7.0,-2.0,learned,True,136.579,136.579,0,12,0.442,0.0593,,
+door_test_learned_11,-7.0,-6.0,2.0,learned,True,135.831,135.831,0,12,0.931,0.0667,,
+door_test_mean_00,-1.0,2.0,1.0,mean,True,132.847,132.847,0,12,0.03,0.0595,,
+door_test_mean_01,2.0,1.0,-1.0,mean,False,137.719,137.719,251,12,0.032,0.0602,,open_shield | right_middle_distal_link <-> right_door/Collisions/pane/Geom
+door_test_mean_02,0.0,-2.0,1.5,mean,True,135.938,135.938,0,12,0.051,0.0603,,
+door_test_mean_03,-2.0,-1.0,-1.5,mean,True,138.0,138.0,0,12,0.03,0.0607,,
+door_test_mean_04,-7.0,2.0,0.0,mean,True,127.74,127.732,0,12,0.069,0.0601,,
+door_test_mean_05,8.0,-3.0,0.0,mean,False,138.0,137.994,763,12,0.031,0.057,,open_shield | right_middle_touch_link <-> right_door/Collisions/pane/Geom
+door_test_mean_06,3.0,7.0,0.0,mean,False,129.93,129.93,346,12,0.033,0.0587,,open_shield | right_middle_distal_link <-> right_door/Collisions/pane/Geom
+door_test_mean_07,-4.0,-8.0,0.0,mean,True,138.0,138.0,0,12,0.032,0.0651,,
+door_test_mean_08,7.0,6.0,2.5,mean,False,1.198,1.081,2093,21,0.068,0.065,tracking timeout,open_shield | right_middle_touch_link <-> chassis/Collisions/front_glass/Geom
+door_test_mean_09,-8.0,6.0,-2.5,mean,False,0.018,0.018,0,12,0.032,0.0621,,
+door_test_mean_10,6.0,-7.0,-2.0,mean,False,36.634,36.634,754,21,0.06,0.0601,tracking timeout,open_shield | right_middle_distal_link <-> right_door/Collisions/pane/Geom
+door_test_mean_11,-7.0,-6.0,2.0,mean,False,108.023,108.021,0,12,0.036,0.0599,,
